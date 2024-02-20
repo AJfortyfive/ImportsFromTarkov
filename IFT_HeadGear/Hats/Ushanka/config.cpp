@@ -63,7 +63,7 @@ class CfgVehicles
 							1.0,
 							
 							{
-								"ImportsFromTarkov\IFT_HeadGear\Hats\Ushanka\data\boonie.rvmat"
+								"ImportsFromTarkov\IFT_HeadGear\Hats\Ushanka\data\ushanka.rvmat"
 							}
 						},
 						
@@ -71,7 +71,7 @@ class CfgVehicles
 							0.7,
 							
 							{
-								"ImportsFromTarkov\IFT_HeadGear\Hats\Ushanka\data\boonie.rvmat"
+								"ImportsFromTarkov\IFT_HeadGear\Hats\Ushanka\data\ushanka.rvmat"
 							}
 						},
 						
@@ -79,7 +79,7 @@ class CfgVehicles
 							0.5,
 							
 							{
-								"ImportsFromTarkov\IFT_HeadGear\Hats\Ushanka\data\boonie_damage.rvmat"
+								"ImportsFromTarkov\IFT_HeadGear\Hats\Ushanka\data\ushanka_damage.rvmat"
 							}
 						},
 						
@@ -87,7 +87,7 @@ class CfgVehicles
 							0.3,
 							
 							{
-								"ImportsFromTarkov\IFT_HeadGear\Hats\Ushanka\data\boonie_damage.rvmat"
+								"ImportsFromTarkov\IFT_HeadGear\Hats\Ushanka\data\ushanka_damage.rvmat"
 							}
 						},
 						
@@ -95,7 +95,7 @@ class CfgVehicles
 							0.0,
 							
 							{
-								"ImportsFromTarkov\IFT_HeadGear\Hats\Ushanka\data\boonie_destruct.rvmat"
+								"ImportsFromTarkov\IFT_HeadGear\Hats\Ushanka\data\ushanka_destruct.rvmat"
 							}
 						}
 					};
