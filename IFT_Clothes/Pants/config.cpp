@@ -1,0 +1,219 @@
+class CfgPatches
+{
+	class IFT_MOD_Clothes_Pants
+	{
+		units[] = {""};
+		weapons[] = {};
+		requiredVersion = 0.1;
+		requiredAddons[] = {"DZ_Characters","IFT_MOD_Scripts"};
+	};
+};
+class CfgVehicles
+{
+	class Clothing;
+	class IFT_DummyShoes: Clothing
+	{
+		scope = 2;
+		displayName = "Dummy Shoes";
+		descriptionShort = "Test";
+		model = "\ImportsFromTarkov\IFT_Clothes\Dummy\IFT_DummyShoes.p3d";
+		inventorySlot[]={"Feet"};
+		simulation="clothing";
+		itemInfo[]={"Clothing","Feet"};
+		weight = 1;
+		itemSize[] = {1,1};
+		quickBarBonus = 5;
+		heatIsolation = 0.8;
+		absorbency = 0.1;
+		class ClothingTypes
+		{
+			male = "\ImportsFromTarkov\IFT_Clothes\Dummy\IFT_DummyShoes.p3d";
+			female = "\ImportsFromTarkov\IFT_Clothes\Dummy\IFT_DummyShoes.p3d";
+		};
+	};
+	class IFT_PantsJoined_Base: Clothing
+    {
+        pantHasShoes=1; 
+		repairableWithKits[]={5,2};
+		repairCosts[]={30,25};
+		soundAttType="WoolShirt";
+		inventorySlot[]=
+		{
+			"Legs"
+		};
+		itemInfo[]=
+		{
+			"Clothing",
+			"Legs"
+		};
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class pickUpItem
+				{
+					soundSet="Shirt_pickup_SoundSet";
+					id=797;
+				};
+				class drop
+				{
+					soundset="Shirt_drop_SoundSet";
+					id=898;
+				};
+			};
+		};
+    };
+	class IFT_Pants_Wild_Sweatpants_JoinedBase: IFT_PantsJoined_Base
+	{
+		displayName="USEC T2 Flanel";
+		descriptionShort="yerrrrrrrrrrr.";
+		model="\ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\IFT_Pants_Wild_Sweatpants_M.p3d";
+		weight=270;
+		itemSize[]={4,3};
+		itemsCargoSize[]={6,5};
+		quickBarBonus=2;
+		varWetMax=0.4;
+		heatIsolation=0.9;
+		ragQuantity=4;
+		hiddenSelections[]=
+		{
+			"camo"
+		};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\data\Pants_wild_Sweatpants.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\data\Pants_wild_Sweatpants.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\data\Pants_wild_Sweatpants.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\data\Pants_wild_Sweatpants.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\data\Pants_wild_Sweatpants.rvmat"}}
+                    };
+                };
+            };
+        };
+		class ClothingTypes
+		{
+			male="\ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\IFT_Pants_Wild_Sweatpants_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\IFT_Pants_Wild_Sweatpants_M.p3d";
+		};
+	};
+	class IFT_Pants_Wild_Sweatpants_Joined: IFT_Pants_Wild_Sweatpants_JoinedBase
+	{
+		scope=2;
+		hiddenSelectionsTextures[]=
+		{
+			"ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\data\Pants_wild_Sweatpants_co.paa"
+		};
+	};
+	class IFT_Pants_BOSS_Knight_JoinedBase: IFT_PantsJoined_Base
+	{
+		displayName="Black Knight Pants";
+		descriptionShort="yerrrrrrrrrrr.";
+		model="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_G.p3d";
+		weight=270;
+		itemSize[]={4,3};
+		itemsCargoSize[]={6,5};
+		quickBarBonus=2;
+		varWetMax=0.4;
+		heatIsolation=0.9;
+		ragQuantity=4;
+		hiddenSelections[]=
+		{
+			"camo"
+		};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}}
+                    };
+                };
+            };
+        };
+		class ClothingTypes
+		{
+			male="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_Joined_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_Joined_F.p3d";
+		};
+	};
+	class IFT_Pants_BOSS_Knight_Joined: IFT_Pants_BOSS_Knight_JoinedBase
+	{
+		scope=2;
+		hiddenSelectionsTextures[]=
+		{
+			"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight_co.paa"
+		};
+	};
+	class IFT_Pants_BOSS_Knight_NSBase: Clothing
+	{
+		displayName="Black Knight Pants - No Shoes";
+		descriptionShort="yerrrrrrrrrrr.";
+		model="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_G.p3d";
+		weight=270;
+		itemSize[]={4,3};
+		itemsCargoSize[]={6,5};
+		quickBarBonus=2;
+		varWetMax=0.4;
+		heatIsolation=0.9;
+		ragQuantity=4;
+		inventorySlot[]=
+		{
+			"Legs"
+		};
+		itemInfo[]=
+		{
+			"Clothing",
+			"Legs"
+		};
+		hiddenSelections[]=
+		{
+			"camo"
+		};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}}
+                    };
+                };
+            };
+        };
+		class ClothingTypes
+		{
+			male="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_NS_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_NS_F.p3d";
+		};
+	};
+	class IFT_Pants_BOSS_Knight_NS: IFT_Pants_BOSS_Knight_NSBase
+	{
+		scope=2;
+		hiddenSelectionsTextures[]=
+		{
+			"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight_co.paa"
+		};
+	};
+};

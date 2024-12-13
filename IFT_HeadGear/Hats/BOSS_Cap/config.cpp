@@ -14,12 +14,12 @@ class CfgPatches
 class CfgVehicles
 {
 	class Clothing;
-	class IFT_BOSScap_ColorBase: Clothing
+	class IFT_Hat_BOSScap_ColorBase: Clothing
 	{
         scope=0;
 		displayName="BOSS Cap";
 		descriptionShort="test";
-		model="\ImportsFromTarkov\IFT_HeadGear\Hats\BOSS_Cap\IFT_BOSS_Cap_M.p3d";
+		model="\ImportsFromTarkov\IFT_HeadGear\Hats\BOSS_Cap\IFT_BOSS_Cap_G.p3d";
 		repairableWithKits[]={5,2};
 		repairCosts[]={30,25};
 		inventorySlot[]=
@@ -105,7 +105,7 @@ class CfgVehicles
 		class ClothingTypes
 		{
 			male="\ImportsFromTarkov\IFT_HeadGear\Hats\BOSS_Cap\IFT_BOSS_Cap_M.p3d";
-			female="\ImportsFromTarkov\IFT_HeadGear\Hats\BOSS_Cap\IFT_BOSS_Cap_M.p3d";
+			female="\ImportsFromTarkov\IFT_HeadGear\Hats\BOSS_Cap\IFT_BOSS_Cap_F.p3d";
 		};
 		class AnimEvents
 		{
@@ -124,7 +124,7 @@ class CfgVehicles
 			};
 		};
 	};
-	class IFT_BOSScap: IFT_BOSScap_ColorBase
+	class IFT_Hat_BOSScap_: IFT_Hat_BOSScap_ColorBase
 	{
 		scope=2;
 		hiddenSelectionsTextures[]=

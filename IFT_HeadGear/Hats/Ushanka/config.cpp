@@ -14,7 +14,7 @@ class CfgPatches
 class CfgVehicles
 {
 	class Clothing;
-	class IFT_Ushanka_ColorBase: Clothing
+	class IFT_Hat_Ushanka_ColorBase: Clothing
 	{
         scope=0;
 		displayName="Ushanka";
@@ -124,7 +124,7 @@ class CfgVehicles
 			};
 		};
 	};
-	class IFT_Ushanka: IFT_Ushanka_ColorBase
+	class IFT_Hat_Ushanka: IFT_Hat_Ushanka_ColorBase
 	{
 		scope=2;
 		hiddenSelectionsTextures[]=

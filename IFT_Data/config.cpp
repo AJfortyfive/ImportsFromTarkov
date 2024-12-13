@@ -16,10 +16,18 @@ class CfgVehicles
     class Man;
     class SurvivorBase: Man
     {
-        attachments[] += {"Slot_IFT_ChestRig"};
+        attachments[] += 
+        {
+            "Slot_IFT_HeadPhones",
+            "Slot_IFT_ChestRig"
+		};
         class InventoryEquipment
         {
-            playerSlots[] += {"Slot_IFT_ChestRig"};
+            playerSlots[] += 
+			{
+                "Slot_IFT_ChestRig",
+                "Slot_IFT_HeadPhones"
+			};
         };
     };
 	class SurvivorMale_Base: SurvivorBase
@@ -171,6 +179,12 @@ class CfgSlots
 		displayName="Chest Rig";
 		ghostIcon="";
 	};
+	class Slot_IFT_HeadPhones
+	{
+		name="Slot_IFT_HeadPhones";
+		displayName="HeadPhones";
+		ghostIcon="";
+	};
 };
 class CfgNonAIVehicles
 {
@@ -183,5 +197,14 @@ class CfgNonAIVehicles
 			"Slot_IFT_ChestRig"
 		};
 		model="\ImportsFromTarkov\IFT_Data\IFT_ChestRig.p3d";
+	};
+	class ProxyIFT_HeadPhones: ProxyAttachment
+	{
+		scope=2;
+		inventorySlot[]+=
+		{
+			"Slot_IFT_HeadPhones"
+		};
+		model="\ImportsFromTarkov\IFT_Data\IFT_HeadPhones.p3d";
 	};
 };

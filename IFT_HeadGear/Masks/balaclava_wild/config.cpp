@@ -15,7 +15,7 @@ class CfgVehicles
     {
         displayName="Scav Balaclava";
         descriptionShort="test";
-        model="\ImportsFromTarkov\IFT_HeadGear\Masks\balaclava_wild\IFT_Balaclava_Wild_M.p3d";
+        model="\ImportsFromTarkov\IFT_HeadGear\Masks\balaclava_wild\IFT_Balaclava_Wild_G.p3d";
         inventorySlot[]={"Mask"};
         itemInfo[]={"Clothing", "Mask"};
         rotationFlags=17;
@@ -49,7 +49,7 @@ class CfgVehicles
         class ClothingTypes
         {
             male="\ImportsFromTarkov\IFT_HeadGear\Masks\balaclava_wild\IFT_Balaclava_Wild_M.p3d";
-            female="\ImportsFromTarkov\IFT_HeadGear\Masks\balaclava_wild\IFT_Balaclava_Wild_M.p3d";
+            female="\ImportsFromTarkov\IFT_HeadGear\Masks\balaclava_wild\IFT_Balaclava_Wild_F.p3d";
         };
         class Protection
         {

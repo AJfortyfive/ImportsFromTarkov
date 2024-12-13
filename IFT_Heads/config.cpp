@@ -82,8 +82,8 @@ class cfgVehicles
 		decayedTexture = "ImportsFromTarkov\IFT_Heads\USEC\data\USEC_head_1_co.paa";
 		class BloodyHands
 		{
-			mat_normal = "ImportsFromTarkov\IFT_Heads\USEC\data\hhl_m_USEC1_head.rvmat";
-			mat_blood = "ImportsFromTarkov\IFT_Heads\USEC\data\hhl_m_USEC1_head.rvmat";
+			mat_normal="dz\characters\heads\data\m_rolf\hhl_m_rolf_body_shaved.rvmat";
+			mat_blood="dz\characters\heads\data\m_rolf\hhl_m_rolf_body_bloodyhands.rvmat";
 		};
 		class Lifespan
 		{
