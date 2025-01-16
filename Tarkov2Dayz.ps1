@@ -43,6 +43,21 @@ function Extract-AlphaChannel {
     return $alphaBitmap
 }
 
+# Function to remove unwanted suffixes from the base name
+function Remove-Suffixes {
+    param (
+        [string]$baseName,
+        [string[]]$suffixes
+    )
+    foreach ($suffix in $suffixes) {
+        if ($baseName -like "*$suffix") {
+            $baseName = $baseName.Substring(0, $baseName.Length - $suffix.Length)
+            break
+        }
+    }
+    return $baseName
+}
+
 # Function to generate output filename based on input file and suffix
 function Get-OutputFileName {
     param (
@@ -52,6 +67,17 @@ function Get-OutputFileName {
     # Extract the base name and file extension from the input file
     $baseName = [System.IO.Path]::GetFileNameWithoutExtension($inputFile)
     $extension = [System.IO.Path]::GetExtension($inputFile)
+
+    # Define suffixes to remove based on the type of texture
+    $suffixesToRemove = @()
+    switch ($suffix) {
+        '_co' { $suffixesToRemove = @('_d', '_D', '_dif', '_DIF', '_diffuse', '_DIFFUSE') }
+        '_nohq' { $suffixesToRemove = @('_n', '_N', '_nrm', '_NRM', '_normal', '_NORMAL') }
+        '_smdi' { $suffixesToRemove = @('_g','_G', '_GLOSS') }
+    }
+
+    # Remove unwanted suffixes
+    $baseName = Remove-Suffixes -baseName $baseName -suffixes $suffixesToRemove
 
     # Return the full output file path with the suffix added
     return Join-Path -Path $outputDir -ChildPath "$baseName$suffix$extension"
@@ -186,9 +212,9 @@ if (![string]::IsNullOrEmpty($gFile) -and (Test-Path $gFile)) {
     # Save the custom gloss map as "_smdi.png"
     Save-Image -bitmap $newBitmap -path $outputFile
 
-    # Dispose bitmaps after processing
-    $alphaBitmap.Dispose()
+    # Dispose of the bitmaps after processing
     $newBitmap.Dispose()
+    $alphaBitmap.Dispose()
 }
 
-Write-Output "All textures have been processed."
+Write-Output "Texture processing completed."

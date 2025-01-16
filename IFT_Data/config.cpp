@@ -7,7 +7,7 @@ class CfgPatches
 		requiredVersion=0.1;
 		requiredAddons[]=
 		{
-			"DZ_Data","DZ_Characters","DZ_Scripts"
+			"DZ_Data","DZ_Characters","DZ_Characters_Tops","DZ_Scripts"
 		};
 	};
 };
@@ -168,6 +168,14 @@ class CfgVehicles
 					id=898;
 				};
 			};
+		};
+	};
+	class NBCJacketBase: Clothing
+	{
+		scope=2;
+		attachments[]=
+		{
+			"Body"
 		};
 	};
 };

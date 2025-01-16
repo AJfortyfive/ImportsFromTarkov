@@ -1,3 +1,12 @@
+////////////////////////////////////////////////////////////////////
+//DeRap: P:\ImportsFromTarkov\IFT_Items\Barter\adv_controller\data\Item_barter_electr_adv_controller.rvmat
+//Produced from mikero's Dos Tools Dll version 8.10
+//https://mikero.bytex.digital/Downloads
+//'now' is Thu Dec 19 22:10:33 2024 : 'file' last modified on Thu Dec 19 22:10:33 2024
+////////////////////////////////////////////////////////////////////
+
+#define _ARMA_
+
 ambient[] = {1,1,1,1};
 diffuse[] = {1,1,1,1};
 forcedDiffuse[] = {0,0,0,0};
@@ -8,7 +17,7 @@ PixelShaderID = "Super";
 VertexShaderID = "Super";
 class Stage1
 {
-	texture = "ImportsFromTarkov\IFT_Items\Barter\Electric\adv_controller\data\Item_barter_electr_adv_controller_nohq.paa";
+	texture = "ImportsFromTarkov\IFT_Items\Barter\adv_controller\data\Item_barter_electr_adv_controller_nohq.paa";
 	uvSource = "tex";
 	class uvTransform
 	{
@@ -56,7 +65,7 @@ class Stage4
 };
 class Stage5
 {
-	texture = "ImportsFromTarkov\IFT_Items\Barter\Electric\adv_controller\data\Item_barter_electr_adv_controller_smdi.paa";
+	texture = "ImportsFromTarkov\IFT_Items\Barter\adv_controller\data\Item_barter_electr_adv_controller_smdi.paa";
 	uvSource = "tex";
 	class uvTransform
 	{
