@@ -111,57 +111,9 @@ class CfgVehicles
 			"ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\data\Pants_wild_Sweatpants_co.paa"
 		};
 	};
-	class IFT_Pants_BOSS_Knight_JoinedBase: IFT_PantsJoined_Base
+	class IFT_Pants_BOSS_Knight_Base: Clothing
 	{
 		displayName="Black Knight Pants";
-		descriptionShort="yerrrrrrrrrrr.";
-		model="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_G.p3d";
-		weight=270;
-		itemSize[]={4,3};
-		itemsCargoSize[]={6,5};
-		quickBarBonus=2;
-		varWetMax=0.4;
-		heatIsolation=0.9;
-		ragQuantity=4;
-		hiddenSelections[]=
-		{
-			"camo"
-		};
-        class DamageSystem
-        {
-            class GlobalHealth
-            {
-                class Health
-                {
-                    hitpoints=70;
-                    healthLevels[]=
-                    {
-                        {1.0,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight.rvmat"}}
-                    };
-                };
-            };
-        };
-		class ClothingTypes
-		{
-			male="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_Joined_M.p3d";
-			female="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_Joined_F.p3d";
-		};
-	};
-	class IFT_Pants_BOSS_Knight_Joined: IFT_Pants_BOSS_Knight_JoinedBase
-	{
-		scope=2;
-		hiddenSelectionsTextures[]=
-		{
-			"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight_co.paa"
-		};
-	};
-	class IFT_Pants_BOSS_Knight_NSBase: Clothing
-	{
-		displayName="Black Knight Pants - No Shoes";
 		descriptionShort="yerrrrrrrrrrr.";
 		model="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_G.p3d";
 		weight=270;
@@ -204,16 +156,77 @@ class CfgVehicles
         };
 		class ClothingTypes
 		{
-			male="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_NS_M.p3d";
-			female="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_NS_F.p3d";
+			male="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_F.p3d";
 		};
 	};
-	class IFT_Pants_BOSS_Knight_NS: IFT_Pants_BOSS_Knight_NSBase
+	class IFT_Pants_BOSS_Knight: IFT_Pants_BOSS_Knight_Base
 	{
 		scope=2;
 		hiddenSelectionsTextures[]=
 		{
 			"ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\data\Pants_BOSS_Blackknight_co.paa"
+		};
+	};
+	class IFT_Pants_UrbanResponder_Base: Clothing
+	{
+		displayName="Urban Responder Pants";
+		descriptionShort="USEC Urban Responder Pants is a Lower-body clothing for USEC operators.";
+		model="\ImportsFromTarkov\IFT_Clothes\Pants\USEC\UrbanResponder\IFT_Pants_USEC_UrbanRespionder_G.p3d";
+		weight=270;
+		itemSize[]={4,3};
+		itemsCargoSize[]={6,5};
+		quickBarBonus=2;
+		varWetMax=0.4;
+		heatIsolation=0.9;
+		ragQuantity=4;
+		inventorySlot[]=
+		{
+			"Legs"
+		};
+		itemInfo[]=
+		{
+			"Clothing",
+			"Legs"
+		};
+		hiddenSelections[]=
+		{
+			"camo"
+		};
+		attachments[]=
+		{
+			"Pistol"
+		};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\UrbanResponder\data\pants_usec_UrbanResponder.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\UrbanResponder\data\pants_usec_UrbanResponder.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\UrbanResponder\data\pants_usec_UrbanResponder.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\UrbanResponder\data\pants_usec_UrbanResponder.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\UrbanResponder\data\pants_usec_UrbanResponder.rvmat"}}
+                    };
+                };
+            };
+        };
+		class ClothingTypes
+		{
+			male="\ImportsFromTarkov\IFT_Clothes\Pants\USEC\UrbanResponder\IFT_Pants_USEC_UrbanRespionder_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Pants\USEC\UrbanResponder\IFT_Pants_USEC_UrbanRespionder_F.p3d";
+		};
+	};
+	class IFT_Pants_UrbanResponder: IFT_Pants_UrbanResponder_Base
+	{
+		scope=2;
+		hiddenSelectionsTextures[]=
+		{
+			"ImportsFromTarkov\IFT_Clothes\Pants\USEC\UrbanResponder\data\pants_usec_UrbanResponder_co.paa"
 		};
 	};
 };

@@ -1,0 +1,16 @@
+MetaFileClass {
+ Name "{450C835ABFEA147B}ImportsFromTarkov/IFT_Scripts/GUI/IFT_Slots.edds"
+ Author "black"
+ ChangeDate -1554271630
+ Configurations {
+  PNGResourceClass PC {
+   SourceFile "IFT_Slots.png"
+  }
+  PNGResourceClass XBOX_ONE : PC {
+  }
+  PNGResourceClass PS4 : PC {
+  }
+  PNGResourceClass LINUX : PC {
+  }
+ }
+}

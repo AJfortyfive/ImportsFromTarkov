@@ -124,7 +124,7 @@ class CfgVehicles
 			};
 		};
 	};
-	class IFT_Hat_BOSScap_: IFT_Hat_BOSScap_ColorBase
+	class IFT_Hat_BOSScap: IFT_Hat_BOSScap_ColorBase
 	{
 		scope=2;
 		hiddenSelectionsTextures[]=

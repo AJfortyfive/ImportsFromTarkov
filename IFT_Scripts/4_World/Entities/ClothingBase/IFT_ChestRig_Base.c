@@ -46,3 +46,4 @@ class IFT_ChestRig_Base extends Vest_Base
     
 };
 class IFT_CR_Thunderbolt_Base extends IFT_ChestRig_Base{};
+class IFT_CR_LBT1961A_Base extends IFT_ChestRig_Base{};

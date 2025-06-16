@@ -7,7 +7,7 @@ class CfgPatches
 		requiredVersion=0.1;
 		requiredAddons[]=
 		{
-			"DZ_Data","DZ_Characters","DZ_Characters_Tops","DZ_Scripts"
+			"DZ_Data","DZ_Characters","DZ_Characters_Tops","DZ_Scripts","IFT_MOD_Scripts","Dogtags_Characters","Dayz_Horse"
 		};
 	};
 };
@@ -16,17 +16,51 @@ class CfgVehicles
     class Man;
     class SurvivorBase: Man
     {
-        attachments[] += 
+        attachments[] = 
         {
+			"Head",
+			"Shoulder",
+			"Melee",
+			"Headgear",
             "Slot_IFT_HeadPhones",
-            "Slot_IFT_ChestRig"
+			"Mask",
+			"Eyewear",
+			"Hands",
+			"LeftHand",
+			"Gloves",
+			"Armband",
+			"Vest",
+            "Slot_IFT_ChestRig",
+			"Body",
+			"Back",
+			"Hips",
+			"Legs",
+			"Feet",
+			"Splint_Right",
+            "Dogtag",
+            "Horse"
 		};
         class InventoryEquipment
         {
-            playerSlots[] += 
+            playerSlots[] = 
 			{
+				"Slot_Shoulder",
+				"Slot_Melee",
+				"Slot_Vest",
                 "Slot_IFT_ChestRig",
-                "Slot_IFT_HeadPhones"
+				"Slot_Body",
+				"Slot_Hips",
+				"Slot_Legs",
+				"Slot_Back",
+				"Slot_Headgear",
+                "Slot_IFT_HeadPhones",
+				"Slot_Mask",
+				"Slot_Eyewear",
+				"Slot_Gloves",
+				"Slot_Feet",
+				"Slot_Armband",
+                "Slot_Dogtag",
+                "Slot_Horse"
 			};
         };
     };
@@ -177,21 +211,6 @@ class CfgVehicles
 		{
 			"Body"
 		};
-	};
-};
-class CfgSlots
-{
-	class Slot_IFT_ChestRig
-	{
-		name="Slot_IFT_ChestRig";
-		displayName="Chest Rig";
-		ghostIcon="";
-	};
-	class Slot_IFT_HeadPhones
-	{
-		name="Slot_IFT_HeadPhones";
-		displayName="HeadPhones";
-		ghostIcon="";
 	};
 };
 class CfgNonAIVehicles

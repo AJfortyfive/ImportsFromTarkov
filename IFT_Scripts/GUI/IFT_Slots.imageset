@@ -1,0 +1,37 @@
+ImageSetClass {
+ Name "IFT_Slots"
+ RefSize 2048 2048
+ Textures {
+  ImageSetTextureClass {
+   mpix 1
+   path "{450C835ABFEA147B}ImportsFromTarkov/IFT_Scripts/GUI/IFT_Slots.edds"
+  }
+ }
+ Images {
+ }
+ Groups {
+  ImageSetGroupClass IFT_Slots {
+   Name "IFT_Slots"
+   Images {
+    ImageSetDefClass IFT_BodyArmor {
+     Name "IFT_BodyArmor"
+     Pos 0 0
+     Size 1024 1024
+     Flags 0
+    }
+    ImageSetDefClass IFT_ChestRig {
+     Name "IFT_ChestRig"
+     Pos 1024 0
+     Size 1024 1024
+     Flags 0
+    }
+    ImageSetDefClass IFT_HP {
+     Name "IFT_HP"
+     Pos 0 1021
+     Size 1024 1024
+     Flags 0
+    }
+   }
+  }
+ }
+}

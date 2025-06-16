@@ -14,7 +14,7 @@ class CfgVehicles
     class IFT_Mask_Balaclava_Wild_ColorBase : Clothing
     {
         displayName="Scav Balaclava";
-        descriptionShort="test";
+        descriptionShort="A definitive woolen balaclava is not only a head-warmer but soul-warmer too for anyone who is too modest for public heroic deeds. Comes in green and white.";
         model="\ImportsFromTarkov\IFT_HeadGear\Masks\balaclava_wild\IFT_Balaclava_Wild_G.p3d";
         inventorySlot[]={"Mask"};
         itemInfo[]={"Clothing", "Mask"};

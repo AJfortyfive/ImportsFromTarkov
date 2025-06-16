@@ -728,7 +728,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Quest_HDD: Inventory_Base
+    class IFT_Quest_HDD: IFT_Barter_HDD
     {
         scope=2;
         displayName="Working Hard Drive";
@@ -970,6 +970,486 @@ class CfgVehicles
             };
         };
     };
+    class IFT_Barter_CircuitBoard: Inventory_Base
+    {
+        scope=2;
+        displayName="Printed Circuit Board";
+        descriptionShort="A universal component in microelectronics. An essential resource for maintaining electronic systems.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Modem\IFT_Modem.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Modem\data\item_barter_electr_modem_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Modem\data\item_barter_electr_modem.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Modem\data\item_barter_electr_modem.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Modem\data\item_barter_electr_modem.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Modem\data\item_barter_electr_modem.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Modem\data\item_barter_electr_modem.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PhasedArray: Inventory_Base
+    {
+        scope=2;
+        displayName="Phased Array Element";
+        descriptionShort="High-tech part of the phased array antenna used in radiolocation systems and radio-electronic warfare systems.";
+        model="ImportsFromTarkov\IFT_Items\Barter\PhaseAntenna\IFT_PhaseAntenna.p3d";
+        itemSize[]={2,2};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PhaseAntenna\data\item_barter_electr_phaseantenna_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PhaseAntenna\data\item_barter_electr_phaseantenna.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PhaseAntenna\data\item_barter_electr_phaseantenna.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PhaseAntenna\data\item_barter_electr_phaseantenna.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PhaseAntenna\data\item_barter_electr_phaseantenna.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PhaseAntenna\data\item_barter_electr_phaseantenna.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PowerCord: Inventory_Base
+    {
+        scope=2;
+        displayName="Power Cord";
+        descriptionShort="An electrical 220v power cable for Personal Computers.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Powercord\IFT_Powercord.p3d";
+        itemSize[]={2,2};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Powercord\data\item_barter_electr_powercord_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Powercord\data\item_barter_electr_powercord.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Powercord\data\item_barter_electr_powercord.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Powercord\data\item_barter_electr_powercord.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Powercord\data\item_barter_electr_powercord.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Powercord\data\item_barter_electr_powercord.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_MilitaryPFilter: Inventory_Base
+    {
+        scope=2;
+        displayName="Military Power Filter";
+        descriptionShort="A military power filter used in armored vehicles.";
+        model="ImportsFromTarkov\IFT_Items\Barter\PowerFilter\IFT_PowerFilter.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PowerFilter\data\item_barter_electr_powerfilter_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PowerFilter\data\item_barter_electr_powerfilter.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PowerFilter\data\item_barter_electr_powerfilter.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PowerFilter\data\item_barter_electr_powerfilter.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PowerFilter\data\item_barter_electr_powerfilter.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PowerFilter\data\item_barter_electr_powerfilter.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PSU: Inventory_Base
+    {
+        scope=2;
+        displayName="Power Supply Unit";
+        descriptionShort="PC power supply unit can be easily converted from powering PCs to a universal charger for all kinds of low-voltage rechargeable batteries and devices.";
+        model="ImportsFromTarkov\IFT_Items\Barter\PSU\IFT_PowerSupplyUnit.p3d";
+        itemSize[]={2,2};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PSU\data\power_supply_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PSU\data\power_supply.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PSU\data\power_supply.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PSU\data\power_supply.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PSU\data\power_supply.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PSU\data\power_supply.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Relay: Inventory_Base
+    {
+        scope=2;
+        displayName="Phase Control Relay";
+        descriptionShort="A device designed to protect an electric motor or electrical installation powered from a three-phase electrical network.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Relay\IFT_Relay.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Relay\data\item_barter_electr_relay_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Relay\data\item_barter_electr_relay.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Relay\data\item_barter_electr_relay.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Relay\data\item_barter_electr_relay.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Relay\data\item_barter_electr_relay.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Relay\data\item_barter_electr_relay.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_RFIDReader: Inventory_Base
+    {
+        scope=2;
+        displayName="UHF RFID Reader";
+        descriptionShort="A high-performance UHF RFID fixed reader. Based on proprietary efficient digital signal processing algorithm, it supports fast tag read/write operation with high identification rate. It can be widely applied in many RFID application systems such as logistics, access control, anti-counterfeit and industrial production process control system.";
+        model="ImportsFromTarkov\IFT_Items\Barter\RFIDReader\IFT_RFIDReader.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\RFIDReader\data\item_barter_electr_rfidreader_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\RFIDReader\data\item_barter_electr_rfidreader.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\RFIDReader\data\item_barter_electr_rfidreader.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\RFIDReader\data\item_barter_electr_rfidreader.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\RFIDReader\data\item_barter_electr_rfidreader.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\RFIDReader\data\item_barter_electr_rfidreader.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SAS: Inventory_Base
+    {
+        scope=2;
+        displayName="SAS Drive";
+        descriptionShort="A reinforced case with SAS hard drive. Used for data storage in military industry.";
+        model="ImportsFromTarkov\IFT_Items\Barter\SAS\IFT_SAS.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\SAS\data\SAS_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\SAS\data\SAS.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\SAS\data\SAS.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\SAS\data\SAS.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\SAS\data\SAS.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\SAS\data\SAS.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Sparkplug: Inventory_Base
+    {
+        scope=2;
+        displayName="Sparkplug";
+        descriptionShort="Spark plugs are used for gasoline internal combustion engines. Ignition of the fuel-air mixture is produced by electric discharge with a voltage of several thousand or tens of thousands of volts, emerging between the electrodes. The plug fires on each round, at one point of the engine operating cycle.";
+        model="ImportsFromTarkov\IFT_Items\Barter\SparkPlug\IFT_SparkPlug.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SSD: Inventory_Base
+    {
+        scope=2;
+        displayName="SSD Drive";
+        descriptionShort="A solid state drive. Used to store data with enhanced read and write performance.";
+        model="ImportsFromTarkov\IFT_Items\Barter\SSD\IFT_SSD.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\SSD\data\SSD_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\SSD\data\SSD.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\SSD\data\SSD.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\SSD\data\SSD.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\SSD\data\SSD.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\SSD\data\SSD.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_IridiumModule: Inventory_Base
+    {
+        scope=2;
+        displayName="Iridium Thermal Module";
+        descriptionShort="An element of the thermal imaging system used in military vehicles.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ThermalModule\IFT_ThermalModule.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ThermalModule\data\item_barter_electr_thermalmodule_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ThermalModule\data\thermalmodule.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ThermalModule\data\thermalmodule.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ThermalModule\data\thermalmodule.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ThermalModule\data\thermalmodule.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ThermalModule\data\thermalmodule.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Toughbook: Inventory_Base
+    {
+        scope=2;
+        displayName="Toughbook Reinforced Laptop";
+        descriptionShort="Laptop in a special protected case. Used by military and private companies in the face of the increased danger of damage to the device.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Toughbook\IFT_Toughbook.p3d";
+        itemSize[]={3,2};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Toughbook\data\item_barter_electr_toughbook_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Toughbook\data\item_barter_electr_toughbook.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Toughbook\data\item_barter_electr_toughbook.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Toughbook\data\item_barter_electr_toughbook.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Toughbook\data\item_barter_electr_toughbook.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Toughbook\data\item_barter_electr_toughbook.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_USBAdapter: Inventory_Base
+    {
+        scope=2;
+        displayName="USB Adapter";
+        descriptionShort="A battery charger with USB output. Used to be an indispensable household item.";
+        model="ImportsFromTarkov\IFT_Items\Barter\USBAdapter\IFT_USBAdapter.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\USBAdapter\data\usb_adapter_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\USBAdapter\data\usb_adapter.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\USBAdapter\data\usb_adapter.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\USBAdapter\data\usb_adapter.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\USBAdapter\data\usb_adapter.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\USBAdapter\data\usb_adapter.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Virtex: Inventory_Base
+    {
+        scope=2;
+        displayName="Virtex Programmable Processor";
+        descriptionShort="Specialized programmable military processor. The product is focused on high-latency broadband applications that require processing a large amount of data and minimal latency.";
+        model="ImportsFromTarkov\IFT_Items\Barter\VirtexProcessor\IFT_VirtexProcessor.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\VirtexProcessor\data\item_barter_electr_virtexprocessor_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\VirtexProcessor\data\item_barter_electr_virtexprocessor.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\VirtexProcessor\data\item_barter_electr_virtexprocessor.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\VirtexProcessor\data\item_barter_electr_virtexprocessor.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\VirtexProcessor\data\item_barter_electr_virtexprocessor.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\VirtexProcessor\data\item_barter_electr_virtexprocessor.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_COFDM: Inventory_Base
+    {
+        scope=2;
+        displayName="COFDM Wireless Transmitter";
+        descriptionShort="A two-way speaking military COFDM wireless AV+data Signal Transmitter SG-C10.";
+        model="ImportsFromTarkov\IFT_Items\Barter\WirelessTransmitter\IFT_WirelessTransmitter.p3d";
+        itemSize[]={2,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\WirelessTransmitter\data\item_barter_electr_wirelesstranmitter_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\WirelessTransmitter\data\item_barter_electr_wirelesstranmitter.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\WirelessTransmitter\data\item_barter_electr_wirelesstranmitter.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\WirelessTransmitter\data\item_barter_electr_wirelesstranmitter.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\WirelessTransmitter\data\item_barter_electr_wirelesstranmitter.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\WirelessTransmitter\data\item_barter_electr_wirelesstranmitter.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Wires: Inventory_Base
+    {
+        scope=2;
+        displayName="Bundle of Wires";
+        descriptionShort="Pieces of various purpose wires. Might be usable for electronic purposes.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Wires\IFT_Barter_Wires.p3d";
+        itemSize[]={2,1};
+        weight=300;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Wires\data\loot_electrik_wires_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Wires\data\loot_electrik_wires.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Wires\data\loot_electrik_wires.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Wires\data\loot_electrik_wires.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Wires\data\loot_electrik_wires.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Wires\data\loot_electrik_wires.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
     //Valuables
     class IFT_Barter_BTC: Inventory_Base
     {
@@ -1164,6 +1644,36 @@ class CfgVehicles
                         {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Diary\data\notebook.rvmat"}},
                         {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Diary\data\notebook.rvmat"}},
                         {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Diary\data\notebook.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Lion: Inventory_Base
+    {
+        scope=2;
+        displayName="Bronze Lion Figurine";
+        descriptionShort="A collectible bronze lion figure. The thing is heavy, seemingly beautiful. Usefuel for either sale or aesthetic pleasure.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Lion\IFT_Lion.p3d";
+        itemSize[]={3,2};
+        weight=720;
+        absorbency=0.3;
+        hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Lion\data\item_barter_valuable_lion_co.paa"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Lion\data\item_barter_valuable_lion.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Lion\data\item_barter_valuable_lion.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Lion\data\item_barter_valuable_lion.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Lion\data\item_barter_valuable_lion.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Lion\data\item_barter_valuable_lion.rvmat"}}
                     };
                 };
             };

@@ -57,17 +57,19 @@ class CfgVehicles
 			};
 		};
     };
-	class IFT_Top_T2_Flanel_JoinedBase: IFT_ShirtsJoined_Base
+	class IFT_Top_T2_Flanel_Base: Clothing
 	{
 		displayName="USEC T2 Flanel";
-		descriptionShort="yerrrrrrrrrrr.";
-		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\IFT_USEC_T2_Flanel_M.p3d";
+		descriptionShort="USEC TIER2 upper is a upper-body clothing for USEC operators.";
+		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\IFT_USEC_T2_Flanel_G.p3d";
+		inventorySlot[]={"Body"}; 
+		itemInfo[]={"Clothing","Body"};
 		weight=270;
 		itemSize[]={4,3};
 		itemsCargoSize[]={6,5};
 		quickBarBonus=2;
 		varWetMax=0.4;
-		heatIsolation=0.9;
+		heatIsolation=0.3;
 		ragQuantity=4;
 		hiddenSelections[]=
 		{
@@ -94,60 +96,10 @@ class CfgVehicles
 		class ClothingTypes
 		{
 			male="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\IFT_USEC_T2_Flanel_M.p3d";
-			female="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\IFT_USEC_T2_Flanel_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\IFT_USEC_T2_Flanel_F.p3d";
 		};
 	};
-	class IFT_Top_T2_Flanel_Joined: IFT_Top_T2_Flanel_JoinedBase
-	{
-		scope=2;
-		hiddenSelectionsTextures[]=
-		{
-			"ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\data\USEC_T2_Flanel_co.paa"
-		};
-	};
-	class IFT_Top_T2_Flanel_NGBase: Clothing
-	{
-		displayName="USEC T2 Flanel";
-		descriptionShort="yerrrrrrrrrrr.";
-		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\IFT_USEC_T2_Flanel_NG_M.p3d";
-		inventorySlot[]={"Body"}; 
-		itemInfo[]={"Clothing","Body"};
-		weight=270;
-		itemSize[]={4,3};
-		itemsCargoSize[]={6,5};
-		quickBarBonus=2;
-		varWetMax=0.4;
-		heatIsolation=0.9;
-		ragQuantity=4;
-		hiddenSelections[]=
-		{
-			"camo"
-		};
-        class DamageSystem
-        {
-            class GlobalHealth
-            {
-                class Health
-                {
-                    hitpoints=70;
-                    healthLevels[]=
-                    {
-                        {1.0,{"ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\data\USEC_T2_Flanel.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\data\USEC_T2_Flanel.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\data\USEC_T2_Flanel.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\data\USEC_T2_Flanel.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\data\USEC_T2_Flanel.rvmat"}}
-                    };
-                };
-            };
-        };
-		class ClothingTypes
-		{
-			male="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\IFT_USEC_T2_Flanel_NG_M.p3d";
-			female="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\IFT_USEC_T2_Flanel_NG_M.p3d";
-		};
-	};
-	class IFT_Top_T2_Flanel_NG: IFT_Top_T2_Flanel_NGBase
+	class IFT_Top_T2_Flanel: IFT_Top_T2_Flanel_Base
 	{
 		scope=2;
 		hiddenSelectionsTextures[]=
@@ -158,16 +110,16 @@ class CfgVehicles
 	class IFT_Top_Usec_T3_Vektor_Base: Clothing
 	{
 		displayName="USEC T3 Vektor";
-		descriptionShort="yerrrrrrrrrrr.";
-		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T3_Vektor\IFT_Shirt_USEC_T3_M.p3d";
+		descriptionShort="USEC VEKTOR is a upper-body clothing for USEC operators.";
+		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T3_Vektor\IFT_Shirt_USEC_T3_G.p3d";
 		inventorySlot[]={"Body"}; 
 		itemInfo[]={"Clothing","Body"};
 		weight=270;
 		itemSize[]={4,3};
 		itemsCargoSize[]={6,5};
 		quickBarBonus=2;
-		varWetMax=0.4;
-		heatIsolation=0.9;
+		varWetMax=0.1;
+		heatIsolation=0.3;
 		ragQuantity=4;
 		hiddenSelections[]=
 		{
@@ -195,7 +147,7 @@ class CfgVehicles
 		class ClothingTypes
 		{
 			male="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T3_Vektor\IFT_Shirt_USEC_T3_M.p3d";
-			female="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T3_Vektor\IFT_Shirt_USEC_T3_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T3_Vektor\IFT_Shirt_USEC_T3_F.p3d";
 		};
 	};
 	class IFT_Top_Usec_T3_Vektor: IFT_Top_Usec_T3_Vektor_Base
@@ -209,16 +161,16 @@ class CfgVehicles
 	class IFT_Top_Usec_Hoody_Base: Clothing
 	{
 		displayName="USEC Hoody";
-		descriptionShort="yerrrrrrrrrrr.";
-		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_Hoody\IFT_Shirt_USEC_Hoody_M.p3d";
+		descriptionShort="USEC Urban Responder upper is a upper-body clothing for USEC operators.";
+		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_Hoody\IFT_Shirt_USEC_Hoody_G.p3d";
 		inventorySlot[]={"Body"}; 
 		itemInfo[]={"Clothing","Body"};
 		weight=270;
 		itemSize[]={4,3};
 		itemsCargoSize[]={6,5};
 		quickBarBonus=2;
-		varWetMax=0.4;
-		heatIsolation=0.9;
+		varWetMax=0.5;
+		heatIsolation=0.7;
 		ragQuantity=4;
 		hiddenSelections[]=
 		{
@@ -245,7 +197,7 @@ class CfgVehicles
 		class ClothingTypes
 		{
 			male="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_Hoody\IFT_Shirt_USEC_Hoody_M.p3d";
-			female="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_Hoody\IFT_Shirt_USEC_Hoody_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_Hoody\IFT_Shirt_USEC_Hoody_F.p3d";
 		};
 	};
 	class IFT_Top_Usec_Hoody: IFT_Top_Usec_Hoody_Base
@@ -259,8 +211,8 @@ class CfgVehicles
 	class IFT_Top_Boss_BigPipe_Base: Clothing
 	{
 		displayName="Big Pipes Shirt";
-		descriptionShort="yerrrrrrrrrrr.";
-		model="\ImportsFromTarkov\IFT_Clothes\Tops\Boss\BOSS_BigPipe\IFT_BOSS_BigPipeShirt_M.p3d";
+		descriptionShort="BOSS Big Pipe upper is a upper-body clothing for GOON Member Big Pipe.";
+		model="\ImportsFromTarkov\IFT_Clothes\Tops\Boss\BOSS_BigPipe\IFT_BOSS_BigPipeShirt_G.p3d";
 		inventorySlot[]={"Body"}; 
 		itemInfo[]={"Clothing","Body"};
 		weight=270;
@@ -268,7 +220,7 @@ class CfgVehicles
 		itemsCargoSize[]={6,5};
 		quickBarBonus=2;
 		varWetMax=0.4;
-		heatIsolation=0.9;
+		heatIsolation=0.3;
 		ragQuantity=4;
 		hiddenSelections[]=
 		{
@@ -296,7 +248,7 @@ class CfgVehicles
 		class ClothingTypes
 		{
 			male="\ImportsFromTarkov\IFT_Clothes\Tops\Boss\BOSS_BigPipe\IFT_BOSS_BigPipeShirt_M.p3d";
-			female="\ImportsFromTarkov\IFT_Clothes\Tops\Boss\BOSS_BigPipe\IFT_BOSS_BigPipeShirt_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Tops\Boss\BOSS_BigPipe\IFT_BOSS_BigPipeShirt_F.p3d";
 		};
 	};
 	class IFT_Top_Boss_BigPipe: IFT_Top_Boss_BigPipe_Base
@@ -309,17 +261,17 @@ class CfgVehicles
 	};
 	class IFT_Top_Bear_Instructor_Base: Clothing
 	{
-		displayName="Bear Instructor";
-		descriptionShort="yerrrrrrrrrrr.";
-		model="\ImportsFromTarkov\IFT_Clothes\Tops\Bear\Instructor\IFT_Shirt_Bear_Instructor_M.p3d";
+		displayName="BEAR Instructor Shirt";
+		descriptionShort="BEAR Instructor upper is a upper-body clothing for BEAR operators.";
+		model="\ImportsFromTarkov\IFT_Clothes\Tops\Bear\Instructor\IFT_Shirt_Bear_Instructor_G.p3d";
 		inventorySlot[]={"Body"}; 
 		itemInfo[]={"Clothing","Body"};
 		weight=270;
 		itemSize[]={4,3};
 		itemsCargoSize[]={6,5};
 		quickBarBonus=2;
-		varWetMax=0.4;
-		heatIsolation=0.9;
+		varWetMax=0.6;
+		heatIsolation=0.3;
 		ragQuantity=4;
 		hiddenSelections[]=
 		{
@@ -346,7 +298,7 @@ class CfgVehicles
 		class ClothingTypes
 		{
 			male="\ImportsFromTarkov\IFT_Clothes\Tops\Bear\Instructor\IFT_Shirt_Bear_Instructor_M.p3d";
-			female="\ImportsFromTarkov\IFT_Clothes\Tops\Bear\Instructor\IFT_Shirt_Bear_Instructor_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Tops\Bear\Instructor\IFT_Shirt_Bear_Instructor_F.p3d";
 		};
 	};
 	class IFT_Top_Bear_Instructor: IFT_Top_Bear_Instructor_Base
@@ -359,9 +311,9 @@ class CfgVehicles
 	};
 	class IFT_Top_Usec_CombatShirt_Base: Clothing
 	{
-		displayName="USEC Infiltrator";
-		descriptionShort="yerrrrrrrrrrr.";
-		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_CombatShirt_Infiltrator\IFT_Shirt_CombatShirt_Infiltrator_M.p3d";
+		displayName="USEC Woodland Infiltrator";
+		descriptionShort="USEC Woodland Infiltrator upper is a upper-body clothing for USEC operators.";
+		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_CombatShirt_Infiltrator\IFT_Shirt_CombatShirt_Infiltrator_G.p3d";
 		inventorySlot[]={"Body"}; 
 		itemInfo[]={"Clothing","Body"};
 		weight=270;
@@ -369,7 +321,7 @@ class CfgVehicles
 		itemsCargoSize[]={6,5};
 		quickBarBonus=2;
 		varWetMax=0.4;
-		heatIsolation=0.9;
+		heatIsolation=0.4;
 		ragQuantity=4;
 		hiddenSelections[]=
 		{
@@ -396,7 +348,7 @@ class CfgVehicles
 		class ClothingTypes
 		{
 			male="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_CombatShirt_Infiltrator\IFT_Shirt_CombatShirt_Infiltrator_M.p3d";
-			female="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_CombatShirt_Infiltrator\IFT_Shirt_CombatShirt_Infiltrator_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_CombatShirt_Infiltrator\IFT_Shirt_CombatShirt_Infiltrator_F.p3d";
 		};
 	};
 	class IFT_Top_Usec_CombatShirt: IFT_Top_Usec_CombatShirt_Base
@@ -405,6 +357,56 @@ class CfgVehicles
 		hiddenSelectionsTextures[]=
 		{
 			"ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_CombatShirt_Infiltrator\data\Tshirt_usec_CombatShirt_co.paa"
+		};
+	};
+	class IFT_Top_Usec_Softshell_Base: Clothing
+	{
+		displayName="USEC Softshell";
+		descriptionShort="USEC Softshell Flexion is a upper-body clothing for USEC operators.";
+		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_SoftShell\IFT_Shirt_Usec_SoftShell_G.p3d";
+		inventorySlot[]={"Body"}; 
+		itemInfo[]={"Clothing","Body"};
+		weight=270;
+		itemSize[]={4,3};
+		itemsCargoSize[]={6,5};
+		quickBarBonus=2;
+		varWetMax=0.2;
+		heatIsolation=0.9;
+		ragQuantity=4;
+		hiddenSelections[]=
+		{
+			"camo"
+		};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_SoftShell\data\Top_usec_softshell.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_SoftShell\data\Top_usec_softshell.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_SoftShell\data\Top_usec_softshell.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_SoftShell\data\Top_usec_softshell.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_SoftShell\data\Top_usec_softshell.rvmat"}}
+                    };
+                };
+            };
+        };
+		class ClothingTypes
+		{
+			male="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_SoftShell\IFT_Shirt_Usec_SoftShell_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_SoftShell\IFT_Shirt_Usec_SoftShell_F.p3d";
+		};
+	};
+	class IFT_Top_Usec_Softshell: IFT_Top_Usec_Softshell_Base
+	{
+		scope=2;
+		hiddenSelectionsTextures[]=
+		{
+			"ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_SoftShell\data\Top_usec_softshell_co.paa"
 		};
 	};
 };
