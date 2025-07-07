@@ -38,3 +38,5 @@ class EFZ_ZmbM_Base: ZombieMaleBase
     }  
 };
 class EFZ_ZmbM_USEC1_Base: EFZ_ZmbM_Base{};
+class EFZ_ZmbM_Tagilla_Base: EFZ_ZmbM_Base{};
+class EFZ_ZmbM_LabPersonnel_Base: EFZ_ZmbM_Base{};
