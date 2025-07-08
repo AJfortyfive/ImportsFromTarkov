@@ -175,10 +175,12 @@ if (![string]::IsNullOrEmpty($gFile) -and (Test-Path $gFile)) {
         for ($y = 0; $y -lt $gBitmap.Height; $y++) {
             $color = $gBitmap.GetPixel($x, $y)
             $alphaColor = $alphaBitmap.GetPixel($x, $y).R
-            $newColor = [System.Drawing.Color]::FromArgb(255, 255, $color.G, $alphaColor)  # Red = 255, Green = unchanged, Blue = alpha from diffuse
+            $newColor = [System.Drawing.Color]::FromArgb(255, 255, $alphaColor, $color.G)  # Red = 255, Green = diffuse alpha, Blue = gloss
             $gBitmap.SetPixel($x, $y, $newColor)
         }
     }
+
+
 
     # Save the gloss map as "_smdi.png"
     $outputFile = Get-OutputFileName -inputFile $gFile -suffix '_smdi'
