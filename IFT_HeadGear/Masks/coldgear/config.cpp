@@ -18,7 +18,6 @@ class CfgVehicles
         model="\ImportsFromTarkov\IFT_HeadGear\Masks\coldgear\IFT_ColdGear_G.p3d";
         inventorySlot[]={"Mask"};
         itemInfo[]={"Clothing", "Mask"};
-        rotationFlags=17;
         weight=300;
         itemSize[]={2, 2};
         ragQuantity=2;

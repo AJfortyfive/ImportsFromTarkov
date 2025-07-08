@@ -13,7 +13,7 @@ class CfgVehicles
 	class Clothing;
 	class IFT_DummyShoes: Clothing
 	{
-		scope = 2;
+		scope = 0;
 		displayName = "Dummy Shoes";
 		descriptionShort = "Test";
 		model = "\ImportsFromTarkov\IFT_Clothes\Dummy\IFT_DummyShoes.p3d";
@@ -33,6 +33,7 @@ class CfgVehicles
 	};
 	class IFT_PantsJoined_Base: Clothing
     {
+		scope = 0;
         pantHasShoes=1; 
 		repairableWithKits[]={5,2};
 		repairCosts[]={30,25};
@@ -65,8 +66,9 @@ class CfgVehicles
     };
 	class IFT_Pants_Wild_Sweatpants_JoinedBase: IFT_PantsJoined_Base
 	{
-		displayName="USEC T2 Flanel";
-		descriptionShort="yerrrrrrrrrrr.";
+		scope = 0;
+		displayName="DO NOT USE.";
+		descriptionShort="DO NOT USE.";
 		model="\ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\IFT_Pants_Wild_Sweatpants_M.p3d";
 		weight=270;
 		itemSize[]={4,3};
@@ -105,7 +107,7 @@ class CfgVehicles
 	};
 	class IFT_Pants_Wild_Sweatpants_Joined: IFT_Pants_Wild_Sweatpants_JoinedBase
 	{
-		scope=2;
+		scope=0;
 		hiddenSelectionsTextures[]=
 		{
 			"ImportsFromTarkov\IFT_Clothes\Pants\Wild_Sweatpants\data\Pants_wild_Sweatpants_co.paa"
@@ -113,6 +115,7 @@ class CfgVehicles
 	};
 	class IFT_Pants_BOSS_Knight_Base: Clothing
 	{
+		scope = 0;
 		displayName="Black Knight Pants";
 		descriptionShort="yerrrrrrrrrrr.";
 		model="\ImportsFromTarkov\IFT_Clothes\Pants\Boss_Knight\IFT_Pants_Boss_Knight_G.p3d";
@@ -170,6 +173,7 @@ class CfgVehicles
 	};
 	class IFT_Pants_UrbanResponder_Base: Clothing
 	{
+		scope = 0;
 		displayName="Urban Responder Pants";
 		descriptionShort="USEC Urban Responder Pants is a Lower-body clothing for USEC operators.";
 		model="\ImportsFromTarkov\IFT_Clothes\Pants\USEC\UrbanResponder\IFT_Pants_USEC_UrbanRespionder_G.p3d";

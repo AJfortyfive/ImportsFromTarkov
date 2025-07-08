@@ -1,6 +1,6 @@
 class IFT_ArmoredRig_Base extends Vest_Base
 {
-/*
+/* This didnt work as intended, so it is commented out.
     bool CanWearWith(EntityAI attachment, int slotID)
     {
         switch (slotID)

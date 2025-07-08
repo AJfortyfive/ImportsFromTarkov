@@ -13,7 +13,7 @@ class CfgVehicles
 	class Clothing;
 	class IFT_DummyGloves: Clothing
 	{
-		scope = 2;
+		scope = 0;
 		displayName = "Dummy Gloves";
 		descriptionShort = "Test";
 		model = "\ImportsFromTarkov\IFT_Clothes\Dummy\IFT_DummyGloves.p3d";
@@ -32,6 +32,7 @@ class CfgVehicles
 	};
 	class IFT_ShirtsJoined_Base: Clothing
     {
+		scope = 0;
         itemSize[]={4,4};
         itemsCargoSize[]={7,6}; 
 		inventorySlot[]={"Body"}; 
@@ -59,6 +60,7 @@ class CfgVehicles
     };
 	class IFT_Top_T2_Flanel_Base: Clothing
 	{
+		scope = 0;
 		displayName="USEC T2 Flanel";
 		descriptionShort="USEC TIER2 upper is a upper-body clothing for USEC operators.";
 		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T2_Flanel\IFT_USEC_T2_Flanel_G.p3d";
@@ -109,6 +111,7 @@ class CfgVehicles
 	};
 	class IFT_Top_Usec_T3_Vektor_Base: Clothing
 	{
+		scope = 0;
 		displayName="USEC T3 Vektor";
 		descriptionShort="USEC VEKTOR is a upper-body clothing for USEC operators.";
 		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\USEC_T3_Vektor\IFT_Shirt_USEC_T3_G.p3d";
@@ -160,6 +163,7 @@ class CfgVehicles
 	};
 	class IFT_Top_Usec_Hoody_Base: Clothing
 	{
+		scope = 0;
 		displayName="USEC Hoody";
 		descriptionShort="USEC Urban Responder upper is a upper-body clothing for USEC operators.";
 		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_Hoody\IFT_Shirt_USEC_Hoody_G.p3d";
@@ -210,6 +214,7 @@ class CfgVehicles
 	};
 	class IFT_Top_Boss_BigPipe_Base: Clothing
 	{
+		scope = 0;
 		displayName="Big Pipes Shirt";
 		descriptionShort="BOSS Big Pipe upper is a upper-body clothing for GOON Member Big Pipe.";
 		model="\ImportsFromTarkov\IFT_Clothes\Tops\Boss\BOSS_BigPipe\IFT_BOSS_BigPipeShirt_G.p3d";
@@ -261,6 +266,7 @@ class CfgVehicles
 	};
 	class IFT_Top_Bear_Instructor_Base: Clothing
 	{
+		scope = 0;
 		displayName="BEAR Instructor Shirt";
 		descriptionShort="BEAR Instructor upper is a upper-body clothing for BEAR operators.";
 		model="\ImportsFromTarkov\IFT_Clothes\Tops\Bear\Instructor\IFT_Shirt_Bear_Instructor_G.p3d";
@@ -311,6 +317,7 @@ class CfgVehicles
 	};
 	class IFT_Top_Usec_CombatShirt_Base: Clothing
 	{
+		scope = 0;
 		displayName="USEC Woodland Infiltrator";
 		descriptionShort="USEC Woodland Infiltrator upper is a upper-body clothing for USEC operators.";
 		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_CombatShirt_Infiltrator\IFT_Shirt_CombatShirt_Infiltrator_G.p3d";
@@ -361,6 +368,7 @@ class CfgVehicles
 	};
 	class IFT_Top_Usec_Softshell_Base: Clothing
 	{
+		scope = 0;
 		displayName="USEC Softshell";
 		descriptionShort="USEC Softshell Flexion is a upper-body clothing for USEC operators.";
 		model="\ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_SoftShell\IFT_Shirt_Usec_SoftShell_G.p3d";

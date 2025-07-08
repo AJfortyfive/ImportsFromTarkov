@@ -47,6 +47,8 @@ class cfgVehicles
 		weight = 5000;
 		varWetMax=0.05;
 		heatIsolation=0.5;
+		itemSize[] = {4, 4};
+		itemsCargoSize[] = {4, 4};
 		hiddenSelections[] = {"camo"};
         hiddenSelectionsMaterials[]=
 		{
@@ -120,6 +122,8 @@ class cfgVehicles
 		weight = 5000;
 		varWetMax=0.05;
 		heatIsolation=0.5;
+		itemSize[] = {4, 4};
+		itemsCargoSize[] = {5, 4};
 		hiddenSelections[] = {"camo_vest","camo_attach"};
         hiddenSelectionsMaterials[]=
 		{
@@ -196,7 +200,8 @@ class cfgVehicles
 		itemInfo[] = {"Clothing", "Vest"};
 		quickBarBonus = 2;
 		weight = 5000;
-		itemSize[] = {4, 5};
+		itemSize[] = {4, 4};
+		itemsCargoSize[] = {4, 3};
 		varWetMax=0.05;
 		heatIsolation=0.5;
 		repairableWithKits[]={3};
@@ -339,6 +344,8 @@ class cfgVehicles
 		weight = 5000;
 		varWetMax=0.05;
 		heatIsolation=0.5;
+		itemSize[] = {4, 4};
+		itemsCargoSize[] = {5, 2};
 		hiddenSelections[] = {"camo"};
         hiddenSelectionsMaterials[]=
 		{

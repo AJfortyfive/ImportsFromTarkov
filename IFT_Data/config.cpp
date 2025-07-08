@@ -7,7 +7,7 @@ class CfgPatches
 		requiredVersion=0.1;
 		requiredAddons[]=
 		{
-			"DZ_Data","DZ_Characters","DZ_Characters_Tops","DZ_Scripts","IFT_MOD_Scripts","Dogtags_Characters","Dayz_Horse"
+			"DZ_Data","DZ_Characters","DZ_Characters_Tops","DZ_Scripts","IFT_MOD_Scripts"//,"Dogtags_Characters","Dayz_Horse"
 		};
 	};
 };
@@ -36,9 +36,9 @@ class CfgVehicles
 			"Hips",
 			"Legs",
 			"Feet",
-			"Splint_Right",
-            "Dogtag",
-            "Horse"
+			"Splint_Right"//,
+            //"Dogtag",
+            //"Horse"
 		};
         class InventoryEquipment
         {
@@ -58,9 +58,9 @@ class CfgVehicles
 				"Slot_Eyewear",
 				"Slot_Gloves",
 				"Slot_Feet",
-				"Slot_Armband",
-                "Slot_Dogtag",
-                "Slot_Horse"
+				"Slot_Armband"//,
+                //"Slot_Dogtag",
+                //"Slot_Horse"
 			};
         };
     };

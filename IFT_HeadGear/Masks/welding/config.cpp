@@ -14,11 +14,10 @@ class CfgVehicles
     class IFT_Mask_Welding_ColorBase : Clothing
     {
         displayName="Welding Mask";
-        descriptionShort="test";
-        model="\ImportsFromTarkov\IFT_HeadGear\Masks\welding\IFT_WeldingMask_M.p3d";
+        descriptionShort="An armored steel welding mask of Tagilla - the Bossman of Factory. Painted with the special UBEY (KILL) art.";
+        model="\ImportsFromTarkov\IFT_HeadGear\Masks\welding\IFT_WeldingMask_G.p3d";
         inventorySlot[]={"Mask"};
         itemInfo[]={"Clothing", "Mask"};
-        rotationFlags=17;
         weight=300;
         itemSize[]={2, 2};
         ragQuantity=2;
@@ -49,7 +48,7 @@ class CfgVehicles
         class ClothingTypes
         {
             male="\ImportsFromTarkov\IFT_HeadGear\Masks\welding\IFT_WeldingMask_M.p3d";
-            female="\ImportsFromTarkov\IFT_HeadGear\Masks\welding\IFT_WeldingMask_M.p3d";
+            female="\ImportsFromTarkov\IFT_HeadGear\Masks\welding\IFT_WeldingMask_F.p3d";
         };
         class Protection
         {
@@ -80,6 +79,7 @@ class CfgVehicles
     class IFT_Mask_Welding_Gorilla : IFT_Mask_Welding_ColorBase
     {
         scope=2;
+        descriptionShort="An armored steel welding mask of Tagilla - the Bossman of Factory. Painted with the special (Gorilla) art.";
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_HeadGear\Masks\welding\data\facecover_welding_gorilla_co.paa"};
     };
 };

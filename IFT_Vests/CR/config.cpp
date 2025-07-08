@@ -48,6 +48,8 @@ class cfgVehicles
 		quickBarBonus = 2;
 		varWetMax=0.05;
 		heatIsolation=0.5;
+		itemSize[] = {4, 4};
+		itemsCargoSize[] = {4, 4};
 		hiddenSelections[] = {"camo"};
         hiddenSelectionsMaterials[]=
 		{
@@ -93,6 +95,8 @@ class cfgVehicles
 		quickBarBonus = 2;
 		varWetMax=0.05;
 		heatIsolation=0.5;
+		itemSize[] = {4, 4};
+		itemsCargoSize[] = {6, 3};
 		hiddenSelections[] = {"camo"};
         hiddenSelectionsMaterials[]=
 		{

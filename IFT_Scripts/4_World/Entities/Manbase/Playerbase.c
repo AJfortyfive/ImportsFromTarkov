@@ -1,5 +1,9 @@
 modded class PlayerBase 
 {
+    /* Create dummy gloves and shoes when a shirt or pants is attached.
+    * If you want this to work you need to uncomment this code and then esure the scopes in config are set to 2 respectively
+    * Terrible implementation, but it works for Tarkov's clothing.
+
     override void EEItemAttached( EntityAI item, string slot_name ) 
     {
         super.EEItemAttached( item, slot_name );
@@ -46,6 +50,7 @@ modded class PlayerBase
             }    
         }
     }
+       */
     override void SwitchItemSelectionTexture(EntityAI item, string slot_name)
     {
         super.SwitchItemSelectionTexture(item,slot_name);
@@ -94,7 +99,7 @@ modded class PlayerBase
 
         return super.CanReceiveAttachment(attachment, slotId);
     }  
-
+    /*  
 	override bool CanDisplayAttachmentSlot( int slot_id )
 	{
 		if (!super.CanDisplayAttachmentSlot(slot_id))
@@ -109,4 +114,5 @@ modded class PlayerBase
         
         return true;
     }	
+    */
 }
