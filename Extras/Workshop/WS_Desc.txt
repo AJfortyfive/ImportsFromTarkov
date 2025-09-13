@@ -1,0 +1,12 @@
+
+[h1]Disclaimer[/h1]
+This Steam Workshop mod contains content originally created and owned by [b][Battlestate Games Limited][/b]. All intellectual property rights remain with [b][Battlestate Games Limited][/b], and this mod is [b]not affiliated with, endorsed by, or sponsored by[/b] them in any way.
+
+This mod is distributed [b]free of charge[/b] and is [b]not for sale[/b] under any circumstances. The content within this mod [b]may not be monetized, resold, or otherwise used for commercial purposes[/b]. However, it [b]may be used on monetized DayZ servers[/b] that are [url=https://www.bohemia.net/monetization/approved/dayz]registered, approved, and publicly listed on Bohemia Interactive’s official whitelist[/url].
+
+Use of this mod on monetized servers must fully comply with [url=https://www.bohemia.net/monetization]Bohemia Interactive’s Monetization Guidelines[/url], including restrictions on gameplay-affecting perks and paywalled content.
+
+This mod will also be published on [b]GitHub[/b] as a [i]non-commercial learning resource[/i] for DayZ modders. It is shared to foster skill development and collaboration within the DayZ community.
+
+To support the original creators, you can purchase and download their work from the official website:  
+[url]https://www.escapefromtarkov.com/purchase[/url]

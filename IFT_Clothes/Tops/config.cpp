@@ -417,4 +417,55 @@ class CfgVehicles
 			"ImportsFromTarkov\IFT_Clothes\Tops\Usec\Usec_SoftShell\data\Top_usec_softshell_co.paa"
 		};
 	};
+	class IFT_Top_Cultist_01_Base: Clothing
+	{
+		scope = 0;
+		displayName="Cultist Coat";
+		descriptionShort="Test.";
+		model="\ImportsFromTarkov\IFT_Clothes\Tops\Cultists\IFT_Cultist01_M.p3d";
+		inventorySlot[]={"Body"}; 
+		itemInfo[]={"Clothing","Body"};
+		weight=270;
+		itemSize[]={4,3};
+		itemsCargoSize[]={6,5};
+		quickBarBonus=2;
+		varWetMax=0.2;
+		heatIsolation=0.9;
+		ragQuantity=4;
+		hiddenSelections[]=
+		{
+			"camo"
+		};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Clothes\Tops\Cultists\data\Top_Cultist_01.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Clothes\Tops\Cultists\data\Top_Cultist_01.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Clothes\Tops\Cultists\data\Top_Cultist_01.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Clothes\Tops\Cultists\data\Top_Cultist_01.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Clothes\Tops\Cultists\data\Top_Cultist_01.rvmat"}}
+                    };
+                };
+            };
+        };
+		class ClothingTypes
+		{
+			male="\ImportsFromTarkov\IFT_Clothes\Tops\Cultists\IFT_Cultist01_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Tops\Cultists\IFT_Cultist01_M.p3d";
+		};
+	};
+	class IFT_Top_Cultist_01: IFT_Top_Cultist_01_Base
+	{
+		scope=2;
+		hiddenSelectionsTextures[]=
+		{
+			"ImportsFromTarkov\IFT_Clothes\Tops\Cultists\data\Top_Cultist_01_co.paa"
+		};
+	};
 };

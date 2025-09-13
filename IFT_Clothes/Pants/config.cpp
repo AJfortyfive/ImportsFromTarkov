@@ -233,4 +233,136 @@ class CfgVehicles
 			"ImportsFromTarkov\IFT_Clothes\Pants\USEC\UrbanResponder\data\pants_usec_UrbanResponder_co.paa"
 		};
 	};
+	class IFT_Pants_USEC_Velocity_Base: Clothing
+	{
+		scope = 0;
+		displayName="Velocity Pants";
+		descriptionShort="USEC Velocity Pants is a Lower-body clothing for USEC operators.";
+		model="\ImportsFromTarkov\IFT_Clothes\Pants\USEC\Velocity\IFT_Pants_Usec_Velocity_M.p3d";
+		weight=270;
+		itemSize[]={4,3};
+		itemsCargoSize[]={6,5};
+		quickBarBonus=2;
+		varWetMax=0.4;
+		heatIsolation=0.9;
+		ragQuantity=4;
+		inventorySlot[]=
+		{
+			"Legs"
+		};
+		itemInfo[]=
+		{
+			"Clothing",
+			"Legs"
+		};
+		hiddenSelections[]=
+		{
+			"camo"
+		};
+		attachments[]=
+		{
+			"Pistol"
+		};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\Velocity\data\Bottom_USEC_Velocity.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\Velocity\data\Bottom_USEC_Velocity.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\Velocity\data\Bottom_USEC_Velocity.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\Velocity\data\Bottom_USEC_Velocity.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\Velocity\data\Bottom_USEC_Velocity.rvmat"}}
+                    };
+                };
+            };
+        };
+		class ClothingTypes
+		{
+			male="\ImportsFromTarkov\IFT_Clothes\Pants\USEC\Velocity\IFT_Pants_Usec_Velocity_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Pants\USEC\Velocity\IFT_Pants_Usec_Velocity_M.p3d";
+		};
+	};
+	class IFT_Pants_USEC_Velocity_Grey: IFT_Pants_USEC_Velocity_Base
+	{
+		scope=2;
+		hiddenSelectionsTextures[]=
+		{
+			"ImportsFromTarkov\IFT_Clothes\Pants\USEC\Velocity\data\Bottom_USEC_Velocity_grey_co.paa"
+		};
+	};
+	class IFT_Pants_USEC_Velocity_OD: IFT_Pants_USEC_Velocity_Base
+	{
+		scope=2;
+		hiddenSelectionsTextures[]=
+		{
+			"ImportsFromTarkov\IFT_Clothes\Pants\USEC\Velocity\data\Bottom_USEC_Velocity_OD_co.paa"
+		};
+	};
+	class IFT_Pants_USEC_DeepRecon_Base: Clothing
+	{
+		scope = 0;
+		displayName="Velocity Pants";
+		descriptionShort="USEC Velocity Pants is a Lower-body clothing for USEC operators.";
+		model="\ImportsFromTarkov\IFT_Clothes\Pants\USEC\DeepRecon\IFT_USEC_DeepRecon_M.p3d";
+		weight=270;
+		itemSize[]={4,3};
+		itemsCargoSize[]={6,5};
+		quickBarBonus=2;
+		varWetMax=0.4;
+		heatIsolation=0.9;
+		ragQuantity=4;
+		inventorySlot[]=
+		{
+			"Legs"
+		};
+		itemInfo[]=
+		{
+			"Clothing",
+			"Legs"
+		};
+		hiddenSelections[]=
+		{
+			"camo"
+		};
+		attachments[]=
+		{
+			"Pistol"
+		};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\DeepRecon\data\Pants_USEC_DeepRecon2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\DeepRecon\data\Pants_USEC_DeepRecon2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\DeepRecon\data\Pants_USEC_DeepRecon2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\DeepRecon\data\Pants_USEC_DeepRecon2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Clothes\Pants\USEC\DeepRecon\data\Pants_USEC_DeepRecon2.rvmat"}}
+                    };
+                };
+            };
+        };
+		class ClothingTypes
+		{
+			male="\ImportsFromTarkov\IFT_Clothes\Pants\USEC\DeepRecon\IFT_USEC_DeepRecon_M.p3d";
+			female="\ImportsFromTarkov\IFT_Clothes\Pants\USEC\DeepRecon\IFT_USEC_DeepRecon_M.p3d";
+		};
+	};
+	class IFT_Pants_USEC_DeepRecon: IFT_Pants_USEC_DeepRecon_Base
+	{
+		scope=2;
+		hiddenSelectionsTextures[]=
+		{
+			"ImportsFromTarkov\IFT_Clothes\Pants\USEC\DeepRecon\data\Pants_USEC_DeepRecon_co.paa"
+		};
+	};
 };
