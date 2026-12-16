@@ -1537,5 +1537,185 @@ class CfgVehicles
             };
         };
     };
+    class IFT_Food_FrenchBakeryBaguette: Crackers
+    {
+        scope=2;
+        displayName="French bakery baguette";
+        descriptionShort="A traditional French baguette baked in full compliance with the 1993 French Bread Decree. Many TerraGroup employees were willing to take quite a detour on their way to work just to pick one up. It's easily recognized by the distinctive ""Cocaoo_"" stamp the baker marked on every loaf.";
+        model="ImportsFromTarkov\IFT_Items\Consumables\Food\Baguette\IFT_Baguette.p3d";
+        itemSize[]={3,1};
+        weight=250;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Baguette\data\ift_item_food_baguette_loot_lod0_ceeeeee_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Baguette\data\ift_item_food_baguette_loot_lod0.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Baguette\data\ift_item_food_baguette_loot_lod0.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Baguette\data\ift_item_food_baguette_loot_lod0.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Baguette\data\ift_item_food_baguette_loot_lod0.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Baguette\data\ift_item_food_baguette_loot_lod0.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Baguette\data\ift_item_food_baguette_loot_lod0.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Food_CanOfGigaBeefMeat: IFT_FoodCan_Base
+    {
+        scope=2;
+        displayName="Can of GigaBeef meat";
+        descriptionShort="A special edition, oversized can of GigaBeef, made to a traditional British recipe. Some say a meal of this quality even helps you think more clearly… though results may vary.";
+        model="ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\IFT_Gigabeef.p3d";
+        itemSize[]={2,2};
+        weight=1450;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Food_CanOfGigaBeefMeat_Opened: IFT_FoodCan_Opened_Base
+    {
+        scope=2;
+        displayName="Can of GigaBeef meat";
+        descriptionShort="A special edition, oversized can of GigaBeef, made to a traditional British recipe. Some say a meal of this quality even helps you think more clearly… though results may vary.";
+        model="ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\IFT_Gigabeef.p3d";
+        itemSize[]={2,2};
+        weight=1450;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Consumables\Food\Gigabeef\data\ift_item_food_gigabeef_loot_lod0.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Food_CanOfDuckPate: IFT_FoodCan_Base
+    {
+        scope=2;
+        displayName="Can of duck pate";
+        descriptionShort="A spreadable meat product made from cooked ingredients, produced by Norvinsk Poultry Plant. No ducks were harmed in the making. Probably.";
+        model="ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\IFT_PateDuck.p3d";
+        itemSize[]={1,1};
+        weight=340;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0_cb2b2b2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Food_CanOfDuckPate_Opened: IFT_FoodCan_Opened_Base
+    {
+        scope=2;
+        displayName="Can of duck pate";
+        descriptionShort="A spreadable meat product made from cooked ingredients, produced by Norvinsk Poultry Plant. No ducks were harmed in the making. Probably.";
+        model="ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\IFT_PateDuck.p3d";
+        itemSize[]={1,1};
+        weight=340;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0_cb2b2b2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Consumables\Food\PateDuck\data\ift_item_food_pate_duck_lod0.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Drink_BottleOfYMXCWater: WaterBottle
+    {
+        scope=2;
+        displayName="Bottle of YMXC water";
+        descriptionShort="A bottle of water from the limited-edition YMXC series released to commemorate the first international marathon held in Tarkov. The race was won by a runner from China, who was the first to reach the finish line at the southern port terminal.";
+        model="ImportsFromTarkov\IFT_Items\Consumables\Drinks\WaterSkeleton\IFT_WaterSkeleton.p3d";
+        itemSize[]={1,2};
+        weight=750;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\WaterSkeleton\data\ift_item_drink_water_skeleton_lod0_ce7e7e7_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\WaterSkeleton\data\ift_item_drink_water_skeleton_lod0.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Consumables\Drinks\WaterSkeleton\data\ift_item_drink_water_skeleton_lod0.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Consumables\Drinks\WaterSkeleton\data\ift_item_drink_water_skeleton_lod0.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Consumables\Drinks\WaterSkeleton\data\ift_item_drink_water_skeleton_lod0.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Consumables\Drinks\WaterSkeleton\data\ift_item_drink_water_skeleton_lod0.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Consumables\Drinks\WaterSkeleton\data\ift_item_drink_water_skeleton_lod0.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
     // ---- end IFT loot port ----
 };

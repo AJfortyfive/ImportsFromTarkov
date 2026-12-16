@@ -938,5 +938,685 @@ class CfgVehicles
             };
         };
     };
+    class IFT_Case_LouiPeetonDeluxeWallet: Container_Base
+    {
+        scope=2;
+        displayName="Loui Peeton deluxe wallet";
+        descriptionShort="A very rare wallet model from the famous brand. Suitable for truly valuable items: cash and rare keycards.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerWalletLouiPeeton\IFT_ContainerWalletLouiPeeton.p3d";
+        itemSize[]={1,1};
+        weight=70;
+        itemsCargoSize[]={3,3};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerWalletLouiPeeton\data\ift_item_container_wallet_loui_peeton_ce5e5e5_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerWalletLouiPeeton\data\ift_item_container_wallet_loui_peeton.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerWalletLouiPeeton\data\ift_item_container_wallet_loui_peeton.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerWalletLouiPeeton\data\ift_item_container_wallet_loui_peeton.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerWalletLouiPeeton\data\ift_item_container_wallet_loui_peeton.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerWalletLouiPeeton\data\ift_item_container_wallet_loui_peeton.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerWalletLouiPeeton\data\ift_item_container_wallet_loui_peeton.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_ArenaCrate: Container_Base
+    {
+        scope=2;
+        displayName="Arena crate (Season 1)";
+        descriptionShort="A reward crate from the first season of the Arena Battle Pass.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS101\IFT_ContainerArenaBattlepassS101.p3d";
+        itemSize[]={3,2};
+        weight=3000;
+        itemBehaviour=2;
+        itemsCargoSize[]={4,4};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS101\data\ift_item_container_arena_battlepass_s1_01_ceeeeee_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS101\data\ift_item_container_arena_battlepass_s1_01.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS101\data\ift_item_container_arena_battlepass_s1_01.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS101\data\ift_item_container_arena_battlepass_s1_01.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS101\data\ift_item_container_arena_battlepass_s1_01.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS101\data\ift_item_container_arena_battlepass_s1_01.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS101\data\ift_item_container_arena_battlepass_s1_01.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_ArenaCrate2: Container_Base
+    {
+        scope=2;
+        displayName="Arena crate (Season 1, Elite)";
+        descriptionShort="An elite reward crate from the first season of the Arena Battle Pass.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS102\IFT_ContainerArenaBattlepassS102.p3d";
+        itemSize[]={3,2};
+        weight=3000;
+        itemBehaviour=2;
+        itemsCargoSize[]={4,4};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS102\data\ift_item_container_arena_battlepass_s1_02_ceeeeee_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS102\data\ift_item_container_arena_battlepass_s1_02.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS102\data\ift_item_container_arena_battlepass_s1_02.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS102\data\ift_item_container_arena_battlepass_s1_02.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS102\data\ift_item_container_arena_battlepass_s1_02.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS102\data\ift_item_container_arena_battlepass_s1_02.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS102\data\ift_item_container_arena_battlepass_s1_02.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_EchoBelliCrate: Inventory_Base
+    {
+        scope=2;
+        displayName="Echo Belli crate";
+        descriptionShort="A reward for participation in Season 2 BattlePass “Casus Belli”. Rumor has it, it contains items somehow connected to the Arena Champion known as JP. Designed for the most reckless gladiators and can only be opened within the Arena.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS2\IFT_ContainerArenaBattlepassS2.p3d";
+        itemSize[]={3,2};
+        weight=10000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS2\data\ift_item_container_arena_battlepass_s2_ceeeeee_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS2\data\ift_item_container_arena_battlepass_s2.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS2\data\ift_item_container_arena_battlepass_s2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS2\data\ift_item_container_arena_battlepass_s2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS2\data\ift_item_container_arena_battlepass_s2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS2\data\ift_item_container_arena_battlepass_s2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS2\data\ift_item_container_arena_battlepass_s2.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_PanaceaCrate: Inventory_Base
+    {
+        scope=2;
+        displayName="Panacea crate";
+        descriptionShort="A trophy for participating in BattlePass Season 3 ""Morbus Imperium"". Rumor has it that it was put together personally by one of the Arena Champions, known as Scourge. Can only be opened in Arena.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Bear\IFT_ContainerArenaBattlepassS3Bear.p3d";
+        itemSize[]={3,2};
+        weight=10000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Bear\data\ift_item_container_arena_battlepass_s3_bear_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Bear\data\ift_item_container_arena_battlepass_s3_bear.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Bear\data\ift_item_container_arena_battlepass_s3_bear.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Bear\data\ift_item_container_arena_battlepass_s3_bear.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Bear\data\ift_item_container_arena_battlepass_s3_bear.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Bear\data\ift_item_container_arena_battlepass_s3_bear.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Bear\data\ift_item_container_arena_battlepass_s3_bear.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_MorbusCrate: Inventory_Base
+    {
+        scope=2;
+        displayName="Morbus crate";
+        descriptionShort="A trophy for participating in BattlePass Season 3 ""Morbus Imperium"". Rumor has it that it was put together personally by one of the Arena Champions, known as Scourge. Can only be opened in Arena.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Usec\IFT_ContainerArenaBattlepassS3Usec.p3d";
+        itemSize[]={3,2};
+        weight=10000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Usec\data\ift_item_container_arena_battlepass_s3_usec_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Usec\data\ift_item_container_arena_battlepass_s3_usec.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Usec\data\ift_item_container_arena_battlepass_s3_usec.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Usec\data\ift_item_container_arena_battlepass_s3_usec.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Usec\data\ift_item_container_arena_battlepass_s3_usec.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Usec\data\ift_item_container_arena_battlepass_s3_usec.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Usec\data\ift_item_container_arena_battlepass_s3_usec.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_BriefcaseWithDocuments: Inventory_Base
+    {
+        scope=2;
+        displayName="Briefcase with documents";
+        descriptionShort="An unremarkable, inexpensive briefcase containing documents clearly never meant for anyone else's eyes.  It seems one TerraGroup employee decided to hide important papers in the most obvious place possible — where no one would ever think to look.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerBriefcase\IFT_ContainerBriefcase.p3d";
+        itemSize[]={2,2};
+        weight=2000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerBriefcase\data\ift_item_container_briefcase_ceeeeee_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerBriefcase\data\ift_item_container_briefcase.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerBriefcase\data\ift_item_container_briefcase.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerBriefcase\data\ift_item_container_briefcase.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerBriefcase\data\ift_item_container_briefcase.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerBriefcase\data\ift_item_container_briefcase.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerBriefcase\data\ift_item_container_briefcase.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_CaseWithCompromisingMaterials: Container_Base
+    {
+        scope=2;
+        displayName="Case with compromising materials";
+        descriptionShort="A locked case stuffed with someone's kompromat.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerCaseKompromat\IFT_ContainerCaseKompromat.p3d";
+        itemSize[]={2,2};
+        weight=1500;
+        itemsCargoSize[]={2,2};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerCaseKompromat\data\ift_item_container_case_kompromat_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerCaseKompromat\data\ift_item_container_case_kompromat.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerCaseKompromat\data\ift_item_container_case_kompromat.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerCaseKompromat\data\ift_item_container_case_kompromat.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerCaseKompromat\data\ift_item_container_case_kompromat.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerCaseKompromat\data\ift_item_container_case_kompromat.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerCaseKompromat\data\ift_item_container_case_kompromat.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_NutCan: Container_Base
+    {
+        scope=2;
+        displayName="Nut can";
+        descriptionShort="Despite everything, an empty coffee can remains one of the best containers for storing various small construction hardware.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerCoffeeCan\IFT_ContainerCoffeeCan.p3d";
+        itemSize[]={1,1};
+        weight=15;
+        itemsCargoSize[]={3,3};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerCoffeeCan\data\ift_item_container_coffee_can_ceeeeee_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerCoffeeCan\data\ift_item_container_coffee_can.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerCoffeeCan\data\ift_item_container_coffee_can.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerCoffeeCan\data\ift_item_container_coffee_can.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerCoffeeCan\data\ift_item_container_coffee_can.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerCoffeeCan\data\ift_item_container_coffee_can.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerCoffeeCan\data\ift_item_container_coffee_can.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_TwitchRareDogtagCase: Container_Base
+    {
+        scope=2;
+        displayName="Twitch rare dogtag case";
+        descriptionShort="This case is meant to store dogtags of fighters with special distinctions. Don’t put ordinary mercs’ tags in it.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerDogtagcaseTwitch\IFT_ContainerDogtagcaseTwitch.p3d";
+        itemSize[]={1,1};
+        weight=50;
+        itemsCargoSize[]={5,5};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerDogtagcaseTwitch\data\ift_item_container_dogtagcase_twitch_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerDogtagcaseTwitch\data\ift_item_container_dogtagcase_twitch.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerDogtagcaseTwitch\data\ift_item_container_dogtagcase_twitch.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerDogtagcaseTwitch\data\ift_item_container_dogtagcase_twitch.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerDogtagcaseTwitch\data\ift_item_container_dogtagcase_twitch.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerDogtagcaseTwitch\data\ift_item_container_dogtagcase_twitch.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerDogtagcaseTwitch\data\ift_item_container_dogtagcase_twitch.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_HotRodBeverageCoolerBag: Container_Base
+    {
+        scope=2;
+        displayName="Hot Rod beverage cooler bag";
+        descriptionShort="A promotional cooler bag made by Hot Rod for the ""Juice Time"" campaign. The fabric honeycomb inside keeps drinks upright but makes the bag unsuitable for storing food.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerFoodHotRod\IFT_ContainerFoodHotRod.p3d";
+        itemSize[]={3,3};
+        weight=4000;
+        itemsCargoSize[]={7,7};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerFoodHotRod\data\ift_item_container_food_hot_rod_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerFoodHotRod\data\ift_item_container_food_hot_rod.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerFoodHotRod\data\ift_item_container_food_hot_rod.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerFoodHotRod\data\ift_item_container_food_hot_rod.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerFoodHotRod\data\ift_item_container_food_hot_rod.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerFoodHotRod\data\ift_item_container_food_hot_rod.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerFoodHotRod\data\ift_item_container_food_hot_rod.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_MedicineCase2: Container_Base
+    {
+        scope=2;
+        displayName="Medicine case";
+        descriptionShort="A storage container for medical items that found its way into Tarkov along with a batch of new blood.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerMedsCandidate\IFT_ContainerMedsCandidate.p3d";
+        itemSize[]={3,3};
+        weight=6350;
+        itemsCargoSize[]={8,8};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerMedsCandidate\data\ift_item_container_meds_candidate_cbfbfbf_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerMedsCandidate\data\ift_item_container_meds_candidate.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerMedsCandidate\data\ift_item_container_meds_candidate.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerMedsCandidate\data\ift_item_container_meds_candidate.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerMedsCandidate\data\ift_item_container_meds_candidate.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerMedsCandidate\data\ift_item_container_meds_candidate.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerMedsCandidate\data\ift_item_container_meds_candidate.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_Toolbox: Container_Base
+    {
+        scope=2;
+        displayName="Toolbox (Discord Version)";
+        descriptionShort="An ordinary toolbox with an unordinary color. Most of the stickers on it are inexistent in Tarkov. Someone has paid a hefty price to smuggle it from outside the cordon.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerModeratorToolbox\IFT_ContainerModeratorToolbox.p3d";
+        itemSize[]={2,2};
+        weight=5700;
+        itemsCargoSize[]={6,6};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerModeratorToolbox\data\ift_item_container_moderator_toolbox_cbfbfbf_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerModeratorToolbox\data\ift_item_container_moderator_toolbox.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerModeratorToolbox\data\ift_item_container_moderator_toolbox.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerModeratorToolbox\data\ift_item_container_moderator_toolbox.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerModeratorToolbox\data\ift_item_container_moderator_toolbox.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerModeratorToolbox\data\ift_item_container_moderator_toolbox.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerModeratorToolbox\data\ift_item_container_moderator_toolbox.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_SheefGGPiggyBank: Container_Base
+    {
+        scope=2;
+        displayName="SheefGG piggy bank";
+        descriptionShort="A coin bank shaped like a cat, suspiciously resembling the pet of a certain operator from Colorado.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerMoneyboxSheefgg\IFT_ContainerMoneyboxSheefgg.p3d";
+        itemSize[]={2,2};
+        weight=5000;
+        itemsCargoSize[]={4,4};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerMoneyboxSheefgg\data\ift_item_container_moneybox_sheefgg_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerMoneyboxSheefgg\data\ift_item_container_moneybox_sheefgg.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerMoneyboxSheefgg\data\ift_item_container_moneybox_sheefgg.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerMoneyboxSheefgg\data\ift_item_container_moneybox_sheefgg.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerMoneyboxSheefgg\data\ift_item_container_moneybox_sheefgg.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerMoneyboxSheefgg\data\ift_item_container_moneybox_sheefgg.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerMoneyboxSheefgg\data\ift_item_container_moneybox_sheefgg.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_BlackDivisionGearCrate: Inventory_Base
+    {
+        scope=2;
+        displayName="Black Division gear crate";
+        descriptionShort="A heavy transport crate with no identifying markings. Inside is a random package of Black Division equipment: helmets, body armor, chest rigs, backpacks, or protective gear.  Judging by its contents, this crate was prepared for a team expected to operate far from any safe zone.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerTarkovBattlepass\IFT_ContainerTarkovBattlepass.p3d";
+        itemSize[]={4,2};
+        weight=2000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerTarkovBattlepass\data\ift_item_container_tarkov_battlepass_ccfcfcf_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerTarkovBattlepass\data\ift_item_container_tarkov_battlepass.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTarkovBattlepass\data\ift_item_container_tarkov_battlepass.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTarkovBattlepass\data\ift_item_container_tarkov_battlepass.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTarkovBattlepass\data\ift_item_container_tarkov_battlepass.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTarkovBattlepass\data\ift_item_container_tarkov_battlepass.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTarkovBattlepass\data\ift_item_container_tarkov_battlepass.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_ItemCase2: Container_Base
+    {
+        scope=2;
+        displayName="Item case";
+        descriptionShort="A storage case for various items that found its way into Tarkov along with a batch of new blood.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerTrackcaseCandidate\IFT_ContainerTrackcaseCandidate.p3d";
+        itemSize[]={4,4};
+        weight=7000;
+        itemsCargoSize[]={8,8};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerTrackcaseCandidate\data\ift_item_container_trackcase_candidate_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerTrackcaseCandidate\data\ift_item_container_trackcase_candidate.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTrackcaseCandidate\data\ift_item_container_trackcase_candidate.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTrackcaseCandidate\data\ift_item_container_trackcase_candidate.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTrackcaseCandidate\data\ift_item_container_trackcase_candidate.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTrackcaseCandidate\data\ift_item_container_trackcase_candidate.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTrackcaseCandidate\data\ift_item_container_trackcase_candidate.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_PosterTube: Container_Base
+    {
+        scope=2;
+        displayName="Poster tube";
+        descriptionShort="A true lifesaver for poster collectors. No more bent corners!";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerTube\IFT_ContainerTube.p3d";
+        itemSize[]={1,3};
+        weight=352;
+        itemsCargoSize[]={8,10};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerTube\data\ift_paper_tube_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerTube\data\ift_paper_tube.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTube\data\ift_paper_tube.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTube\data\ift_paper_tube.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTube\data\ift_paper_tube.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTube\data\ift_paper_tube.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerTube\data\ift_paper_tube.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_WeaponCase2: Container_Base
+    {
+        scope=2;
+        displayName="Weapon case";
+        descriptionShort="A storage case for weapons, ammunition, and weapon parts that found its way into Tarkov along with a batch of new blood.";
+        model="ImportsFromTarkov\IFT_Items\Containers\ContainerWeaponcaseCandidate\IFT_ContainerWeaponcaseCandidate.p3d";
+        itemSize[]={5,2};
+        weight=9000;
+        itemsCargoSize[]={5,10};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerWeaponcaseCandidate\data\ift_item_container_weaponcase_candidate_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerWeaponcaseCandidate\data\ift_item_container_weaponcase_candidate.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerWeaponcaseCandidate\data\ift_item_container_weaponcase_candidate.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerWeaponcaseCandidate\data\ift_item_container_weaponcase_candidate.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerWeaponcaseCandidate\data\ift_item_container_weaponcase_candidate.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerWeaponcaseCandidate\data\ift_item_container_weaponcase_candidate.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerWeaponcaseCandidate\data\ift_item_container_weaponcase_candidate.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_PlasticGearCrate: Inventory_Base
+    {
+        scope=2;
+        displayName="Plastic gear crate";
+        descriptionShort="A sturdy case containing all the necessary equipment to start a raid.";
+        model="ImportsFromTarkov\IFT_Items\Containers\RandItemContainerPlasticSuitcase110\IFT_RandItemContainerPlasticSuitcase110.p3d";
+        itemSize[]={5,4};
+        weight=15000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerPlasticSuitcase110\data\ift_plastic_suitcase_110_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerPlasticSuitcase110\data\ift_plastic_suitcase_110_dif.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerPlasticSuitcase110\data\ift_plastic_suitcase_110_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerPlasticSuitcase110\data\ift_plastic_suitcase_110_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerPlasticSuitcase110\data\ift_plastic_suitcase_110_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerPlasticSuitcase110\data\ift_plastic_suitcase_110_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerPlasticSuitcase110\data\ift_plastic_suitcase_110_dif.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_WoodenGearCrate: Inventory_Base
+    {
+        scope=2;
+        displayName="Wooden gear crate";
+        descriptionShort="A small wooden crate with some essential equipment to start a raid.";
+        model="ImportsFromTarkov\IFT_Items\Containers\RandItemContainerWoodenbox\IFT_RandItemContainerWoodenbox.p3d";
+        itemSize[]={5,3};
+        weight=15000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerWoodenbox\data\ift_weapon_box_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerWoodenbox\data\ift_weapon_box.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerWoodenbox\data\ift_weapon_box.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerWoodenbox\data\ift_weapon_box.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerWoodenbox\data\ift_weapon_box.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerWoodenbox\data\ift_weapon_box.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerWoodenbox\data\ift_weapon_box.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Case_DocumentsCase2: Container_Base
+    {
+        scope=2;
+        displayName="Documents case";
+        descriptionShort="A leather field case for document and map storage dedicated for members of EXFIL Brothers program.";
+        model="ImportsFromTarkov\IFT_Items\Containers\DocbagCandidate\IFT_DocbagCandidate.p3d";
+        itemSize[]={1,2};
+        weight=820;
+        itemsCargoSize[]={4,4};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\DocbagCandidate\data\ift_item_info_docbag_candidate_cc8c8c8_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\DocbagCandidate\data\ift_item_info_docbag_candidate.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\DocbagCandidate\data\ift_item_info_docbag_candidate.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\DocbagCandidate\data\ift_item_info_docbag_candidate.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\DocbagCandidate\data\ift_item_info_docbag_candidate.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\DocbagCandidate\data\ift_item_info_docbag_candidate.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\DocbagCandidate\data\ift_item_info_docbag_candidate.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
     // ---- end IFT loot port ----
 };

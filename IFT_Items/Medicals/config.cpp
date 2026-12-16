@@ -11,6 +11,7 @@ class CfgPatches
 class CfgVehicles
 {
     class Inventory_Base;
+    class ChelatingTablets;
     class TetracyclineAntibiotics;
     class Splint;
     class PainkillerTablets;
@@ -1292,6 +1293,126 @@ class CfgVehicles
                         {0.5,{"ImportsFromTarkov\IFT_Items\Medicals\2a2BTg\data\ift_stimulator_adrenaline_2a2__b_tg_.rvmat"}},
                         {0.3,{"ImportsFromTarkov\IFT_Items\Medicals\2a2BTg\data\ift_stimulator_adrenaline_2a2__b_tg_.rvmat"}},
                         {0.0,{"ImportsFromTarkov\IFT_Items\Medicals\2a2BTg\data\ift_stimulator_adrenaline_2a2__b_tg_.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Med_TigzresqSplint: Splint
+    {
+        scope=2;
+        displayName="Tigzresq splint";
+        descriptionShort="Sometimes nothing is more important than having a fracture splint within easy reach. The founder of Tigzresq knows this firsthand.";
+        model="ImportsFromTarkov\IFT_Items\Medicals\AlusplintTigzresq\IFT_AlusplintTigzresq.p3d";
+        itemSize[]={1,1};
+        weight=220;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\AlusplintTigzresq\data\ift_item_meds_alusplint_tigzresq_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\AlusplintTigzresq\data\ift_item_meds_alusplint_tigzresq.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Medicals\AlusplintTigzresq\data\ift_item_meds_alusplint_tigzresq.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Medicals\AlusplintTigzresq\data\ift_item_meds_alusplint_tigzresq.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Medicals\AlusplintTigzresq\data\ift_item_meds_alusplint_tigzresq.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Medicals\AlusplintTigzresq\data\ift_item_meds_alusplint_tigzresq.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Medicals\AlusplintTigzresq\data\ift_item_meds_alusplint_tigzresq.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Med_NoobyShieldPotassiumIodideTablets: ChelatingTablets
+    {
+        scope=2;
+        displayName="Nooby Shield potassium iodide tablets";
+        descriptionShort="In small doses, potassium iodide is used to treat thyroid disorders and is widely available. Larger doses of 65 mg and above are rare, typically reserved for nuclear accident response operations. Usually stored at nuclear facilities or held by military and emergency services.";
+        model="ImportsFromTarkov\IFT_Items\Medicals\DrugsPotassiumIodide\IFT_DrugsPotassiumIodide.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\DrugsPotassiumIodide\data\ift_item_meds_drugs_potassium_iodide_ce4e4e4_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\DrugsPotassiumIodide\data\ift_item_meds_drugs_potassium_iodide.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Medicals\DrugsPotassiumIodide\data\ift_item_meds_drugs_potassium_iodide.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Medicals\DrugsPotassiumIodide\data\ift_item_meds_drugs_potassium_iodide.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Medicals\DrugsPotassiumIodide\data\ift_item_meds_drugs_potassium_iodide.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Medicals\DrugsPotassiumIodide\data\ift_item_meds_drugs_potassium_iodide.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Medicals\DrugsPotassiumIodide\data\ift_item_meds_drugs_potassium_iodide.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Med_TGVi24VaccinePrototype: AntiChemInjector
+    {
+        scope=2;
+        displayName="TG-Vi-24 vaccine prototype (B.1.2 strain)";
+        descriptionShort="Therapist's first attempt to stop the new virus strain. It doesn't provide a complete cure, but it slows the spread of the disease.";
+        model="ImportsFromTarkov\IFT_Items\Medicals\Pen\IFT_Pen.p3d";
+        itemSize[]={1,1};
+        weight=35;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Pen\data\ift_item_meds_pen_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Pen\data\ift_item_meds_pen_dif.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Medicals\Pen\data\ift_item_meds_pen_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Medicals\Pen\data\ift_item_meds_pen_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Medicals\Pen\data\ift_item_meds_pen_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Medicals\Pen\data\ift_item_meds_pen_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Medicals\Pen\data\ift_item_meds_pen_dif.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Med_MedicalInjectorDevice: Inventory_Base
+    {
+        scope=2;
+        displayName="Medical injector device";
+        descriptionShort="A heavy metal device for mass medical injections.";
+        model="ImportsFromTarkov\IFT_Items\Medicals\Medinjector\IFT_Medinjector.p3d";
+        itemSize[]={2,2};
+        weight=2500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Medinjector\data\ift_item_meds_medinjector_lod0_ccdcdcd_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Medinjector\data\ift_item_meds_medinjector_lod0.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Medicals\Medinjector\data\ift_item_meds_medinjector_lod0.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Medicals\Medinjector\data\ift_item_meds_medinjector_lod0.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Medicals\Medinjector\data\ift_item_meds_medinjector_lod0.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Medicals\Medinjector\data\ift_item_meds_medinjector_lod0.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Medicals\Medinjector\data\ift_item_meds_medinjector_lod0.rvmat"}}
                     };
                 };
             };
