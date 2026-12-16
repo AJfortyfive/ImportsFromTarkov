@@ -42,78 +42,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SecureFlashDrive_FlashCardIronkey: IFT_Info_SecureFlashDrive
-    {
-        scope=2;
-        displayName="Secure Flash drive";
-        descriptionShort="A secure flash drive. Such USB sticks are frequently used by TerraGroup employees. They can definitely contain sensitive data.";
-        itemSize[]={1,1};
-        weight=80;
-    };
-    class IFT_Info_FlashDriveWithFakeInfo: IFT_Info_SecureFlashDrive
-    {
-        scope=2;
-        displayName="Flash drive with fake info";
-        descriptionShort="A specially prepared flash drive containing false data about the movement of shipments.";
-        itemSize[]={1,1};
-        weight=80;
-    };
-    class IFT_Info_SecureFlashDriveV2: IFT_Info_SecureFlashDrive
-    {
-        scope=2;
-        displayName="Secure Flash drive V2";
-        descriptionShort="A secure flash drive with unknown information. Write-protected and labeled ""V2"".";
-        itemSize[]={1,1};
-        weight=80;
-    };
-    class IFT_Info_SecureFlashDriveV3: IFT_Info_SecureFlashDrive
-    {
-        scope=2;
-        displayName="Secure Flash drive V3";
-        descriptionShort="A secure flash drive with unknown information. Write-protected and labeled ""V3"".";
-        itemSize[]={1,1};
-        weight=80;
-    };
-    class IFT_Info_SecureFlashDrive_FlashCardIronkey2: IFT_Info_SecureFlashDrive
-    {
-        scope=2;
-        displayName="Secure Flash drive";
-        descriptionShort="A flash drive found inside the car dealership manager's office.";
-        itemSize[]={1,1};
-        weight=80;
-    };
-    class IFT_Info_FlashDriveWithRecordings: IFT_Info_SecureFlashDrive
-    {
-        scope=2;
-        displayName="Flash drive with recordings";
-        descriptionShort="A secure flash drive containing various recordings.";
-        itemSize[]={1,1};
-        weight=80;
-    };
-    class IFT_Info_EncryptedFlashDrive: IFT_Info_SecureFlashDrive
-    {
-        scope=2;
-        displayName="Encrypted flash drive";
-        descriptionShort="One of many thumb drives scattered around Tarkov. Contains the login kostochkin_g_b from ARRS Terminal.";
-        itemSize[]={1,1};
-        weight=80;
-    };
-    class IFT_Info_DecryptedFlashDrive: IFT_Info_SecureFlashDrive
-    {
-        scope=2;
-        displayName="Decrypted flash drive";
-        descriptionShort="A decrypted flash drive. Stores the login kostochkin_g_b and several encrypted documents.";
-        itemSize[]={1,1};
-        weight=80;
-    };
-    class IFT_Info_FlashDriveWithSpecialSoftware: IFT_Info_SecureFlashDrive
-    {
-        scope=2;
-        displayName="Flash drive with special software";
-        descriptionShort="This thumb drive can be used to set up a remote connection to the TerraGroup local servers for Mechanic.";
-        itemSize[]={1,1};
-        weight=80;
-    };
     class IFT_Info_SliderkeySecureFlashDrive: Inventory_Base
     {
         scope=2;
@@ -144,14 +72,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SliderkeyFlashDrive: IFT_Info_SliderkeySecureFlashDrive
-    {
-        scope=2;
-        displayName="Sliderkey Flash drive";
-        descriptionShort="The Sliderkey secure flash drive. Such USB sticks are frequently used by TerraGroup employees. This ones seems to have been used by the Health Resort workers.";
-        itemSize[]={1,1};
-        weight=100;
-    };
     class IFT_Info_TechManual: Inventory_Base
     {
         scope=2;
@@ -161,8 +81,8 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Diary\data\notebook_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Diary\data\notebook.rvmat"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\ManualLada\data\ift_notebook_ce5e5e5_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\ManualLada\data\ift_notebook.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -172,11 +92,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Diary\data\notebook.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Diary\data\notebook.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Diary\data\notebook.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Diary\data\notebook.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Diary\data\notebook.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Info\ManualLada\data\ift_notebook.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Info\ManualLada\data\ift_notebook.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Info\ManualLada\data\ift_notebook.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Info\ManualLada\data\ift_notebook.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Info\ManualLada\data\ift_notebook.rvmat"}}
                     };
                 };
             };
@@ -191,7 +111,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=800;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCaseFolder\data\ift_electroniccase_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCaseFolder\data\ift_electroniccase_c9e9e9e_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCaseFolder\data\ift_electroniccase.rvmat"};
         class DamageSystem
         {
@@ -221,7 +141,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Letter\data\ift_letter_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Letter\data\ift_letter_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Letter\data\ift_letter.rvmat"};
         class DamageSystem
         {
@@ -242,30 +162,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_RegisteredLetter: IFT_Info_SealedLetter
-    {
-        scope=2;
-        displayName="Registered letter";
-        descriptionShort="A letter from Prapor. Better not open it.";
-        itemSize[]={1,2};
-        weight=200;
-    };
-    class IFT_Info_SkierAndPeacekeeperCorrespondence: IFT_Info_SealedLetter
-    {
-        scope=2;
-        displayName="Skier and Peacekeeper correspondence";
-        descriptionShort="One of the letters exchanged between Skier and Peacekeeper.";
-        itemSize[]={1,2};
-        weight=200;
-    };
-    class IFT_Info_IncriminatingLetter: IFT_Info_SealedLetter
-    {
-        scope=2;
-        displayName="Incriminating letter";
-        descriptionShort="A letter from the BTR driver. Apparently, the information inside could put serious pressure on Skier.";
-        itemSize[]={1,2};
-        weight=200;
-    };
     class IFT_Info_SecureFolder0031: Inventory_Base
     {
         scope=2;
@@ -275,7 +171,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=800;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0031\data\ift_electroniccase_0031_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0031\data\ift_electroniccase_0031_c9e9e9e_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0031\data\ift_electroniccase_0031.rvmat"};
         class DamageSystem
         {
@@ -305,7 +201,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=800;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0052\data\ift_electroniccase_0052_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0052\data\ift_electroniccase_0052_c9e9e9e_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0052\data\ift_electroniccase_0052.rvmat"};
         class DamageSystem
         {
@@ -326,14 +222,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SecureFolder0060: IFT_Info_SecureFolder0052
-    {
-        scope=2;
-        displayName="Secure Folder 0060";
-        descriptionShort="A special protected folder for storing important documents. Almost impossible to break open or destroy. It has the number 0060 and a strange symbol on it.";
-        itemSize[]={1,2};
-        weight=800;
-    };
     class IFT_Info_SecureFolder0048: Inventory_Base
     {
         scope=2;
@@ -343,7 +231,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=800;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0048\data\ift_electroniccase_0048_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0048\data\ift_electroniccase_0048_c9e9e9e_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0048\data\ift_electroniccase_0048.rvmat"};
         class DamageSystem
         {
@@ -373,7 +261,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=800;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0013\data\ift_electroniccase_0013_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0013\data\ift_electroniccase_0013_c9e9e9e_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\ContainerCase0013\data\ift_electroniccase_0013.rvmat"};
         class DamageSystem
         {
@@ -403,7 +291,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\LetterTerragroup\data\ift_letter_terragroup_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\LetterTerragroup\data\ift_letter_terragroup_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\LetterTerragroup\data\ift_letter_terragroup.rvmat"};
         class DamageSystem
         {
@@ -453,38 +341,6 @@ class CfgVehicles
                 };
             };
         };
-    };
-    class IFT_Info_ContrabandBox: IFT_Info_PackageOfGraphicsCards
-    {
-        scope=2;
-        displayName="Contraband box";
-        descriptionShort="A box containing contraband cargo from Peacekeeper. Opening it might not be a good idea.";
-        itemSize[]={1,2};
-        weight=500;
-    };
-    class IFT_Info_SealedBox: IFT_Info_PackageOfGraphicsCards
-    {
-        scope=2;
-        displayName="Sealed box";
-        descriptionShort="The box is sealed to protect its contents. A multitool is required to open it.";
-        itemSize[]={1,2};
-        weight=500;
-    };
-    class IFT_Info_PackageForPrapor: IFT_Info_PackageOfGraphicsCards
-    {
-        scope=2;
-        displayName="Package for Prapor";
-        descriptionShort="A package that the BTR driver was supposed to deliver to Prapor.";
-        itemSize[]={1,2};
-        weight=1200;
-    };
-    class IFT_Info_CargoForPrapor: IFT_Info_PackageOfGraphicsCards
-    {
-        scope=2;
-        displayName="Cargo for Prapor";
-        descriptionShort="A delivery from outside the cordon that Prapor is waiting for. Judging by the weight, it feels like it's half-empty.";
-        itemSize[]={1,2};
-        weight=1200;
     };
     class IFT_Info_GoshanCargoManifests: Inventory_Base
     {
@@ -576,22 +432,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_PumpingStationOperationReport: IFT_Info_IDEACargoManifests
-    {
-        scope=2;
-        displayName="Pumping station operation report";
-        descriptionShort="A document containing operational reports of the pumping station at the water treatment plant.";
-        itemSize[]={1,2};
-        weight=300;
-    };
-    class IFT_Info_WaterPumpOperationData: IFT_Info_IDEACargoManifests
-    {
-        scope=2;
-        displayName="Water pump operation data";
-        descriptionShort="A document containing data about water pumps at the water treatment plant.";
-        itemSize[]={1,2};
-        weight=300;
-    };
     class IFT_Info_OLICargoRouteDocuments: Inventory_Base
     {
         scope=2;
@@ -651,22 +491,6 @@ class CfgVehicles
                 };
             };
         };
-    };
-    class IFT_Info_EncryptedMessage: IFT_Info_NoteForTherapist
-    {
-        scope=2;
-        displayName="Encrypted message";
-        descriptionShort="A package containing encrypted information.";
-        itemSize[]={2,1};
-        weight=230;
-    };
-    class IFT_Info_SealedLetter_Envelope: IFT_Info_NoteForTherapist
-    {
-        scope=2;
-        displayName="Sealed letter";
-        descriptionShort="A package with correspondence.";
-        itemSize[]={1,2};
-        weight=200;
     };
     class IFT_Info_ClothesDesignHandbookPart1: Inventory_Base
     {
@@ -758,14 +582,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Journal: IFT_Info_PhotoAlbum
-    {
-        scope=2;
-        displayName="Journal";
-        descriptionShort="A journal of someone who really loves everything Soviet.";
-        itemSize[]={2,1};
-        weight=230;
-    };
     class IFT_Info_MarkedOphthalmoscope: Inventory_Base
     {
         scope=2;
@@ -805,7 +621,7 @@ class CfgVehicles
         itemSize[]={2,1};
         weight=300;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\CoreMedicalSurgicalKitSanitar\data\ift_item_meds_core_medical_surgical_kit_sanitar_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\CoreMedicalSurgicalKitSanitar\data\ift_item_meds_core_medical_surgical_kit_sanitar_cdbdbdb_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\CoreMedicalSurgicalKitSanitar\data\ift_item_meds_core_medical_surgical_kit_sanitar.rvmat"};
         class DamageSystem
         {
@@ -865,7 +681,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=300;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\QuestMedJournal1\data\ift_quest_med_journal_1_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\QuestMedJournal1\data\ift_quest_med_journal_1_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\QuestMedJournal1\data\ift_quest_med_journal_1.rvmat"};
         class DamageSystem
         {
@@ -886,14 +702,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MedicalObservationRecord: IFT_Info_MedicalRecord1
-    {
-        scope=2;
-        displayName="Medical observation record";
-        descriptionShort="A journal of medical records. Contains descriptions of various symptoms of patients under the influence of unknown substances.";
-        itemSize[]={1,2};
-        weight=300;
-    };
     class IFT_Info_MilitaryDocuments1: Inventory_Base
     {
         scope=2;
@@ -903,7 +711,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=300;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\QuestMilitarySecretDocuments1\data\ift_quest_military_secret_documents_1_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\QuestMilitarySecretDocuments1\data\ift_quest_military_secret_documents_1_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\QuestMilitarySecretDocuments1\data\ift_quest_military_secret_documents_1.rvmat"};
         class DamageSystem
         {
@@ -924,14 +732,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_StolenMilitaryDocuments: IFT_Info_MilitaryDocuments1
-    {
-        scope=2;
-        displayName="Stolen military documents";
-        descriptionShort="Stolen military documents";
-        itemSize[]={1,2};
-        weight=300;
-    };
     class IFT_Info_MedicalRecord2: Inventory_Base
     {
         scope=2;
@@ -941,7 +741,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=300;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\QuestMedJournal2\data\ift_quest_med_journal_2_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\QuestMedJournal2\data\ift_quest_med_journal_2_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\QuestMedJournal2\data\ift_quest_med_journal_2.rvmat"};
         class DamageSystem
         {
@@ -971,7 +771,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=300;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\QuestMilitarySecretDocuments2\data\ift_quest_military_secret_documents_2_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\QuestMilitarySecretDocuments2\data\ift_quest_military_secret_documents_2_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\QuestMilitarySecretDocuments2\data\ift_quest_military_secret_documents_2.rvmat"};
         class DamageSystem
         {
@@ -1001,7 +801,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=300;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\QuestMilitarySecretDocuments3\data\ift_quest_military_secret_documents_3_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\QuestMilitarySecretDocuments3\data\ift_quest_military_secret_documents_3_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\QuestMilitarySecretDocuments3\data\ift_quest_military_secret_documents_3.rvmat"};
         class DamageSystem
         {
@@ -1031,7 +831,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=250;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Securedtape\data\ift_item_barter_info_securedtape_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Securedtape\data\ift_item_barter_info_securedtape_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Securedtape\data\ift_item_barter_info_securedtape.rvmat"};
         class DamageSystem
         {
@@ -1052,14 +852,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SecuredTape: IFT_Info_SecureMagneticTapeCassette
-    {
-        scope=2;
-        displayName="Secured tape";
-        descriptionShort="A tape with encrypted data.";
-        itemSize[]={1,1};
-        weight=250;
-    };
     class IFT_Info_BakeEzyCookBook: Inventory_Base
     {
         scope=2;
@@ -1069,7 +861,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=250;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\BookBakeezy\data\ift_item_info_book_bakeezy_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\BookBakeezy\data\ift_item_info_book_bakeezy_ce2e2e2_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\BookBakeezy\data\ift_item_info_book_bakeezy.rvmat"};
         class DamageSystem
         {
@@ -1099,7 +891,7 @@ class CfgVehicles
         itemSize[]={2,1};
         weight=150;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\VideocassetteCyborg\data\ift_item_info_videocassette_cyborg_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\VideocassetteCyborg\data\ift_item_info_videocassette_cyborg_cd8d8d8_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\VideocassetteCyborg\data\ift_item_info_videocassette_cyborg.rvmat"};
         class DamageSystem
         {
@@ -1129,7 +921,7 @@ class CfgVehicles
         itemSize[]={2,1};
         weight=270;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Maps\data\ift_item_barter_info_maps_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Maps\data\ift_item_barter_info_maps_cdbdbdb_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Maps\data\ift_item_barter_info_maps.rvmat"};
         class DamageSystem
         {
@@ -1159,7 +951,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=140;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Militaryflash\data\ift_item_barter_info_militaryflash_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Militaryflash\data\ift_item_barter_info_militaryflash_ce4e4e4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Militaryflash\data\ift_item_barter_info_militaryflash.rvmat"};
         class DamageSystem
         {
@@ -1180,14 +972,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_ThumbDriveWithMilitaryData: IFT_Info_MilitaryFlashDrive
-    {
-        scope=2;
-        displayName="Thumb drive with military data";
-        descriptionShort="An unassuming thumb drive. Contains classified military data which was not taken out of the city in time. It's best to gather as many of these as you can. Just in case.";
-        itemSize[]={1,1};
-        weight=140;
-    };
     class IFT_Info_TerraGroupBlueFoldersMaterials: Inventory_Base
     {
         scope=2;
@@ -1197,7 +981,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=330;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Tgdocs\data\ift_item_barter_info_tgdocs_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Tgdocs\data\ift_item_barter_info_tgdocs_ceeeeee_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Tgdocs\data\ift_item_barter_info_tgdocs.rvmat"};
         class DamageSystem
         {
@@ -1227,7 +1011,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=500;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\BookCircuits\data\ift_item_barter_info_book_circuits_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\BookCircuits\data\ift_item_barter_info_book_circuits_cececec_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\BookCircuits\data\ift_item_barter_info_book_circuits.rvmat"};
         class DamageSystem
         {
@@ -1257,7 +1041,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=500;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\BookEmaterials\data\ift_item_barter_info_book_ematerials_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\BookEmaterials\data\ift_item_barter_info_book_ematerials_cececec_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\BookEmaterials\data\ift_item_barter_info_book_ematerials.rvmat"};
         class DamageSystem
         {
@@ -1287,7 +1071,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1317,7 +1101,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1347,7 +1131,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1377,7 +1161,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1407,7 +1191,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1437,7 +1221,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1467,7 +1251,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1497,7 +1281,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1527,7 +1311,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1557,7 +1341,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1587,7 +1371,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1617,7 +1401,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1647,7 +1431,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=900;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\JeanWine\data\ift_item_quest_jean_wine_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\JeanWine\data\ift_item_quest_jean_wine_cd8d8d8_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\JeanWine\data\ift_item_quest_jean_wine.rvmat"};
         class DamageSystem
         {
@@ -1797,7 +1581,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=300;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Host\data\ift_item_barter_info_host_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Host\data\ift_item_barter_info_host_cdbdbdb_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Host\data\ift_item_barter_info_host.rvmat"};
         class DamageSystem
         {
@@ -1827,7 +1611,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=230;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Gamemagazine01\data\ift_item_quest_gamemagazine_01_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Gamemagazine01\data\ift_item_quest_gamemagazine_01_ce0e0e0_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Gamemagazine01\data\ift_item_quest_gamemagazine_01.rvmat"};
         class DamageSystem
         {
@@ -1857,7 +1641,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=230;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\LabJournal\data\ift_item_quest_lab_journal_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\LabJournal\data\ift_item_quest_lab_journal_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\LabJournal\data\ift_item_quest_lab_journal.rvmat"};
         class DamageSystem
         {
@@ -1887,7 +1671,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=230;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\FlightJournal\data\ift_item_quest_flight_journal_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\FlightJournal\data\ift_item_quest_flight_journal_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\FlightJournal\data\ift_item_quest_flight_journal.rvmat"};
         class DamageSystem
         {
@@ -1917,7 +1701,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=230;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\TgVi24\data\ift_item_quest_tg_vi_24_glass_ca.paa","ImportsFromTarkov\IFT_Items\Info\TgVi24\data\ift_item_quest_tg_vi_24_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\TgVi24\data\ift_item_quest_tg_vi_24_glass_ca.paa","ImportsFromTarkov\IFT_Items\Info\TgVi24\data\ift_item_quest_tg_vi_24_ceeeeee_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\TgVi24\data\ift_item_quest_tg_vi_24_glass.rvmat","ImportsFromTarkov\IFT_Items\Info\TgVi24\data\ift_item_quest_tg_vi_24.rvmat"};
         class DamageSystem
         {
@@ -1947,7 +1731,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Scientistdiary\data\ift_item_quest_scientistdiary_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Scientistdiary\data\ift_item_quest_scientistdiary_cc5c5c5_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Scientistdiary\data\ift_item_quest_scientistdiary.rvmat"};
         class DamageSystem
         {
@@ -1977,7 +1761,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=230;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\TgVi24\data\ift_item_quest_tg_vi_24_glass_ca.paa","ImportsFromTarkov\IFT_Items\Info\AntivirusTgVi24\data\ift_item_quest_antivirus_tg_vi_24_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\TgVi24\data\ift_item_quest_tg_vi_24_glass_ca.paa","ImportsFromTarkov\IFT_Items\Info\AntivirusTgVi24\data\ift_item_quest_antivirus_tg_vi_24_ceeeeee_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\TgVi24\data\ift_item_quest_tg_vi_24_glass.rvmat","ImportsFromTarkov\IFT_Items\Info\AntivirusTgVi24\data\ift_item_quest_antivirus_tg_vi_24.rvmat"};
         class DamageSystem
         {
@@ -1997,22 +1781,6 @@ class CfgVehicles
                 };
             };
         };
-    };
-    class IFT_Info_TGVi24LethalVaccine: IFT_Info_VaccineSampleIV
-    {
-        scope=2;
-        displayName="TG-Vi-24 lethal vaccine";
-        descriptionShort="This vaccine was developed by Therapist and Sanitar. The lethality of an infected patient is extremely high.";
-        itemSize[]={1,1};
-        weight=230;
-    };
-    class IFT_Info_TGVi24TrueVaccine: IFT_Info_VaccineSampleIV
-    {
-        scope=2;
-        displayName="TG-Vi-24 true vaccine";
-        descriptionShort="A modified version of the vaccine with minimal lethality risk. Looks like Therapist and Sanitar have no intention of sharing it.";
-        itemSize[]={1,1};
-        weight=230;
     };
     class IFT_Info_MinefieldMapReserve: Inventory_Base
     {
@@ -2293,7 +2061,7 @@ class CfgVehicles
         itemSize[]={2,1};
         weight=150;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\EventLabyrinthVideocassette\data\ift_item_quest_event_labyrinth_videocassette_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\EventLabyrinthVideocassette\data\ift_item_quest_event_labyrinth_videocassette_ce7e7e7_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\EventLabyrinthVideocassette\data\ift_item_quest_event_labyrinth_videocassette.rvmat"};
         class DamageSystem
         {
@@ -2373,14 +2141,6 @@ class CfgVehicles
                 };
             };
         };
-    };
-    class IFT_Info_ProgrammerSDiaryCopy: IFT_Info_ProgrammerSDiary
-    {
-        scope=2;
-        displayName="Programmer's diary (Copy)";
-        descriptionShort="A perfect duplicate of the programmer's diary. How Mechanic achieved such resemblance and why is a mystery.  The first page has a table of contents: • Update • Notes  • Highlights • Encrypt • Agenda  • Ruminates • Drafts";
-        itemSize[]={1,2};
-        weight=200;
     };
     // ---- end IFT loot port ----
 };

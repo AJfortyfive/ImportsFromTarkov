@@ -129,13 +129,11 @@ modded class ModItemRegisterCallbacks
 		pType.AddItemInHandsProfileIK("IFT_Barter_LockedEquipmentCrateRare", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Barter_LockedSupplyCrateCommon", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
 		pType.AddItemInHandsProfileIK("IFT_Barter_LockedSupplyCrateEpic", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
-		pType.AddItemInHandsProfileIK("IFT_Barter_LockedSupplyCrateRare", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
 		pType.AddItemInHandsProfileIK("IFT_Barter_LockedValuablesCrateCommon", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Barter_LockedValuablesCrateEpic", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Barter_LockedValuablesCrateRare", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Barter_LockedWeaponCrateCommon", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
 		pType.AddItemInHandsProfileIK("IFT_Barter_LockedWeaponCrateEpic", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
-		pType.AddItemInHandsProfileIK("IFT_Barter_LockedWeaponCrateRare", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
 		pType.AddItemInHandsProfileIK("IFT_Barter_LootLord", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/TeddyBear.anm"); // Bear_ColorBase grip
 		pType.AddItemInHandsProfileIK("IFT_Barter_MBController", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/cassette.anm"); // Cassette grip
 		pType.AddItemInHandsProfileIK("IFT_Barter_MController1", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip

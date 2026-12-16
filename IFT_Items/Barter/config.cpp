@@ -2020,7 +2020,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=100;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain_ceaeaea_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"};
         class DamageSystem
         {
@@ -2050,7 +2050,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=100;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain_ceaeaea_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"};
         class DamageSystem
         {
@@ -2080,7 +2080,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=20;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_cd6d6d6_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"};
         class DamageSystem
         {
@@ -2110,7 +2110,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=20;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_cd6d6d6_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"};
         class DamageSystem
         {
@@ -2140,7 +2140,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=20;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_cd6d6d6_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"};
         class DamageSystem
         {
@@ -2170,7 +2170,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=20;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_cd6d6d6_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"};
         class DamageSystem
         {
@@ -2200,7 +2200,7 @@ class CfgVehicles
         itemSize[]={2,1};
         weight=600;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DvdDrive\data\ift_dvd_rom_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DvdDrive\data\ift_dvd_rom_ceaeaea_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DvdDrive\data\ift_dvd_rom.rvmat"};
         class DamageSystem
         {
@@ -2320,7 +2320,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=100;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Ducttape\data\ift_montaj_skotch_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Ducttape\data\ift_montaj_skotch_cc7c7c7_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Ducttape\data\ift_montaj_skotch.rvmat"};
         class DamageSystem
         {
@@ -2350,7 +2350,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=400;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"};
         class DamageSystem
         {
@@ -2380,7 +2380,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=400;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"};
         class DamageSystem
         {
@@ -2800,7 +2800,7 @@ class CfgVehicles
         itemSize[]={2,1};
         weight=500;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Filter\data\ift_item_other_filter_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Filter\data\ift_item_other_filter_ceeeeee_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Filter\data\ift_item_other_filter.rvmat"};
         class DamageSystem
         {
@@ -2830,7 +2830,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=600;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Powder\data\ift_item_other_powder_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Powder\data\ift_item_other_powder_cececec_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Powder\data\ift_item_other_powder.rvmat"};
         class DamageSystem
         {
@@ -2860,7 +2860,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=200;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif_cececec_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"};
         class DamageSystem
         {
@@ -2890,7 +2890,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=600;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif_cececec_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"};
         class DamageSystem
         {
@@ -3010,7 +3010,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=500;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\WatchSilver\data\ift_watch_with_chain_silver_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\WatchSilver\data\ift_watch_with_chain_silver_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\WatchSilver\data\ift_watch_with_chain_silver.rvmat"};
         class DamageSystem
         {
@@ -3040,8 +3040,8 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=500;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\WatchBronze\data\ift_watch_with_chain_bronze_c99807d_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\WatchBronze\data\ift_watch_with_chain_bronze.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -3051,11 +3051,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\WatchBronze\data\ift_watch_with_chain_bronze.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\WatchBronze\data\ift_watch_with_chain_bronze.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\WatchBronze\data\ift_watch_with_chain_bronze.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\WatchBronze\data\ift_watch_with_chain_bronze.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\WatchBronze\data\ift_watch_with_chain_bronze.rvmat"}}
                     };
                 };
             };
@@ -3250,7 +3250,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=300;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Screw\data\ift_item_barter_building_screw_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Screw\data\ift_item_barter_building_screw_cababab_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Screw\data\ift_item_barter_building_screw.rvmat"};
         class DamageSystem
         {
@@ -3572,30 +3572,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SecretComponent: IFT_Barter_BloodSample
-    {
-        scope=2;
-        displayName="Secret component";
-        descriptionShort="A vial with a secret component used to make the most delicious food. May also make you agree to ridiculous deals and tell all your company secrets.";
-        itemSize[]={2,1};
-        weight=230;
-    };
-    class IFT_Barter_BloodSample_Bloodsample: IFT_Barter_BloodSample
-    {
-        scope=2;
-        displayName="Blood sample";
-        descriptionShort="A blood sample taken from the body of one of the workers at Chemical Plant No. 16. The bodies are clearly not recent, but the blood has not even dried up. Even the texture is the same as fresh blood.";
-        itemSize[]={1,1};
-        weight=100;
-    };
-    class IFT_Barter_InfectedBloodSample: IFT_Barter_BloodSample
-    {
-        scope=2;
-        displayName="Infected blood sample";
-        descriptionShort="Without proper analysis, you would be unlikely to know how this blood differs from that of a healthy person.";
-        itemSize[]={1,1};
-        weight=230;
-    };
     class IFT_Barter_CanOfMajaicaCoffeeBeans: Inventory_Base
     {
         scope=2;
@@ -3745,38 +3721,6 @@ class CfgVehicles
                 };
             };
         };
-    };
-    class IFT_Barter_ChemicalContainer2: IFT_Barter_ChemicalContainer1
-    {
-        scope=2;
-        displayName="Chemical container #2";
-        descriptionShort="Hermetic container for storing various chemicals.";
-        itemSize[]={1,1};
-        weight=100;
-    };
-    class IFT_Barter_ChemicalContainer3: IFT_Barter_ChemicalContainer1
-    {
-        scope=2;
-        displayName="Chemical container #3";
-        descriptionShort="Hermetic container for storing various chemicals.";
-        itemSize[]={1,1};
-        weight=100;
-    };
-    class IFT_Barter_ChemicalContainerWithSamples: IFT_Barter_ChemicalContainer1
-    {
-        scope=2;
-        displayName="Chemical container with samples";
-        descriptionShort="Hermetic container for storing various chemicals.";
-        itemSize[]={1,1};
-        weight=100;
-    };
-    class IFT_Barter_ChemicalContainer: IFT_Barter_ChemicalContainer1
-    {
-        scope=2;
-        displayName="Chemical container";
-        descriptionShort="Hermetic container for storing various chemicals.";
-        itemSize[]={1,1};
-        weight=100;
     };
     class IFT_Barter_MedicalBloodset: Inventory_Base
     {
@@ -3928,30 +3872,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TheUnheardSPhone: IFT_Barter_Golden1GPhoneSmartphone
-    {
-        scope=2;
-        displayName="The Unheard's phone";
-        descriptionShort="A phone from one of the most popular manufacturers. Belonged to The Unheard.";
-        itemSize[]={1,1};
-        weight=300;
-    };
-    class IFT_Barter_TheUnheardSPhone_1gphone: IFT_Barter_Golden1GPhoneSmartphone
-    {
-        scope=2;
-        displayName="The Unheard's phone";
-        descriptionShort="A phone from one of the most popular manufacturers. Belonged to The Unheard.";
-        itemSize[]={1,1};
-        weight=300;
-    };
-    class IFT_Barter_ProgrammerSPhone: IFT_Barter_Golden1GPhoneSmartphone
-    {
-        scope=2;
-        displayName="Programmer's phone";
-        descriptionShort="A broken generic phone, nothing out of the ordinary. However it might help to find Mechanic's acquaintance.";
-        itemSize[]={1,1};
-        weight=300;
-    };
     class IFT_Barter_DeadlyslobSBeardOil: Inventory_Base
     {
         scope=2;
@@ -3991,7 +3911,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=3800;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chicken\data\ift_item_barter_valuable_chicken_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chicken\data\ift_item_barter_valuable_chicken_cffcece_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Chicken\data\ift_item_barter_valuable_chicken.rvmat"};
         class DamageSystem
         {
@@ -4232,7 +4152,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=80;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Soap\data\ift_item_barter_household_soap_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Soap\data\ift_item_barter_household_soap_ce3e3e3_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Soap\data\ift_item_barter_household_soap.rvmat"};
         class DamageSystem
         {
@@ -4262,7 +4182,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=70;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Toiletpaper\data\ift_item_barter_household_toiletpaper_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Toiletpaper\data\ift_item_barter_household_toiletpaper_ce3e3e3_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Toiletpaper\data\ift_item_barter_household_toiletpaper.rvmat"};
         class DamageSystem
         {
@@ -4896,7 +4816,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=600;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PowderGreen\data\ift_item_other_powder_d_03_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PowderGreen\data\ift_item_other_powder_d_03_cececec_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\PowderGreen\data\ift_item_other_powder_d_03.rvmat"};
         class DamageSystem
         {
@@ -4926,7 +4846,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=600;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PowderRed\data\ift_item_other_powder_d_02_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PowderRed\data\ift_item_other_powder_d_02_cececec_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\PowderRed\data\ift_item_other_powder_d_02.rvmat"};
         class DamageSystem
         {
@@ -5496,7 +5416,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=1;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Mediator\data\ift_item_barter_other_mediator_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Mediator\data\ift_item_barter_other_mediator_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Mediator\data\ift_item_barter_other_mediator.rvmat"};
         class DamageSystem
         {
@@ -5647,7 +5567,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=400;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Ratkiller\data\ift_item_barter_ratkiller_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Ratkiller\data\ift_item_barter_ratkiller_ceeeeee_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Ratkiller\data\ift_item_barter_ratkiller.rvmat"};
         class DamageSystem
         {
@@ -5739,7 +5659,7 @@ class CfgVehicles
         weight=1500;
         itemBehaviour=2;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Advwrench\data\ift_item_barter_tools_advwrench_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Advwrench\data\ift_item_barter_tools_advwrench_cd4d4d4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Advwrench\data\ift_item_barter_tools_advwrench.rvmat"};
         class DamageSystem
         {
@@ -5769,7 +5689,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=550;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Cablecutter\data\ift_item_barter_tools_cablecutter_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Cablecutter\data\ift_item_barter_tools_cablecutter_ce0e0e0_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Cablecutter\data\ift_item_barter_tools_cablecutter.rvmat"};
         class DamageSystem
         {
@@ -5859,7 +5779,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=380;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Teddyb\data\ift_item_barter_other_teddyb_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Teddyb\data\ift_item_barter_other_teddyb_cd8d8d8_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Teddyb\data\ift_item_barter_other_teddyb.rvmat"};
         class DamageSystem
         {
@@ -5889,7 +5809,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=330;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Parrot\data\ift_item_barter_valuable_parrot_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Parrot\data\ift_item_barter_valuable_parrot_cd8d8d8_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Parrot\data\ift_item_barter_valuable_parrot.rvmat"};
         class DamageSystem
         {
@@ -5919,7 +5839,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=120;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\BageNg1\data\ift_item_barter_other_bage_ng_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\BageNg1\data\ift_item_barter_other_bage_ng_ce4e4e4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\BageNg1\data\ift_item_barter_other_bage_ng.rvmat"};
         class DamageSystem
         {
@@ -5949,7 +5869,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=200;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Egg\data\ift_item_barter_valuable_egg_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Egg\data\ift_item_barter_valuable_egg_ce2e2e2_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Egg\data\ift_item_barter_valuable_egg.rvmat"};
         class DamageSystem
         {
@@ -5979,7 +5899,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=320;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Salt\data\ift_item_barter_household_salt_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Salt\data\ift_item_barter_household_salt_ce2e2e2_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Salt\data\ift_item_barter_household_salt.rvmat"};
         class DamageSystem
         {
@@ -6009,7 +5929,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=200;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Vitamins\data\ift_item_barter_medical_vitamins_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Vitamins\data\ift_item_barter_medical_vitamins_ce4e4e4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Vitamins\data\ift_item_barter_medical_vitamins.rvmat"};
         class DamageSystem
         {
@@ -6039,7 +5959,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=100;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Awl\data\ift_item_barter_tools_awl_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Awl\data\ift_item_barter_tools_awl_ce0e0e0_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Awl\data\ift_item_barter_tools_awl.rvmat"};
         class DamageSystem
         {
@@ -6069,7 +5989,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=450;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Files\data\ift_item_barter_tools_files_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Files\data\ift_item_barter_tools_files_ce0e0e0_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Files\data\ift_item_barter_tools_files.rvmat"};
         class DamageSystem
         {
@@ -6099,7 +6019,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=800;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Grechka\data\ift_item_barter_other_grechka_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Grechka\data\ift_item_barter_other_grechka_cececec_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Grechka\data\ift_item_barter_other_grechka.rvmat"};
         class DamageSystem
         {
@@ -6129,7 +6049,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=1100;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Aquatabs\data\ift_item_barter_medical_aquatabs_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Aquatabs\data\ift_item_barter_medical_aquatabs_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Aquatabs\data\ift_item_barter_medical_aquatabs.rvmat"};
         class DamageSystem
         {
@@ -6159,7 +6079,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=10;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\MediatorAg\data\ift_item_barter_other_mediator_ag_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\MediatorAg\data\ift_item_barter_other_mediator_ag_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\MediatorAg\data\ift_item_barter_other_mediator_ag.rvmat"};
         class DamageSystem
         {
@@ -6190,7 +6110,7 @@ class CfgVehicles
         weight=5500;
         itemBehaviour=2;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_co.paa","ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_lod_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_c999999_co.paa","ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_lod_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000.rvmat","ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_lod.rvmat"};
         class DamageSystem
         {
@@ -6220,7 +6140,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_bear_02_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_bear_02_ce9e9e9_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_bear_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
         class DamageSystem
         {
@@ -6250,7 +6170,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoUsec02\data\ift_item_barter_tarko_usec_02_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoUsec02\data\ift_item_barter_tarko_usec_02_cd1d1d1_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoUsec02\data\ift_item_barter_tarko_usec_02.rvmat"};
         class DamageSystem
         {
@@ -6280,7 +6200,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSectary\data\ift_item_barter_tarko_sectary_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSectary\data\ift_item_barter_tarko_sectary_ce2e2e2_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSectary\data\ift_item_barter_tarko_sectary.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
         class DamageSystem
         {
@@ -6310,7 +6230,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav01\data\ift_item_barter_tarko_scav_01_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav01\data\ift_item_barter_tarko_scav_01_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav01\data\ift_item_barter_tarko_scav_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
         class DamageSystem
         {
@@ -6340,7 +6260,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav02\data\ift_item_barter_tarko_scav_02_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav02\data\ift_item_barter_tarko_scav_02_cdddddd_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav02\data\ift_item_barter_tarko_scav_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
         class DamageSystem
         {
@@ -6370,7 +6290,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav03\data\ift_item_barter_tarko_scav_03_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav03\data\ift_item_barter_tarko_scav_03_ce4e4e4_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav03\data\ift_item_barter_tarko_scav_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
         class DamageSystem
         {
@@ -6400,7 +6320,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSanta\data\ift_item_barter_tarko_santa_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSanta\data\ift_item_barter_tarko_santa_cececec_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSanta\data\ift_item_barter_tarko_santa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
         class DamageSystem
         {
@@ -6430,8 +6350,8 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=300;
         hiddenSelections[]={"camo","camo2","camo3"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_co.paa","",""};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_cc8c8c8_co.paa","",""};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -6441,11 +6361,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}}
                     };
                 };
             };
@@ -6511,66 +6431,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LockedWeaponCrateRare: Inventory_Base
-    {
-        scope=2;
-        displayName="Locked weapon crate (Rare)";
-        descriptionShort="A trophy for participating in Arena battles. Contains ammunition, weapon mods, or even weapons if you're lucky. Everything you need to make your enemies respect you. But first, you need to find a way to open this box.";
-        model="ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\IFT_ContainerWeaponcaseCommon.p3d";
-        itemSize[]={5,2};
-        weight=10000;
-        hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"};
-        class DamageSystem
-        {
-            class GlobalHealth
-            {
-                class Health
-                {
-                    hitpoints=70;
-                    healthLevels[]=
-                    {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"}}
-                    };
-                };
-            };
-        };
-    };
-    class IFT_Barter_LockedSupplyCrateRare: Inventory_Base
-    {
-        scope=2;
-        displayName="Locked supply crate (Rare)";
-        descriptionShort="A trophy for participating in Arena battles. Outside the border, the contents of this box can hardly be considered valuable. However, Tarkov has its own notions of value. But first, you need to find a way to open this box.";
-        model="ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\IFT_ContainerJunkboxCommon.p3d";
-        itemSize[]={4,4};
-        weight=10000;
-        hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"};
-        class DamageSystem
-        {
-            class GlobalHealth
-            {
-                class Health
-                {
-                    hitpoints=70;
-                    healthLevels[]=
-                    {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"}}
-                    };
-                };
-            };
-        };
-    };
     class IFT_Barter_DenFigurine: Inventory_Base
     {
         scope=2;
@@ -6580,7 +6440,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear01\data\ift_item_barter_tarko_bear_01_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear01\data\ift_item_barter_tarko_bear_01_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear01\data\ift_item_barter_tarko_bear_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
         class DamageSystem
         {
@@ -6640,7 +6500,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoReshala\data\ift_item_barter_tarko_reshala_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoReshala\data\ift_item_barter_tarko_reshala_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoReshala\data\ift_item_barter_tarko_reshala.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
         class DamageSystem
         {
@@ -6670,7 +6530,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoKilla\data\ift_item_barter_tarko_killa_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoKilla\data\ift_item_barter_tarko_killa_ce2e2e2_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoKilla\data\ift_item_barter_tarko_killa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
         class DamageSystem
         {
@@ -6700,7 +6560,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoTagilla\data\ift_item_barter_tarko_tagilla_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoTagilla\data\ift_item_barter_tarko_tagilla_ce0e0e0_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTagilla\data\ift_item_barter_tarko_tagilla.rvmat"};
         class DamageSystem
         {
@@ -6750,14 +6610,6 @@ class CfgVehicles
                 };
             };
         };
-    };
-    class IFT_Barter_LockedEquipmentCrateBattlePass0: IFT_Barter_LockedEquipmentCrateEpic
-    {
-        scope=2;
-        displayName="Locked equipment crate (BattlePass 0)";
-        descriptionShort="A reward for progress in BattlePass Season 0. It contains various equipment to help you survive and kill in the harsh world of Tarkov. But first, you need to find a way to open this box.";
-        itemSize[]={4,4};
-        weight=10000;
     };
     class IFT_Barter_LockedWeaponCrateEpic: Inventory_Base
     {
@@ -7068,8 +6920,8 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=10;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsUsecTue\data\ift_item_barter_dogtags_usec_tue_ce9e9e9_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsUsecTue\data\ift_item_barter_dogtags_usec_tue.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -7079,11 +6931,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsUsecTue\data\ift_item_barter_dogtags_usec_tue.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsUsecTue\data\ift_item_barter_dogtags_usec_tue.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsUsecTue\data\ift_item_barter_dogtags_usec_tue.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsUsecTue\data\ift_item_barter_dogtags_usec_tue.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsUsecTue\data\ift_item_barter_dogtags_usec_tue.rvmat"}}
                     };
                 };
             };
@@ -7128,7 +6980,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=438;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Kunai\data\ift_item_barter_valuable_kunai_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Kunai\data\ift_item_barter_valuable_kunai_ce7e7e7_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Kunai\data\ift_item_barter_valuable_kunai.rvmat"};
         class DamageSystem
         {
@@ -7158,7 +7010,7 @@ class CfgVehicles
         itemSize[]={2,1};
         weight=420;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Sneaker\data\ift_item_barter_valuable_sneaker_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Sneaker\data\ift_item_barter_valuable_sneaker_ce4e4e4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Sneaker\data\ift_item_barter_valuable_sneaker.rvmat"};
         class DamageSystem
         {
@@ -7220,7 +7072,7 @@ class CfgVehicles
         weight=8000;
         itemBehaviour=2;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerParls\data\ift_item_barter_container_parls_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerParls\data\ift_item_barter_container_parls_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerParls\data\ift_item_barter_container_parls.rvmat"};
         class DamageSystem
         {
@@ -7250,7 +7102,7 @@ class CfgVehicles
         itemSize[]={3,2};
         weight=3000;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Countermeasure\data\ift_item_barter_electr_countermeasure_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Countermeasure\data\ift_item_barter_electr_countermeasure_cececec_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Countermeasure\data\ift_item_barter_electr_countermeasure.rvmat"};
         class DamageSystem
         {
@@ -7271,22 +7123,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_KOSAUAVElectronicJammingDevice_Countermeasure: IFT_Barter_KOSAUAVElectronicJammingDevice
-    {
-        scope=2;
-        displayName="KOSA UAV electronic jamming device";
-        descriptionShort="The device is designed to suppress UAV guidance systems. Helps to reliably protect any facility from airborne attacks.";
-        itemSize[]={3,2};
-        weight=3000;
-    };
-    class IFT_Barter_KOSAUAVElectronicJammingDevice_Countermeasure2: IFT_Barter_KOSAUAVElectronicJammingDevice
-    {
-        scope=2;
-        displayName="KOSA UAV electronic jamming device";
-        descriptionShort="The device is designed to suppress UAV guidance systems. Helps to reliably protect any facility from airborne attacks.";
-        itemSize[]={3,2};
-        weight=3000;
-    };
     class IFT_Barter_GARYZONTPortableElectronicWarfareDevice: Inventory_Base
     {
         scope=2;
@@ -7296,7 +7132,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=800;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\GaryZont\data\ift_item_barter_electr_gary_zont_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\GaryZont\data\ift_item_barter_electr_gary_zont_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\GaryZont\data\ift_item_barter_electr_gary_zont.rvmat"};
         class DamageSystem
         {
@@ -7326,7 +7162,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=2000;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Cucumbers\data\ift_item_barter_cucumbers_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Cucumbers\data\ift_item_barter_cucumbers_cdbdbdb_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Cucumbers\data\ift_item_barter_cucumbers.rvmat"};
         class DamageSystem
         {
@@ -7387,7 +7223,7 @@ class CfgVehicles
         weight=1500;
         itemBehaviour=2;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ChristmasFuel\data\ift_item_barter_flam_christmas_fuel_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ChristmasFuel\data\ift_item_barter_flam_christmas_fuel_cd4d4d4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ChristmasFuel\data\ift_item_barter_flam_christmas_fuel.rvmat"};
         class DamageSystem
         {
@@ -7417,7 +7253,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=300;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TreeLifeExtender\data\ift_item_barter_household_tree_life_extender_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TreeLifeExtender\data\ift_item_barter_household_tree_life_extender_ce4e4e4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TreeLifeExtender\data\ift_item_barter_household_tree_life_extender.rvmat"};
         class DamageSystem
         {
@@ -7468,14 +7304,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagUSEC_DogtagsPrestige01: IFT_Barter_DogtagBEAR_DogtagsPrestige01
-    {
-        scope=2;
-        displayName="Dogtag USEC";
-        descriptionShort="A special army dogtag with rubber sides serving the purpose of quickly identifying the wounded and deceased in combat. An indicator of the PMC operative's status.";
-        itemSize[]={1,1};
-        weight=10;
-    };
     class IFT_Barter_DogtagBEAR_DogtagsPrestige02: Inventory_Base
     {
         scope=2;
@@ -7505,14 +7333,6 @@ class CfgVehicles
                 };
             };
         };
-    };
-    class IFT_Barter_DogtagUSEC_DogtagsPrestige02: IFT_Barter_DogtagBEAR_DogtagsPrestige02
-    {
-        scope=2;
-        displayName="Dogtag USEC";
-        descriptionShort="A special stainless steel army dogtag serving the purpose of quickly identifying the wounded and deceased in combat. Available only to the most experienced PMC operatives.";
-        itemSize[]={1,1};
-        weight=10;
     };
     class IFT_Barter_ContainerWithSuspiciousSubstance: Inventory_Base
     {
@@ -7553,7 +7373,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_spike_mask_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_stand_02_spike_mask_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_spike_mask_ce0e0e0_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_stand_02_spike_mask_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_spike_mask.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_stand_02_spike_mask.rvmat"};
         class DamageSystem
         {
@@ -7583,7 +7403,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_dream_killer_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_stand_02_dream_killer_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_dream_killer_ce0e0e0_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_stand_02_dream_killer_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_dream_killer.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_stand_02_dream_killer.rvmat"};
         class DamageSystem
         {
@@ -7613,7 +7433,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_blood_lord_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_stand_02_blood_lord_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_blood_lord_ce0e0e0_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_stand_02_blood_lord_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_blood_lord.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_stand_02_blood_lord.rvmat"};
         class DamageSystem
         {
@@ -7643,7 +7463,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_alien_beast_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_stand_02_alien_beast_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_alien_beast_ce0e0e0_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_stand_02_alien_beast_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_alien_beast.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_stand_02_alien_beast.rvmat"};
         class DamageSystem
         {
@@ -7673,7 +7493,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_stand_02_triangle_face_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_triangle_face_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_stand_02_triangle_face_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_triangle_face_ce0e0e0_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_stand_02_triangle_face.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_triangle_face.rvmat"};
         class DamageSystem
         {
@@ -7754,14 +7574,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR_DogtagsPrestige03: IFT_Barter_DogtagUSEC_DogtagsPrestige03
-    {
-        scope=2;
-        displayName="Dogtag BEAR";
-        descriptionShort="A special stainless steel army dogtag serving the purpose of quickly identifying the wounded and deceased in combat. It has an unusual golden tint to it.";
-        itemSize[]={1,1};
-        weight=10;
-    };
     class IFT_Barter_DogtagUSEC_DogtagsPrestige04: Inventory_Base
     {
         scope=2;
@@ -7792,14 +7604,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR_DogtagsPrestige04: IFT_Barter_DogtagUSEC_DogtagsPrestige04
-    {
-        scope=2;
-        displayName="Dogtag BEAR";
-        descriptionShort="A special stainless steel army dogtag serving the purpose of quickly identifying the wounded and deceased in combat. Not every PMC can get one of these.";
-        itemSize[]={1,1};
-        weight=10;
-    };
     class IFT_Barter_PMCOriginsFigurine: Inventory_Base
     {
         scope=2;
@@ -7809,7 +7613,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoPrestige03\data\ift_item_barter_tarko_prestige_03_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoPrestige03\data\ift_item_barter_tarko_prestige_03_ce4e4e4_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoPrestige03\data\ift_item_barter_tarko_prestige_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
         class DamageSystem
         {

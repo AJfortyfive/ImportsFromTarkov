@@ -39,7 +39,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=200;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Galette\data\ift_item_galettte_lod0_co.paa","ImportsFromTarkov\IFT_Items\Consumables\Food\Galette\data\ift_item_galettte_pack_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Galette\data\ift_item_galettte_lod0_cbbbbbb_co.paa","ImportsFromTarkov\IFT_Items\Consumables\Food\Galette\data\ift_item_galettte_pack_lod0_cacacac_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Galette\data\ift_item_galettte_lod0.rvmat","ImportsFromTarkov\IFT_Items\Consumables\Food\Galette\data\ift_item_galettte_pack_lod0.rvmat"};
         class DamageSystem
         {
@@ -219,7 +219,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=40;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\SnacksBorodynsky\data\ift_item_snacks_borodynsky_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\SnacksBorodynsky\data\ift_item_snacks_borodynsky_lod0_cd0d0d0_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\SnacksBorodynsky\data\ift_item_snacks_borodynsky_lod0.rvmat"};
         class DamageSystem
         {
@@ -249,7 +249,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=280;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Humpback\data\ift_item_canned_humpback_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Humpback\data\ift_item_canned_humpback_lod0_cd0cdcd_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Humpback\data\ift_item_canned_humpback_lod0.rvmat"};
         class DamageSystem
         {
@@ -279,7 +279,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=280;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Humpback\data\ift_item_canned_humpback_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Humpback\data\ift_item_canned_humpback_lod0_cd0cdcd_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Humpback\data\ift_item_canned_humpback_lod0.rvmat"};
         class DamageSystem
         {
@@ -309,7 +309,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=462;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Peas\data\ift_item_canned_peas_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Peas\data\ift_item_canned_peas_lod0_cb8b8b8_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Peas\data\ift_item_canned_peas_lod0.rvmat"};
         class DamageSystem
         {
@@ -339,7 +339,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=462;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Peas\data\ift_item_canned_peas_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Peas\data\ift_item_canned_peas_lod0_cb8b8b8_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Peas\data\ift_item_canned_peas_lod0.rvmat"};
         class DamageSystem
         {
@@ -369,7 +369,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=340;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew2\data\ift_item_canned_beefstew_2_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew2\data\ift_item_canned_beefstew_2_lod0_cb2b2b2_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew2\data\ift_item_canned_beefstew_2_lod0.rvmat"};
         class DamageSystem
         {
@@ -399,7 +399,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=340;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew2\data\ift_item_canned_beefstew_2_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew2\data\ift_item_canned_beefstew_2_lod0_cb2b2b2_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew2\data\ift_item_canned_beefstew_2_lod0.rvmat"};
         class DamageSystem
         {
@@ -429,7 +429,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=430;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\MarrowPuree\data\ift_item_canned_marrow_puree_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\MarrowPuree\data\ift_item_canned_marrow_puree_lod0_cc7c7c7_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\MarrowPuree\data\ift_item_canned_marrow_puree_lod0.rvmat"};
         class DamageSystem
         {
@@ -459,7 +459,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=430;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\MarrowPuree\data\ift_item_canned_marrow_puree_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\MarrowPuree\data\ift_item_canned_marrow_puree_lod0_cc7c7c7_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\MarrowPuree\data\ift_item_canned_marrow_puree_lod0.rvmat"};
         class DamageSystem
         {
@@ -489,7 +489,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=400;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Oatmeal\data\ift_item_oatmeal_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Oatmeal\data\ift_item_oatmeal_lod0_cdadada_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Oatmeal\data\ift_item_oatmeal_lod0.rvmat"};
         class DamageSystem
         {
@@ -519,7 +519,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=280;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Herring\data\ift_item_canned_herring_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Herring\data\ift_item_canned_herring_lod0_cc3c3c3_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Herring\data\ift_item_canned_herring_lod0.rvmat"};
         class DamageSystem
         {
@@ -549,7 +549,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=280;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Herring\data\ift_item_canned_herring_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Herring\data\ift_item_canned_herring_lod0_cc3c3c3_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Herring\data\ift_item_canned_herring_lod0.rvmat"};
         class DamageSystem
         {
@@ -579,7 +579,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=378;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew\data\ift_item_canned_beefstew_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew\data\ift_item_canned_beefstew_lod0_cc5c5c5_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew\data\ift_item_canned_beefstew_lod0.rvmat"};
         class DamageSystem
         {
@@ -609,7 +609,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=378;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew\data\ift_item_canned_beefstew_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew\data\ift_item_canned_beefstew_lod0_cc5c5c5_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Beefstew\data\ift_item_canned_beefstew_lod0.rvmat"};
         class DamageSystem
         {
@@ -639,7 +639,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=100;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Alyonka\data\ift_item_alyonka_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Alyonka\data\ift_item_alyonka_lod0_c9e9e9e_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Alyonka\data\ift_item_alyonka_lod0.rvmat"};
         class DamageSystem
         {
@@ -669,7 +669,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=40;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\SnacksEmelya\data\ift_item_snacks_emelya_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\SnacksEmelya\data\ift_item_snacks_emelya_lod0_cd6d6d6_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\SnacksEmelya\data\ift_item_snacks_emelya_lod0.rvmat"};
         class DamageSystem
         {
@@ -699,7 +699,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=1750;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Ifr\data\ift_item_ifr_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Ifr\data\ift_item_ifr_lod0_cdadada_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Ifr\data\ift_item_ifr_lod0.rvmat"};
         class DamageSystem
         {
@@ -729,7 +729,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=740;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Mre\data\ift_item_mre_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Mre\data\ift_item_mre_lod0_cdbdbdb_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Mre\data\ift_item_mre_lod0.rvmat"};
         class DamageSystem
         {
@@ -759,7 +759,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=500;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Sugar\data\ift_item_sugar_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Sugar\data\ift_item_sugar_lod0_cb8b8b8_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Sugar\data\ift_item_sugar_lod0.rvmat"};
         class DamageSystem
         {
@@ -879,7 +879,7 @@ class CfgVehicles
         itemSize[]={2,1};
         weight=600;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Sausage\data\ift_item_food_sausage_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Sausage\data\ift_item_food_sausage_lod0_ce4e4e4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Sausage\data\ift_item_food_sausage_lod0.rvmat"};
         class DamageSystem
         {
@@ -909,7 +909,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=90;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Ranton\data\ift_item_food_ranton_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Ranton\data\ift_item_food_ranton_lod0_c9a9a9a_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\Ranton\data\ift_item_food_ranton_lod0.rvmat"};
         class DamageSystem
         {
@@ -939,7 +939,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=280;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\SnackerBeef\data\ift_item_food_snacker_beef_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\SnackerBeef\data\ift_item_food_snacker_beef_lod0_c9a9a9a_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Food\SnackerBeef\data\ift_item_food_snacker_beef_lod0.rvmat"};
         class DamageSystem
         {
@@ -969,7 +969,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=650;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\WaterBottle\data\ift_item_water_bottle_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\WaterBottle\data\ift_item_water_bottle_lod0_ccccccc_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\WaterBottle\data\ift_item_water_bottle_lod0.rvmat"};
         class DamageSystem
         {
@@ -999,7 +999,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=1000;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceArmy\data\ift_item_juice_army_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceArmy\data\ift_item_juice_army_lod0_ce5e5e5_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceArmy\data\ift_item_juice_army_lod0.rvmat"};
         class DamageSystem
         {
@@ -1029,7 +1029,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=300;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Icegreen\data\ift_item_icegeen_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Icegreen\data\ift_item_icegeen_lod0_cacacac_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Icegreen\data\ift_item_icegeen_lod0.rvmat"};
         class DamageSystem
         {
@@ -1059,7 +1059,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=1000;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceApple\data\ift_item_juice_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceApple\data\ift_item_juice_lod0_cd0d0d0_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceApple\data\ift_item_juice_lod0.rvmat"};
         class DamageSystem
         {
@@ -1089,7 +1089,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=1000;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceGrand\data\ift_item_juice_grand_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceGrand\data\ift_item_juice_grand_lod0_cbbbbbb_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceGrand\data\ift_item_juice_grand_lod0.rvmat"};
         class DamageSystem
         {
@@ -1119,7 +1119,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=1000;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceVita\data\ift_item_juice_vita_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceVita\data\ift_item_juice_vita_lod0_ccacaca_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\JuiceVita\data\ift_item_juice_vita_lod0.rvmat"};
         class DamageSystem
         {
@@ -1149,7 +1149,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=360;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Maxenergy\data\ift_item_maxenergy_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Maxenergy\data\ift_item_maxenergy_lod0_ccccccc_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Maxenergy\data\ift_item_maxenergy_lod0.rvmat"};
         class DamageSystem
         {
@@ -1179,7 +1179,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=360;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Tarcola\data\ift_item_tarcola_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Tarcola\data\ift_item_tarcola_lod0_ce1e1e1_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Tarcola\data\ift_item_tarcola_lod0.rvmat"};
         class DamageSystem
         {
@@ -1209,7 +1209,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=1000;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Tetrapak\data\ift_item_tetrapak_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Tetrapak\data\ift_item_tetrapak_lod0_cd4d4d4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Tetrapak\data\ift_item_tetrapak_lod0.rvmat"};
         class DamageSystem
         {
@@ -1239,7 +1239,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=540;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Hotrod\data\ift_item_hotrod_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Hotrod\data\ift_item_hotrod_lod0_ce5e5e5_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Hotrod\data\ift_item_hotrod_lod0.rvmat"};
         class DamageSystem
         {
@@ -1269,7 +1269,7 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=600;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Filterbottle\data\ift_item_filterbottle_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Filterbottle\data\ift_item_filterbottle_lod0_ce7e7e7_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Filterbottle\data\ift_item_filterbottle_lod0.rvmat"};
         class DamageSystem
         {
@@ -1332,7 +1332,7 @@ class CfgVehicles
         weight=1200;
         varLiquidTypeInit=2048;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\AlcoholMoonshine\data\ift_item_alcohol_moonshine_lod0_co.paa","ImportsFromTarkov\IFT_Items\Consumables\Drinks\AlcoholMoonshine\data\ift_item_alcohol_moonshine_lod1_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\AlcoholMoonshine\data\ift_item_alcohol_moonshine_lod0_cadadad_co.paa","ImportsFromTarkov\IFT_Items\Consumables\Drinks\AlcoholMoonshine\data\ift_item_alcohol_moonshine_lod1_cbebebe_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\AlcoholMoonshine\data\ift_item_alcohol_moonshine_lod0.rvmat","ImportsFromTarkov\IFT_Items\Consumables\Drinks\AlcoholMoonshine\data\ift_item_alcohol_moonshine_lod1.rvmat"};
         class DamageSystem
         {
@@ -1415,14 +1415,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_BottleOfTarkovskayaVodka_Vodka: IFT_Drink_BottleOfTarkovskayaVodka
-    {
-        scope=2;
-        displayName="Bottle of Tarkovskaya vodka";
-        descriptionShort="""Tarkov fire water"". It is not recommended to consume it in general, alcohol is harmful and all that, but sometimes it is necessary to relax after the battle. No need to raid area 51 to see them aliens after all. Looks like one came from a batch from the warehouses labeled 1211.";
-        itemSize[]={1,2};
-        weight=1600;
-    };
     class IFT_Drink_BottleOfNorvinskyYadreniyPremiumKvass06L: WaterBottle
     {
         scope=2;
@@ -1433,7 +1425,7 @@ class CfgVehicles
         weight=621;
         varLiquidTypeInit=4096;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Kvas\data\ift_item_drink_kvas_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Kvas\data\ift_item_drink_kvas_lod0_ccdcdcd_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Kvas\data\ift_item_drink_kvas_lod0.rvmat"};
         class DamageSystem
         {
@@ -1463,7 +1455,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=128;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Waterration\data\ift_item_drink_waterration_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Waterration\data\ift_item_drink_waterration_lod0_ccdcdcd_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Waterration\data\ift_item_drink_waterration_lod0.rvmat"};
         class DamageSystem
         {
@@ -1493,7 +1485,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=360;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Ratcola\data\ift_item_ratcola_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Ratcola\data\ift_item_ratcola_ce1e1e1_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Ratcola\data\ift_item_ratcola.rvmat"};
         class DamageSystem
         {
@@ -1524,7 +1516,7 @@ class CfgVehicles
         weight=850;
         varLiquidTypeInit=4096;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Beer1\data\ift_item_drink_beer_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Beer1\data\ift_item_drink_beer_ce4e4e4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Consumables\Drinks\Beer1\data\ift_item_drink_beer.rvmat"};
         class DamageSystem
         {

@@ -58,7 +58,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=170;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Splint\data\ift_item_splint_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Splint\data\ift_item_splint_lod0_cdfdfdf_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Splint\data\ift_item_splint_lod0.rvmat"};
         class DamageSystem
         {
@@ -88,7 +88,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=10;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Analgin\data\ift_item_analgin_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Analgin\data\ift_item_analgin_lod0_cd6d6d6_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Analgin\data\ift_item_analgin_lod0.rvmat"};
         class DamageSystem
         {
@@ -118,7 +118,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=50;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Morphine\data\ift_item_morphine_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Morphine\data\ift_item_morphine_cd4d4d4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Morphine\data\ift_item_morphine.rvmat"};
         class DamageSystem
         {
@@ -139,14 +139,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_SyringeWithAChemical: IFT_Med_MorphineInjector
-    {
-        scope=2;
-        displayName="Syringe with a chemical";
-        descriptionShort="Syringe with a chemical";
-        itemSize[]={1,1};
-        weight=100;
-    };
     class IFT_Med_SalewaFirstAidKit: BandageDressing
     {
         scope=2;
@@ -159,7 +151,7 @@ class CfgVehicles
         varQuantityMin=0;
         varQuantityMax=5;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Salewa\data\ift_item_meds_salewa_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Salewa\data\ift_item_meds_salewa_lod0_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Salewa\data\ift_item_meds_salewa_lod0.rvmat"};
         class DamageSystem
         {
@@ -189,7 +181,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=43;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\BandageArmy\data\ift_item_bandage_army_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\BandageArmy\data\ift_item_bandage_army_lod0_ceeeeee_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\BandageArmy\data\ift_item_bandage_army_lod0.rvmat"};
         class DamageSystem
         {
@@ -219,7 +211,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=16;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\GoldenStarBalm\data\ift_item_golden_star_balm_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\GoldenStarBalm\data\ift_item_golden_star_balm_lod0_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\GoldenStarBalm\data\ift_item_golden_star_balm_lod0.rvmat"};
         class DamageSystem
         {
@@ -252,7 +244,7 @@ class CfgVehicles
         varQuantityMin=0;
         varQuantityMax=2;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Medkit\data\ift_item_medkit_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Medkit\data\ift_item_medkit_cbfb9aa_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Medkit\data\ift_item_medkit.rvmat"};
         class DamageSystem
         {
@@ -282,7 +274,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=16;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Vaselin\data\ift_item_vaselin_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Vaselin\data\ift_item_vaselin_lod0_cd2d2d2_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Vaselin\data\ift_item_vaselin_lod0.rvmat"};
         class DamageSystem
         {
@@ -315,7 +307,7 @@ class CfgVehicles
         varQuantityMin=0;
         varQuantityMax=10;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Grizzly\data\ift_item_grizzly_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Grizzly\data\ift_item_grizzly_lod0_cd0d0d0_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Grizzly\data\ift_item_grizzly_lod0.rvmat"};
         class DamageSystem
         {
@@ -348,7 +340,7 @@ class CfgVehicles
         varQuantityMin=0;
         varQuantityMax=3;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Automedkit\data\ift_item_automedkit_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Automedkit\data\ift_item_automedkit_lod0_cc1c1c1_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Automedkit\data\ift_item_automedkit_lod0.rvmat"};
         class DamageSystem
         {
@@ -381,7 +373,7 @@ class CfgVehicles
         varQuantityMin=0;
         varQuantityMax=4;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Ifak\data\ift_item_ifak_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Ifak\data\ift_item_ifak_lod0_ccccccc_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Ifak\data\ift_item_ifak_lod0.rvmat"};
         class DamageSystem
         {
@@ -402,14 +394,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_SanitarSFirstAidKit: IFT_Med_IFAKIndividualFirstAidKit
-    {
-        scope=2;
-        displayName="Sanitar's first aid kit";
-        descriptionShort="Sanitar's first aid kit.";
-        itemSize[]={1,11};
-        weight=800;
-    };
     class IFT_Med_AugmentinAntibioticPills: TetracyclineAntibiotics
     {
         scope=2;
@@ -419,7 +403,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=70;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Augmentin\data\ift_item_augmentin_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Augmentin\data\ift_item_augmentin_lod0_c9f9f9f_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Augmentin\data\ift_item_augmentin_lod0.rvmat"};
         class DamageSystem
         {
@@ -479,7 +463,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=70;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Ibuprofen\data\ift_item_ibuprofen_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Ibuprofen\data\ift_item_ibuprofen_lod0_cbbbbbb_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Ibuprofen\data\ift_item_ibuprofen_lod0.rvmat"};
         class DamageSystem
         {
@@ -689,7 +673,7 @@ class CfgVehicles
         itemSize[]={2,1};
         weight=400;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\CoreMedicalSurgicalKit\data\ift_item_meds_core_medical_surgical_kit_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\CoreMedicalSurgicalKit\data\ift_item_meds_core_medical_surgical_kit_lod0_cc8c8c8_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\CoreMedicalSurgicalKit\data\ift_item_meds_core_medical_surgical_kit_lod0.rvmat"};
         class DamageSystem
         {
@@ -710,14 +694,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_SanitarKit: IFT_Med_CMSSurgicalKit
-    {
-        scope=2;
-        displayName="Sanitar kit";
-        descriptionShort="Sanitar kit";
-        itemSize[]={1,11};
-        weight=400;
-    };
     class IFT_Med_Surv12FieldSurgicalKit: Splint
     {
         scope=2;
@@ -727,7 +703,7 @@ class CfgVehicles
         itemSize[]={3,1};
         weight=1200;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\SurvivalFirstAidRollupKit\data\ift_item_meds_survival_first_aid_rollup_kit_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\SurvivalFirstAidRollupKit\data\ift_item_meds_survival_first_aid_rollup_kit_lod0_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\SurvivalFirstAidRollupKit\data\ift_item_meds_survival_first_aid_rollup_kit_lod0.rvmat"};
         class DamageSystem
         {
@@ -757,7 +733,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=132;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\EsmarchTourniquet\data\ift_item_meds_esmarch_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\EsmarchTourniquet\data\ift_item_meds_esmarch_lod0_ccdcdcd_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\EsmarchTourniquet\data\ift_item_meds_esmarch_lod0.rvmat"};
         class DamageSystem
         {
@@ -787,7 +763,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=43;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Hemostatic\data\ift_item_meds_hemostatic_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Hemostatic\data\ift_item_meds_hemostatic_lod0_ccdcdcd_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Hemostatic\data\ift_item_meds_hemostatic_lod0.rvmat"};
         class DamageSystem
         {
@@ -1090,7 +1066,7 @@ class CfgVehicles
         varQuantityMin=0;
         varQuantityMax=5;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Afak\data\ift_item_meds_afak_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Afak\data\ift_item_meds_afak_lod0_cd0d0d0_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Afak\data\ift_item_meds_afak_lod0.rvmat"};
         class DamageSystem
         {
@@ -1120,7 +1096,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=80;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Cat\data\ift_item_meds_cat_loot_lod0_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Medicals\Cat\data\ift_item_meds_cat_loot_lod0_ccdcdcd_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Medicals\Cat\data\ift_item_meds_cat_loot_lod0.rvmat"};
         class DamageSystem
         {

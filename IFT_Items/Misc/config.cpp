@@ -74,46 +74,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_CustomsPlanMap: IFT_Misc_FactoryPlanMap
-    {
-        scope=2;
-        displayName="Customs plan map";
-        descriptionShort="A paper plan map of the vast Customs premises. Not the most up-to-date copy, but it's better than nothing.";
-        itemSize[]={1,1};
-        weight=45;
-    };
-    class IFT_Misc_WoodsPlanMap: IFT_Misc_FactoryPlanMap
-    {
-        scope=2;
-        displayName="Woods plan map";
-        descriptionShort="A paper plan map of Priozersk Natural Reserve.";
-        itemSize[]={1,1};
-        weight=45;
-    };
-    class IFT_Misc_ShorelinePlanMap: IFT_Misc_FactoryPlanMap
-    {
-        scope=2;
-        displayName="Shoreline plan map";
-        descriptionShort="A detailed plan map of the Shoreline area.";
-        itemSize[]={1,1};
-        weight=45;
-    };
-    class IFT_Misc_ShorelineHealthResortPlanMap: IFT_Misc_FactoryPlanMap
-    {
-        scope=2;
-        displayName="Shoreline Health Resort plan map";
-        descriptionShort="A paper plan map of the Azure Coast health resort on Shoreline.";
-        itemSize[]={1,1};
-        weight=45;
-    };
-    class IFT_Misc_InterchangePlanMap: IFT_Misc_FactoryPlanMap
-    {
-        scope=2;
-        displayName="Interchange plan map";
-        descriptionShort="Detailed plan map of the Interchange location, including the Ultra shopping mall.";
-        itemSize[]={1,1};
-        weight=45;
-    };
     class IFT_Misc_BodyArmorRepairKit: Inventory_Base
     {
         scope=2;
@@ -123,7 +83,7 @@ class CfgVehicles
         itemSize[]={3,2};
         weight=20000;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecArmorrepair\data\ift_item_spec_armorrepair_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecArmorrepair\data\ift_item_spec_armorrepair_caeaeae_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\SpecArmorrepair\data\ift_item_spec_armorrepair.rvmat"};
         class DamageSystem
         {
@@ -333,7 +293,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=500;
         hiddenSelections[]={"camo","camo2","camo3"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\RadioRepeater\data\ift_item_quest_radio_repeater_plate_co.paa","ImportsFromTarkov\IFT_Items\Misc\RadioRepeater\data\ift_item_quest_radio_repeater_radio_co.paa","ImportsFromTarkov\IFT_Items\Misc\RadioRepeater\data\ift_item_quest_radio_repeater_display_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\RadioRepeater\data\ift_item_quest_radio_repeater_plate_ce2e2e2_co.paa","ImportsFromTarkov\IFT_Items\Misc\RadioRepeater\data\ift_item_quest_radio_repeater_radio_cd8d8d8_co.paa","ImportsFromTarkov\IFT_Items\Misc\RadioRepeater\data\ift_item_quest_radio_repeater_display_c999999_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\RadioRepeater\data\ift_item_quest_radio_repeater_plate.rvmat","ImportsFromTarkov\IFT_Items\Misc\RadioRepeater\data\ift_item_quest_radio_repeater_radio.rvmat","ImportsFromTarkov\IFT_Items\Misc\RadioRepeater\data\ift_item_quest_radio_repeater_display.rvmat"};
         class DamageSystem
         {
@@ -363,7 +323,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=100;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecLightkeeperAmulet\data\ift_item_spec_lightkeeper_amulet_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecLightkeeperAmulet\data\ift_item_spec_lightkeeper_amulet_ce4e4e4_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\SpecLightkeeperAmulet\data\ift_item_spec_lightkeeper_amulet.rvmat"};
         class DamageSystem
         {
@@ -393,7 +353,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=350;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\EquipmentRadioH4855\data\ift_item_equipment_radio_h4855_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\EquipmentRadioH4855\data\ift_item_equipment_radio_h4855_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\EquipmentRadioH4855\data\ift_item_equipment_radio_h4855.rvmat"};
         class DamageSystem
         {
@@ -423,7 +383,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=200;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecDetector\data\ift_item_spec_detector_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecDetector\data\ift_item_spec_detector_ce9e9e9_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\SpecDetector\data\ift_item_spec_detector.rvmat"};
         class DamageSystem
         {
@@ -453,7 +413,7 @@ class CfgVehicles
         itemSize[]={1,1};
         weight=350;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecMiningKit\data\ift_item_spec_mining_kit_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecMiningKit\data\ift_item_spec_mining_kit_ce0e0e0_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\SpecMiningKit\data\ift_item_spec_mining_kit.rvmat"};
         class DamageSystem
         {
@@ -1083,7 +1043,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=100;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieFight\data\ift_poster_02_movie_boi_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieFight\data\ift_poster_02_movie_boi_ccccccc_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieFight\data\ift_poster_02_movie_boi.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
@@ -1113,7 +1073,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=100;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieReis\data\ift_poster_03_movie_reis_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieReis\data\ift_poster_03_movie_reis_ccccccc_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieReis\data\ift_poster_03_movie_reis.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
@@ -1143,7 +1103,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=100;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieScary\data\ift_poster_04_movie_scary_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieScary\data\ift_poster_04_movie_scary_ceeeeee_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieScary\data\ift_poster_04_movie_scary.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
@@ -1173,7 +1133,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=100;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieVasiliy\data\ift_poster_05_movie_vasiliy_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieVasiliy\data\ift_poster_05_movie_vasiliy_ccccccc_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersMovieVasiliy\data\ift_poster_05_movie_vasiliy.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
@@ -1584,22 +1544,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_DiskWithUnknownData: IFT_Misc_DiskDrive1
-    {
-        scope=2;
-        displayName="Disk with unknown data";
-        descriptionShort="The most ordinary-looking disk. The only thing that catches your eye is the “Ⅰ” written on top. If this is a first disk, then there must be a second one somewhere?";
-        itemSize[]={1,1};
-        weight=250;
-    };
-    class IFT_Misc_ScratchedDisk: IFT_Misc_DiskDrive1
-    {
-        scope=2;
-        displayName="Scratched disk";
-        descriptionShort="A scratched disk. The smudges make it impossible to tell what was actually written on it. Will it even start up?";
-        itemSize[]={1,1};
-        weight=40;
-    };
     class IFT_Misc_GetALifePoster: Inventory_Base
     {
         scope=2;
@@ -1689,14 +1633,6 @@ class CfgVehicles
                 };
             };
         };
-    };
-    class IFT_Misc_DiskWithReleaseVersion_CdDiskIi: IFT_Misc_DiskWithReleaseVersion
-    {
-        scope=2;
-        displayName="Disk with release version";
-        descriptionShort="A simple disk with a handwritten note that this is the second version, the final one. Finally you can go through the whole game all the way to the end. Gotta write a review later!";
-        itemSize[]={1,1};
-        weight=40;
     };
     class IFT_Misc_TargradPoster: Inventory_Base
     {

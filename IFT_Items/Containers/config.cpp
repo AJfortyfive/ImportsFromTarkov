@@ -46,14 +46,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_LockedCase: IFT_Case_PistolCase
-    {
-        scope=2;
-        displayName="Locked case";
-        descriptionShort="The contents are unknown, but you'll need a key to open it.";
-        itemSize[]={2,2};
-        weight=3000;
-    };
     class IFT_Case_SimpleWallet: Container_Base
     {
         scope=2;
@@ -66,7 +58,7 @@ class CfgVehicles
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\Wallet\data\ift_wallet_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\Wallet\data\ift_wallet_ce5e5e5_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\Wallet\data\ift_wallet.rvmat"};
         class DamageSystem
         {
@@ -86,14 +78,6 @@ class CfgVehicles
                 };
             };
         };
-    };
-    class IFT_Case_SkierSWallet: IFT_Case_SimpleWallet
-    {
-        scope=2;
-        displayName="Skier's wallet";
-        descriptionShort="It's hard to believe this wallet is anything special to Skier. It's just an old, shabby wallet. How has it not disintegrated yet?";
-        itemSize[]={1,1};
-        weight=800;
     };
     class IFT_Case_DocumentsCase: Container_Base
     {
@@ -227,22 +211,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_CaseWithPrecisionTools: IFT_Case_CarbonCase
-    {
-        scope=2;
-        displayName="Case with precision tools";
-        descriptionShort="A case containing various expensive precision tools.";
-        itemSize[]={4,4};
-        weight=6000;
-    };
-    class IFT_Case_BoxWithUpgradedTools: IFT_Case_CarbonCase
-    {
-        scope=2;
-        displayName="Box with upgraded tools";
-        descriptionShort="The box is sealed, but judging by the sounds inside, it contains the tools Mechanic was looking for.";
-        itemSize[]={1,2};
-        weight=1200;
-    };
     class IFT_Case_KeyTool: Container_Base
     {
         scope=2;
@@ -288,7 +256,7 @@ class CfgVehicles
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerMoney\data\ift_item_container_money_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerMoney\data\ift_item_container_money_ceaeaea_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerMoney\data\ift_item_container_money.rvmat"};
         class DamageSystem
         {
@@ -342,30 +310,6 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_StolenWeaponCase: IFT_Case_WeaponCase
-    {
-        scope=2;
-        displayName="Stolen weapon case";
-        descriptionShort="Stolen weapon case.";
-        itemSize[]={5,2};
-        weight=1200;
-    };
-    class IFT_Case_LightkeeperSCase: IFT_Case_WeaponCase
-    {
-        scope=2;
-        displayName="Lightkeeper's case";
-        descriptionShort="From the sounds of it, the case is filled with something heavy like OFZ shells or other munitions.";
-        itemSize[]={5,2};
-        weight=1200;
-    };
-    class IFT_Case_LightkeeperSCase_ContainerWeaponcase: IFT_Case_WeaponCase
-    {
-        scope=2;
-        displayName="Lightkeeper's case";
-        descriptionShort="From the sounds of it, the case is filled with something heavy like OFZ shells or other munitions.";
-        itemSize[]={5,2};
-        weight=1200;
-    };
     class IFT_Case_ItemCase: Container_Base
     {
         scope=2;
@@ -411,7 +355,7 @@ class CfgVehicles
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerMeds\data\ift_item_container_meds_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerMeds\data\ift_item_container_meds_cbfbfbf_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerMeds\data\ift_item_container_meds.rvmat"};
         class DamageSystem
         {
@@ -774,7 +718,7 @@ class CfgVehicles
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\Walletwz\data\ift_item_barter_walletwz_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\Walletwz\data\ift_item_barter_walletwz_cececec_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\Walletwz\data\ift_item_barter_walletwz.rvmat"};
         class DamageSystem
         {
@@ -807,7 +751,7 @@ class CfgVehicles
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerInjectorcase\data\ift_item_container_injectorcase_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerInjectorcase\data\ift_item_container_injectorcase_ce7e7e7_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerInjectorcase\data\ift_item_container_injectorcase.rvmat"};
         class DamageSystem
         {
@@ -840,7 +784,7 @@ class CfgVehicles
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerCardholder\data\ift_item_container_cardholder_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerCardholder\data\ift_item_container_cardholder_ce2e2e2_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerCardholder\data\ift_item_container_cardholder.rvmat"};
         class DamageSystem
         {
@@ -873,7 +817,7 @@ class CfgVehicles
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerKeychain\data\ift_item_container_keychain_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerKeychain\data\ift_item_container_keychain_cdbdbdb_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerKeychain\data\ift_item_container_keychain.rvmat"};
         class DamageSystem
         {
@@ -906,7 +850,7 @@ class CfgVehicles
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\RandLootContainerTwitchEvent\data\ift_rand_loot_container_twitch_event_co.paa","ImportsFromTarkov\IFT_Items\Containers\RandLootContainerTwitchEvent\data\ift_rand_loot_container_twitch_event_sticker_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\RandLootContainerTwitchEvent\data\ift_rand_loot_container_twitch_event_co.paa","ImportsFromTarkov\IFT_Items\Containers\RandLootContainerTwitchEvent\data\ift_rand_loot_container_twitch_event_sticker_c9f9f9f_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\RandLootContainerTwitchEvent\data\ift_rand_loot_container_twitch_event.rvmat","ImportsFromTarkov\IFT_Items\Containers\RandLootContainerTwitchEvent\data\ift_rand_loot_container_twitch_event_sticker.rvmat"};
         class DamageSystem
         {
@@ -973,7 +917,7 @@ class CfgVehicles
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
         hiddenSelections[]={"camo"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerKeysCase\data\ift_item_container_keys_case_co.paa"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerKeysCase\data\ift_item_container_keys_case_cdbdbdb_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerKeysCase\data\ift_item_container_keys_case.rvmat"};
         class DamageSystem
         {
