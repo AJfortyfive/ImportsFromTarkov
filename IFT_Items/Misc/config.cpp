@@ -1664,5 +1664,1242 @@ class CfgVehicles
             };
         };
     };
+    class IFT_Misc_TrioPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Trio poster";
+        descriptionShort="A poster depicting the trio who hold Tarkov in a grip of fear.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\IFT_FlyersArt01.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_RitualPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Ritual poster";
+        descriptionShort="A poster depicting a strange ritual. Its creator seems to know the subject from personal experience.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersArt02\IFT_FlyersArt02.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_CultPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Cult poster";
+        descriptionShort="Rumor has it this is what the three most powerful cultists look like.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersArt03\IFT_FlyersArt03.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_ControlPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Control poster";
+        descriptionShort="A poster emphasizing the importance of staying in control. Especially when you’re in Tarkov, fighting to survive.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersArt04\IFT_FlyersArt04.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_RaidPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Raid poster";
+        descriptionShort="This poster was clearly created under the impression of a truly difficult raid in Tarkov.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersArt05\IFT_FlyersArt05.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_TarkovTrainStationPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Tarkov train station poster";
+        descriptionShort="A poster depicting the Tarkov train station as it looks in the current days.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersArt06\IFT_FlyersArt06.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersArt01\data\ift_item_barter_flyers_art.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_MeiMeiPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Mei Mei poster";
+        descriptionShort="A poster featuring a cat. Just look at how cute she is! Wait, someone gave her a gun... Or did she loot it herself?";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\IFT_FlyersCat01.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2","camo3","camo4"};
+        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_EscapeFromDuckovPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Escape from Duckov poster";
+        descriptionShort="Not everyone can escape Tarkov. But what about Duckov?";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\IFT_FlyersDucks.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2","camo3","camo4"};
+        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_TarkovOfTheDeadPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Tarkov of the Dead poster";
+        descriptionShort="A poster showing that even after an infection, you can still find friends.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\IFT_FlyersEventHalloween26.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2","camo3","camo4"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa","",""};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_ValkyriePoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Valkyrie poster";
+        descriptionShort="A true valkyrie in Tarkov, dangerous and deadly. The dream of any BEAR PMC operative.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersHoneyxxo\IFT_FlyersHoneyxxo.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersHoneyxxo\data\ift_item_barter_flyers_honeyxxo_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersHoneyxxo\data\ift_item_barter_flyers_honeyxxo.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersHoneyxxo\data\ift_item_barter_flyers_honeyxxo.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersHoneyxxo\data\ift_item_barter_flyers_honeyxxo.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersHoneyxxo\data\ift_item_barter_flyers_honeyxxo.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersHoneyxxo\data\ift_item_barter_flyers_honeyxxo.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersHoneyxxo\data\ift_item_barter_flyers_honeyxxo.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_ParadigmShippingPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Paradigm Shipping poster";
+        descriptionShort="A poster seemingly related to either a merger or acquisition involving TerraGroup. The acquired company, Paradigm, appears to be connected to maritime transport.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\IFT_FlyersIcebreakerParadigm.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_item_barter_flyers_icebreaker_paradigm_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_white_paper_02_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_item_barter_flyers_icebreaker_paradigm.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_white_paper_02.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_item_barter_flyers_icebreaker_paradigm.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_white_paper_02.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_item_barter_flyers_icebreaker_paradigm.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_white_paper_02.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_item_barter_flyers_icebreaker_paradigm.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_white_paper_02.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_item_barter_flyers_icebreaker_paradigm.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_white_paper_02.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_item_barter_flyers_icebreaker_paradigm.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersIcebreakerParadigm\data\ift_white_paper_02.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_RecruitBasRelief: Inventory_Base
+    {
+        scope=2;
+        displayName="Recruit Bas-Relief";
+        descriptionShort="A bas-relief for those just starting to find their way around Tarkov. The real trials are still ahead.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank01\IFT_FlyersLeaguesRank01.p3d";
+        itemSize[]={2,2};
+        weight=1000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank01\data\ift_item_barter_flyers_leagues_rank_01_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank01\data\ift_item_barter_flyers_leagues_rank_01.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank01\data\ift_item_barter_flyers_leagues_rank_01.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank01\data\ift_item_barter_flyers_leagues_rank_01.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank01\data\ift_item_barter_flyers_leagues_rank_01.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank01\data\ift_item_barter_flyers_leagues_rank_01.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank01\data\ift_item_barter_flyers_leagues_rank_01.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_SurvivorBasRelief: Inventory_Base
+    {
+        scope=2;
+        displayName="Survivor Bas-Relief";
+        descriptionShort="Mistakes cost money, gear, and time. You've already learned to make them less often.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank02\IFT_FlyersLeaguesRank02.p3d";
+        itemSize[]={2,2};
+        weight=1230;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank02\data\ift_item_barter_flyers_leagues_rank_02_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank02\data\ift_item_barter_flyers_leagues_rank_02.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank02\data\ift_item_barter_flyers_leagues_rank_02.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank02\data\ift_item_barter_flyers_leagues_rank_02.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank02\data\ift_item_barter_flyers_leagues_rank_02.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank02\data\ift_item_barter_flyers_leagues_rank_02.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank02\data\ift_item_barter_flyers_leagues_rank_02.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_VeteranBasRelief: Inventory_Base
+    {
+        scope=2;
+        displayName="Veteran Bas-Relief";
+        descriptionShort="One successful raid isn't enough. This bas-relief is awarded to those who know how to consistently make it out alive.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank03\IFT_FlyersLeaguesRank03.p3d";
+        itemSize[]={2,2};
+        weight=1340;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank03\data\ift_item_barter_flyers_leagues_rank_03_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank03\data\ift_item_barter_flyers_leagues_rank_03.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank03\data\ift_item_barter_flyers_leagues_rank_03.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank03\data\ift_item_barter_flyers_leagues_rank_03.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank03\data\ift_item_barter_flyers_leagues_rank_03.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank03\data\ift_item_barter_flyers_leagues_rank_03.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank03\data\ift_item_barter_flyers_leagues_rank_03.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_RuthlessBasRelief: Inventory_Base
+    {
+        scope=2;
+        displayName="Ruthless Bas-Relief";
+        descriptionShort="Sometimes there's another person standing between you and the exfil. You already know what to do about that.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank04\IFT_FlyersLeaguesRank04.p3d";
+        itemSize[]={2,2};
+        weight=1410;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank04\data\ift_item_barter_flyers_leagues_rank_04_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank04\data\ift_item_barter_flyers_leagues_rank_04.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank04\data\ift_item_barter_flyers_leagues_rank_04.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank04\data\ift_item_barter_flyers_leagues_rank_04.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank04\data\ift_item_barter_flyers_leagues_rank_04.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank04\data\ift_item_barter_flyers_leagues_rank_04.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank04\data\ift_item_barter_flyers_leagues_rank_04.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_RebornBasRelief: Inventory_Base
+    {
+        scope=2;
+        displayName="Reborn Bas-Relief";
+        descriptionShort="After hundreds of raids, old habits disappear. Otherwise, you won't last long in Tarkov.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank05\IFT_FlyersLeaguesRank05.p3d";
+        itemSize[]={2,2};
+        weight=2440;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank05\data\ift_item_barter_flyers_leagues_rank_05_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank05\data\ift_item_barter_flyers_leagues_rank_05.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank05\data\ift_item_barter_flyers_leagues_rank_05.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank05\data\ift_item_barter_flyers_leagues_rank_05.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank05\data\ift_item_barter_flyers_leagues_rank_05.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank05\data\ift_item_barter_flyers_leagues_rank_05.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank05\data\ift_item_barter_flyers_leagues_rank_05.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_AscendedBasRelief: Inventory_Base
+    {
+        scope=2;
+        displayName="Ascended Bas-Relief";
+        descriptionShort="You've climbed high enough to earn this bas-relief. But there's still plenty about Tarkov you don't know.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank06\IFT_FlyersLeaguesRank06.p3d";
+        itemSize[]={2,2};
+        weight=1660;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank06\data\ift_item_barter_flyers_leagues_rank_06_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank06\data\ift_item_barter_flyers_leagues_rank_06.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank06\data\ift_item_barter_flyers_leagues_rank_06.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank06\data\ift_item_barter_flyers_leagues_rank_06.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank06\data\ift_item_barter_flyers_leagues_rank_06.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank06\data\ift_item_barter_flyers_leagues_rank_06.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank06\data\ift_item_barter_flyers_leagues_rank_06.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_AscendedBasRelief2: Inventory_Base
+    {
+        scope=2;
+        displayName="Ascended Bas-Relief";
+        descriptionShort="You've climbed high enough to earn this bas-relief. But there's still plenty about Tarkov you don't know.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank07\IFT_FlyersLeaguesRank07.p3d";
+        itemSize[]={2,2};
+        weight=1800;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank07\data\ift_item_barter_flyers_leagues_rank_07_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank07\data\ift_item_barter_flyers_leagues_rank_07.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank07\data\ift_item_barter_flyers_leagues_rank_07.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank07\data\ift_item_barter_flyers_leagues_rank_07.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank07\data\ift_item_barter_flyers_leagues_rank_07.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank07\data\ift_item_barter_flyers_leagues_rank_07.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLeaguesRank07\data\ift_item_barter_flyers_leagues_rank_07.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_HalloweenInNorvinskPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Halloween in Norvinsk poster";
+        descriptionShort="A poster for a new horror movie by a famous director. Wonder who helped the new release make its way into the restricted zone?";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\IFT_FlyersLocationsHalloween26.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2","camo3","camo4"};
+        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_KillagirlPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Killagirl poster";
+        descriptionShort="A poster depicting Killa from a different universe.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige03\IFT_FlyersPrestige03.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige04\data\ift_item_barter_flyers_prestige_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige04\data\ift_item_barter_flyers_prestige.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige04\data\ift_item_barter_flyers_prestige.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige04\data\ift_item_barter_flyers_prestige.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige04\data\ift_item_barter_flyers_prestige.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige04\data\ift_item_barter_flyers_prestige.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige04\data\ift_item_barter_flyers_prestige.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_ChroniclesOfRyzhyPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Chronicles of Ryzhy poster";
+        descriptionShort="A poster for the true fans of the regular Tarkov guy.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\IFT_FlyersPrestige06.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2","camo3","camo4"};
+        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_ThePathPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="The Path poster";
+        descriptionShort="A wise man once said that a samurai has no goal, only a path. Does the same apply to a Tarkov dweller?";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\IFT_FlyersPrestigepve01.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_TheAbyssPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="The Abyss poster";
+        descriptionShort="Life is all about moving forward, but sometimes it can carry you into the abyss, far from solid ground.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve02\IFT_FlyersPrestigepve02.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve01\data\ift_item_barter_flyers_prestigepve_02.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_GetLostPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Get Lost poster";
+        descriptionShort="She will stop a galloping BTR, and enter a burning hut.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\IFT_FlyersPrestigepve03.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2","camo3","camo4"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa","",""};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_GetWellPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Get Well poster";
+        descriptionShort="A doctor like that would never have trouble finding test subjects: there'd be a line of willing volunteers stretching for miles.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve04\IFT_FlyersPrestigepve04.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_DormSnakePoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Dorm Snake poster";
+        descriptionShort="There's only one kind of venomous snake in Tarkov. And maybe this one.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve05\IFT_FlyersPrestigepve05.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_DYaLikeDagsPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="D'ya Like Dags poster";
+        descriptionShort="A poster for those who have a special place in their hearts for dogs. And who understand that a good dog can be a pretty useful companion in Tarkov.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve06\IFT_FlyersPrestigepve06.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_EXFILBrothers: Inventory_Base
+    {
+        scope=2;
+        displayName="EXFIL Brothers";
+        descriptionShort="The poster features the most notorious duo in Tarkov in recent years. These brothers have stopped hundreds of PMC operators from reaching their extraction points.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\IFT_FlyersReferralKillaTagilla.p3d";
+        itemSize[]={2,2};
+        weight=50;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_MenInTarkov: Inventory_Base
+    {
+        scope=2;
+        displayName="Men in Tarkov";
+        descriptionShort="A poster for a popular movie in which two comrades cleansed the Earth of an alien infestation, relying solely on each other.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersReferralMenInTarkov\IFT_FlyersReferralMenInTarkov.p3d";
+        itemSize[]={2,2};
+        weight=50;
+        hiddenSelections[]={"camo","camo2","camo3","camo4"};
+        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_PulpMission: Inventory_Base
+    {
+        scope=2;
+        displayName="Pulp Mission";
+        descriptionShort="A movie poster that shows how true professionals work as a team.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersReferralPulpMission\IFT_FlyersReferralPulpMission.p3d";
+        itemSize[]={2,2};
+        weight=50;
+        hiddenSelections[]={"camo","camo2","camo3","camo4"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa","",""};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_SurvivorPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Survivor poster";
+        descriptionShort="A poster showing a PMC who found his way out of Tarkov. He stayed clear of TerraGroup’s affairs and the roots of the conflict, yet still managed to survive and escape.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\IFT_FlyersStory01AndSurvived.p3d";
+        itemSize[]={2,2};
+        weight=50;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_ToFallInTheDarknessPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="To Fall in the Darkness poster";
+        descriptionShort="A poster proving that for those who gave in to temptation, there’s only one path left — into the abyss.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersStory02InTheDarkness\IFT_FlyersStory02InTheDarkness.p3d";
+        itemSize[]={2,2};
+        weight=50;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_LighthousePoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Lighthouse poster";
+        descriptionShort="A poster with a lighthouse. Under different circumstances it could have been a symbol of light. Here, it only serves as a reminder of an unpaid debt to a man you can never hide from.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersStory03DidntEscapeFromYourself\IFT_FlyersStory03DidntEscapeFromYourself.p3d";
+        itemSize[]={2,2};
+        weight=50;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_ForHumanityPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="For Humanity poster";
+        descriptionShort="A poster showing that even the cruelest evil meets its end when it faces a worthy adversary. And on the ruins, humanity will build a new future.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersStory04ForHumanity\IFT_FlyersStory04ForHumanity.p3d";
+        itemSize[]={2,2};
+        weight=50;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStory01AndSurvived\data\ift_item_barter_flyers_story.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_StreetsOfTarkovPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Streets of Tarkov poster";
+        descriptionShort="The local street fighters are there to greet anyone who lays eyes on this poster.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\IFT_FlyersStreetsOfTarkov.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2","camo3","camo4"};
+        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_BewareTheBearPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Beware the Bear poster";
+        descriptionShort="Who would you rather run into in the woods: a bear or a BEAR?";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersTbattlepassS1Beware\IFT_FlyersTbattlepassS1Beware.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2","camo3","camo4"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa","",""};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_BURNPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="BURN poster";
+        descriptionShort="A poster for fatalists and pyromaniacs alike.";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersTbattlepassS1Burn\IFT_FlyersTbattlepassS1Burn.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_GoingDarkPoster: Inventory_Base
+    {
+        scope=2;
+        displayName="Going Dark poster";
+        descriptionShort="A poster featuring a Black Division operator. How did it even end up in Tarkov?";
+        model="ImportsFromTarkov\IFT_Items\Misc\FlyersTbattlepassS1Dark\IFT_FlyersTbattlepassS1Dark.p3d";
+        itemSize[]={2,2};
+        weight=100;
+        hiddenSelections[]={"camo","camo2","camo3","camo4"};
+        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_KnifeRepairKit: Inventory_Base
+    {
+        scope=2;
+        displayName="Knife repair kit";
+        descriptionShort="Oil, stones and tools for keeping a blade in shape.";
+        model="ImportsFromTarkov\IFT_Items\Misc\SpecKniferepair\IFT_SpecKniferepair.p3d";
+        itemSize[]={2,1};
+        weight=800;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecKniferepair\data\ift_knife_box_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\SpecKniferepair\data\ift_knife_box.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\SpecKniferepair\data\ift_knife_box.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\SpecKniferepair\data\ift_knife_box.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\SpecKniferepair\data\ift_knife_box.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\SpecKniferepair\data\ift_knife_box.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\SpecKniferepair\data\ift_knife_box.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_ValveHandwheel: Inventory_Base
+    {
+        scope=2;
+        displayName="Valve handwheel";
+        descriptionShort="A handwheel taken off a valve in the Labyrinth.";
+        model="ImportsFromTarkov\IFT_Items\Misc\SpecLabyrinthValve\IFT_SpecLabyrinthValve.p3d";
+        itemSize[]={2,2};
+        weight=1200;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecLabyrinthValve\data\ift_item_spec_labyrinth_valve_blue_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\SpecLabyrinthValve\data\ift_item_spec_labyrinth_valve_blue.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\SpecLabyrinthValve\data\ift_item_spec_labyrinth_valve_blue.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\SpecLabyrinthValve\data\ift_item_spec_labyrinth_valve_blue.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\SpecLabyrinthValve\data\ift_item_spec_labyrinth_valve_blue.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\SpecLabyrinthValve\data\ift_item_spec_labyrinth_valve_blue.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\SpecLabyrinthValve\data\ift_item_spec_labyrinth_valve_blue.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Misc_SZ1ExplosiveCharge: Inventory_Base
+    {
+        scope=2;
+        displayName="SZ-1 explosive charge";
+        descriptionShort="A demolition charge equipped with an improvised countdown timer, ready for use.";
+        model="ImportsFromTarkov\IFT_Items\Misc\SpecSz1\IFT_SpecSz1.p3d";
+        itemSize[]={2,2};
+        weight=1400;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecSz1\data\ift_item_spec_sz_1_ce9e9e9_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\SpecSz1\data\ift_item_spec_sz_1.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\SpecSz1\data\ift_item_spec_sz_1.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\SpecSz1\data\ift_item_spec_sz_1.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\SpecSz1\data\ift_item_spec_sz_1.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\SpecSz1\data\ift_item_spec_sz_1.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\SpecSz1\data\ift_item_spec_sz_1.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
     // ---- end IFT loot port ----
 };

@@ -1092,5 +1092,485 @@ class CfgVehicles
             };
         };
     };
+    class IFT_Key_RusPostCarKey: Inventory_Base
+    {
+        scope=2;
+        displayName="Rus Post car key";
+        descriptionShort="A key for the Rus Post service vehicle. Most likely opens the trunk as well.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeyPostcourierCar\IFT_KeyPostcourierCar.p3d";
+        itemSize[]={1,1};
+        weight=120;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeyPostcourierCar\data\ift_item_quest_key_postcourier_car_c999999_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeyPostcourierCar\data\ift_item_quest_key_postcourier_car.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeyPostcourierCar\data\ift_item_quest_key_postcourier_car.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeyPostcourierCar\data\ift_item_quest_key_postcourier_car.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeyPostcourierCar\data\ift_item_quest_key_postcourier_car.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeyPostcourierCar\data\ift_item_quest_key_postcourier_car.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeyPostcourierCar\data\ift_item_quest_key_postcourier_car.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_ElektronikSKey: Inventory_Base
+    {
+        scope=2;
+        displayName="Elektronik's key";
+        descriptionShort="A standard key, distinguished only by a Mechanic keychain. Seems Elektronik has a sense of humor. And a Tarko figurine supply channel.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeyRoomCardProgrammer\IFT_KeyRoomCardProgrammer.p3d";
+        itemSize[]={1,1};
+        weight=120;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeyRoomCardProgrammer\data\ift_item_quest_key_room_card_programmer_c999999_co.paa","ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeyRoomCardProgrammer\data\ift_item_quest_key_room_card_programmer.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeyRoomCardProgrammer\data\ift_item_quest_key_room_card_programmer.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeyRoomCardProgrammer\data\ift_item_quest_key_room_card_programmer.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeyRoomCardProgrammer\data\ift_item_quest_key_room_card_programmer.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeyRoomCardProgrammer\data\ift_item_quest_key_room_card_programmer.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeyRoomCardProgrammer\data\ift_item_quest_key_room_card_programmer.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_SkierSFriendSKey: Inventory_Base
+    {
+        scope=2;
+        displayName="Skier's friend's key";
+        descriptionShort="A key that belonged to a friend of Skier.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeyQuestLyzhnikFriend\IFT_KeyQuestLyzhnikFriend.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif_co.paa","ImportsFromTarkov\IFT_Items\Keys\KeyQuestLyzhnikFriend\data\ift_item_key_quest_lyzhnik_friend_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeyQuestLyzhnikFriend\data\ift_item_key_quest_lyzhnik_friend.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeyQuestLyzhnikFriend\data\ift_item_key_quest_lyzhnik_friend.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeyQuestLyzhnikFriend\data\ift_item_key_quest_lyzhnik_friend.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeyQuestLyzhnikFriend\data\ift_item_key_quest_lyzhnik_friend.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeyQuestLyzhnikFriend\data\ift_item_key_quest_lyzhnik_friend.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\Key8\data\ift_item_key_6_11_dif.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeyQuestLyzhnikFriend\data\ift_item_key_quest_lyzhnik_friend.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_ReshalaSBunkhouseKey: Inventory_Base
+    {
+        scope=2;
+        displayName="Reshala's bunkhouse key";
+        descriptionShort="It’s unclear which specific bunkhouse this key belongs to. But it should be somewhere on the Customs territory.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeyQuestReshalaVremyanka\IFT_KeyQuestReshalaVremyanka.p3d";
+        itemSize[]={1,1};
+        weight=120;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeyQuestReshalaVremyanka\data\ift_item_key_quest_reshala_vremyanka_co.paa","ImportsFromTarkov\IFT_Items\Keys\Key1\data\ift_keys_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeyQuestReshalaVremyanka\data\ift_item_key_quest_reshala_vremyanka.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key1\data\ift_keys.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeyQuestReshalaVremyanka\data\ift_item_key_quest_reshala_vremyanka.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key1\data\ift_keys.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeyQuestReshalaVremyanka\data\ift_item_key_quest_reshala_vremyanka.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key1\data\ift_keys.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeyQuestReshalaVremyanka\data\ift_item_key_quest_reshala_vremyanka.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key1\data\ift_keys.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeyQuestReshalaVremyanka\data\ift_item_key_quest_reshala_vremyanka.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key1\data\ift_keys.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeyQuestReshalaVremyanka\data\ift_item_key_quest_reshala_vremyanka.rvmat","ImportsFromTarkov\IFT_Items\Keys\Key1\data\ift_keys.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_CompartmentC1Keycard: Inventory_Base
+    {
+        scope=2;
+        displayName="Compartment C-1 keycard";
+        descriptionShort="A plain keycard belonging to the captain. Someone has handwritten “C-1 Boreas” on it with a marker.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCaptain\IFT_KeycardIcebreakerCaptain.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCaptain\data\ift_item_keycard_icebreaker_captain_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCaptain\data\ift_item_keycard_icebreaker_captain.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCaptain\data\ift_item_keycard_icebreaker_captain.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCaptain\data\ift_item_keycard_icebreaker_captain.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCaptain\data\ift_item_keycard_icebreaker_captain.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCaptain\data\ift_item_keycard_icebreaker_captain.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCaptain\data\ift_item_keycard_icebreaker_captain.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_BoreasCrewQuartersKeycard: Inventory_Base
+    {
+        scope=2;
+        displayName="Boreas crew quarters keycard";
+        descriptionShort="A Paradigm Shipping keycard granting access to the crew cabins aboard the Boreas icebreaker.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCrew\IFT_KeycardIcebreakerCrew.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCrew\data\ift_item_keycard_icebreaker_crew_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCrew\data\ift_item_keycard_icebreaker_crew.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCrew\data\ift_item_keycard_icebreaker_crew.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCrew\data\ift_item_keycard_icebreaker_crew.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCrew\data\ift_item_keycard_icebreaker_crew.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCrew\data\ift_item_keycard_icebreaker_crew.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerCrew\data\ift_item_keycard_icebreaker_crew.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_CompartmentC3Keycard: Inventory_Base
+    {
+        scope=2;
+        displayName="Compartment C-3 keycard";
+        descriptionShort="A Paradigm Shipping keycard marked Compartment-3. It likely opens one of the restricted compartments aboard the Boreas icebreaker.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerLab\IFT_KeycardIcebreakerLab.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerLab\data\ift_item_keycard_icebreaker_lab_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerLab\data\ift_item_keycard_icebreaker_lab.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerLab\data\ift_item_keycard_icebreaker_lab.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerLab\data\ift_item_keycard_icebreaker_lab.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerLab\data\ift_item_keycard_icebreaker_lab.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerLab\data\ift_item_keycard_icebreaker_lab.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerLab\data\ift_item_keycard_icebreaker_lab.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_BoreasEngineRoomKeycard: Inventory_Base
+    {
+        scope=2;
+        displayName="Boreas engine room keycard";
+        descriptionShort="A Paradigm Shipping keycard granting access to technical areas of the Icebreaker. It may help reach the engine room.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerTech\IFT_KeycardIcebreakerTech.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerTech\data\ift_item_keycard_icebreaker_tech_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerTech\data\ift_item_keycard_icebreaker_tech.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerTech\data\ift_item_keycard_icebreaker_tech.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerTech\data\ift_item_keycard_icebreaker_tech.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerTech\data\ift_item_keycard_icebreaker_tech.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerTech\data\ift_item_keycard_icebreaker_tech.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardIcebreakerTech\data\ift_item_keycard_icebreaker_tech.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_TerraGroupLabsPriorityKeycard: Inventory_Base
+    {
+        scope=2;
+        displayName="TerraGroup Labs priority keycard (Med)";
+        descriptionShort="A TerraGroup Labs priority access keycard for the medical block.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityMed\IFT_KeycardLabPriorityMed.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityMed\data\ift_item_keycard_lab_priority_med_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityMed\data\ift_item_keycard_lab_priority_med.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityMed\data\ift_item_keycard_lab_priority_med.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityMed\data\ift_item_keycard_lab_priority_med.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityMed\data\ift_item_keycard_lab_priority_med.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityMed\data\ift_item_keycard_lab_priority_med.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityMed\data\ift_item_keycard_lab_priority_med.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_TerraGroupLabsPriorityKeycard2: Inventory_Base
+    {
+        scope=2;
+        displayName="TerraGroup Labs priority keycard (Service)";
+        descriptionShort="A TerraGroup Labs priority access keycard for the service block.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityServ\IFT_KeycardLabPriorityServ.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityServ\data\ift_item_keycard_lab_priority_serv_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityServ\data\ift_item_keycard_lab_priority_serv.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityServ\data\ift_item_keycard_lab_priority_serv.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityServ\data\ift_item_keycard_lab_priority_serv.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityServ\data\ift_item_keycard_lab_priority_serv.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityServ\data\ift_item_keycard_lab_priority_serv.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardLabPriorityServ\data\ift_item_keycard_lab_priority_serv.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_Station144KORDArshavinKPass: Inventory_Base
+    {
+        scope=2;
+        displayName="Station 14-4 KORD Arshavin K. pass (Restored)";
+        descriptionShort="This restored pass should now be able to unlock Station 14-4 KORD.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\IFT_KeycardQuestArshavin.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_badge_retractor_co.paa","ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_keycard_quest_arshavin_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_badge_retractor.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_keycard_quest_arshavin.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_badge_retractor.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_keycard_quest_arshavin.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_badge_retractor.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_keycard_quest_arshavin.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_badge_retractor.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_keycard_quest_arshavin.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_badge_retractor.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_keycard_quest_arshavin.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_badge_retractor.rvmat","ImportsFromTarkov\IFT_Items\Keys\KeycardQuestArshavin\data\ift_item_keycard_quest_arshavin.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_TerraGroupMasterKeycard: Inventory_Base
+    {
+        scope=2;
+        displayName="TerraGroup master keycard";
+        descriptionShort="A TerraGroup master keycard, still waiting for activation.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardQuestMasterLab\IFT_KeycardQuestMasterLab.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestMasterLab\data\ift_item_keycard_quest_master_lab_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestMasterLab\data\ift_item_keycard_quest_master_lab.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestMasterLab\data\ift_item_keycard_quest_master_lab.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestMasterLab\data\ift_item_keycard_quest_master_lab.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestMasterLab\data\ift_item_keycard_quest_master_lab.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestMasterLab\data\ift_item_keycard_quest_master_lab.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestMasterLab\data\ift_item_keycard_quest_master_lab.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_KeycardFromKruglovSSafe: Inventory_Base
+    {
+        scope=2;
+        displayName="Keycard from Kruglov's safe";
+        descriptionShort="A keycard found in Kruglov's safe.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidKruglov\IFT_KeycardQuestRfidKruglov.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidKruglov\data\ift_item_keycard_quest_rfid_kruglov_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidKruglov\data\ift_item_keycard_quest_rfid_kruglov.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidKruglov\data\ift_item_keycard_quest_rfid_kruglov.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidKruglov\data\ift_item_keycard_quest_rfid_kruglov.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidKruglov\data\ift_item_keycard_quest_rfid_kruglov.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidKruglov\data\ift_item_keycard_quest_rfid_kruglov.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidKruglov\data\ift_item_keycard_quest_rfid_kruglov.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_ReprogrammedRFIDKeycardWithMrKermanSHash: Inventory_Base
+    {
+        scope=2;
+        displayName="Reprogrammed RFID keycard with Mr. Kerman's hash codes";
+        descriptionShort="An RFID keycard reprogrammed using hash codes from Mr. Kerman. Grants access to the port Terminal. At least, it should.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidUnknown\IFT_KeycardQuestRfidUnknown.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidUnknown\data\ift_item_keycard_quest_rfid_unknown_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidUnknown\data\ift_item_keycard_quest_rfid_unknown.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidUnknown\data\ift_item_keycard_quest_rfid_unknown.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidUnknown\data\ift_item_keycard_quest_rfid_unknown.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidUnknown\data\ift_item_keycard_quest_rfid_unknown.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidUnknown\data\ift_item_keycard_quest_rfid_unknown.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardQuestRfidUnknown\data\ift_item_keycard_quest_rfid_unknown.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_BlankRFIDKeycard: Inventory_Base
+    {
+        scope=2;
+        displayName="Blank RFID keycard";
+        descriptionShort="A blank access keycard template. It doesn’t open anything, at least not yet.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardRfidBlank\IFT_KeycardRfidBlank.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardRfidBlank\data\ift_item_keycard_rfid_blank_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardRfidBlank\data\ift_item_keycard_rfid_blank.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardRfidBlank\data\ift_item_keycard_rfid_blank.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardRfidBlank\data\ift_item_keycard_rfid_blank.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardRfidBlank\data\ift_item_keycard_rfid_blank.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardRfidBlank\data\ift_item_keycard_rfid_blank.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardRfidBlank\data\ift_item_keycard_rfid_blank.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Key_BlackDivisionKeycard: Inventory_Base
+    {
+        scope=2;
+        displayName="Black Division keycard";
+        descriptionShort="It seems the Black Division operatives have somehow prepared a working access keycard. It should also work on doors at the seaport.";
+        model="ImportsFromTarkov\IFT_Items\Keys\KeycardTerminalBd\IFT_KeycardTerminalBd.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardTerminalBd\data\ift_item_keycard_terminal_bd_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Keys\KeycardTerminalBd\data\ift_item_keycard_terminal_bd.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardTerminalBd\data\ift_item_keycard_terminal_bd.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Keys\KeycardTerminalBd\data\ift_item_keycard_terminal_bd.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Keys\KeycardTerminalBd\data\ift_item_keycard_terminal_bd.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Keys\KeycardTerminalBd\data\ift_item_keycard_terminal_bd.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Keys\KeycardTerminalBd\data\ift_item_keycard_terminal_bd.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
     // ---- end IFT loot port ----
 };
