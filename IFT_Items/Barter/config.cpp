@@ -5,12 +5,27 @@ class CfgPatches
 		units[]={};
 		weapons[]={};
 		requiredVersion=0.1;
-		requiredAddons[] = {"DZ_Data", "DZ_Gear_Consumables", "DZ_Vehicles_Parts"};
+		requiredAddons[] = {"DZ_Data", "DZ_Gear_Consumables", "DZ_Vehicles_Parts", "DZ_Gear_Tools", "DZ_Gear_Medical", "DZ_Gear_Cooking", "DZ_Gear_Crafting", "DZ_Weapons_Melee", "DZ_Gear_Food", "DZ_Gear_Drinks", "DZ_Gear_Navigation", "DZ_Gear_Optics", "DZ_Gear_Containers"};
 	};
 };
 class CfgVehicles
 {
     class Inventory_Base;
+    class Wrench;
+    class VitaminBottle;
+    class Syringe;
+    class SledgeHammer;
+    class SewingKit;
+    class Screwdriver;
+    class Rope;
+    class PurificationTablets;
+    class Pliers;
+    class PipeWrench;
+    class PetrolLighter;
+    class NailBox;
+    class Matchbox;
+    class GasMask_Filter;
+    class Defibrillator;
     class SparkPlug;
     class DuctTape;
     //General
@@ -1814,4 +1829,6006 @@ class CfgVehicles
             };
         };
     };
+    // ---- IFT loot port (generated) ----
+    class IFT_Barter_AABattery: Inventory_Base
+    {
+        scope=2;
+        displayName="AA Battery";
+        descriptionShort="An AA Battery, used over a wide array of consumer devices.";
+        model="ImportsFromTarkov\IFT_Items\Barter\BatteryAa\IFT_BatteryAa.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DSizeBattery: Inventory_Base
+    {
+        scope=2;
+        displayName="D Size battery";
+        descriptionShort="D (also R20, 373, Mono, UM) - one of the standard sizes for multipurpose batteries, used in the most energy-consuming portable electric devices like portable stereos, radiosets, GM counters, and powerful hand lights.";
+        model="ImportsFromTarkov\IFT_Items\Barter\BatteryD\IFT_BatteryD.p3d";
+        itemSize[]={1,1};
+        weight=80;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\BatteryAa\data\ift_battery.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GeigerMullerCounter: Inventory_Base
+    {
+        scope=2;
+        displayName="Geiger-Muller counter";
+        descriptionShort="A gas discharge device for an automatic count of detected ionizing particles.";
+        model="ImportsFromTarkov\IFT_Items\Barter\GeigerCounter\IFT_GeigerCounter.p3d";
+        itemSize[]={1,2};
+        weight=400;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\GeigerCounter\data\ift_geger_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\GeigerCounter\data\ift_geger.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\GeigerCounter\data\ift_geger.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\GeigerCounter\data\ift_geger.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\GeigerCounter\data\ift_geger.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\GeigerCounter\data\ift_geger.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\GeigerCounter\data\ift_geger.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_CrickentLighter: PetrolLighter
+    {
+        scope=2;
+        displayName="Crickent lighter";
+        descriptionShort="A regular gas lighter, manufactured by Crickent.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Crickent\IFT_Crickent.p3d";
+        itemSize[]={1,1};
+        weight=50;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ZibboLighter: PetrolLighter
+    {
+        scope=2;
+        displayName="Zibbo lighter";
+        descriptionShort="A metal gasoline Zibbo lighter, renowned for being reliable and windproof.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Zibbo\IFT_Zibbo.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\SparkPlug\data\lighters.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_CarBattery: Inventory_Base
+    {
+        scope=2;
+        displayName="Car battery";
+        descriptionShort="Typical 12 V, 51 Ah lead-acid car batteries are in a big demand with traders, who resell them in the areas that have been left without power supply.";
+        model="ImportsFromTarkov\IFT_Items\Barter\CarBattery\IFT_CarBattery.p3d";
+        itemSize[]={3,2};
+        weight=12000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CarBattery\data\ift_battery_auto_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\CarBattery\data\ift_battery_auto.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\CarBattery\data\ift_battery_auto.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\CarBattery\data\ift_battery_auto.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\CarBattery\data\ift_battery_auto.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\CarBattery\data\ift_battery_auto.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\CarBattery\data\ift_battery_auto.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Chainlet: Inventory_Base
+    {
+        scope=2;
+        displayName="Chainlet";
+        descriptionShort="A small piece of jewelry worn around the neck. Depending on the materials and weight, can be quite valuable even now.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Chain\IFT_Chain.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GoldenNeckChain: Inventory_Base
+    {
+        scope=2;
+        displayName="Golden neck chain";
+        descriptionShort="A golden neck chain is bound to be a rather profitable piece of jewelry to find.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ChainGold\IFT_ChainGold.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Chain\data\ift_chain.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ApolloSoyuzCigarettes: Inventory_Base
+    {
+        scope=2;
+        displayName="Apollo Soyuz cigarettes";
+        descriptionShort="Apollo Soyuz cigarettes. Inhaling those will potentially make you cough up to the stars in your eyes.";
+        model="ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\IFT_CigarettesSoyuzApollo.p3d";
+        itemSize[]={1,1};
+        weight=20;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_MalboroCigarettes: Inventory_Base
+    {
+        scope=2;
+        displayName="Malboro Cigarettes";
+        descriptionShort="Malboro Cigarettes are a big hit with the wealthier part of the local smoking populace.";
+        model="ImportsFromTarkov\IFT_Items\Barter\CigarettesMalboro\IFT_CigarettesMalboro.p3d";
+        itemSize[]={1,1};
+        weight=20;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_WilstonCigarettes: Inventory_Base
+    {
+        scope=2;
+        displayName="Wilston cigarettes";
+        descriptionShort="The image of a typical street punk would not be complete without Wilston cigarettes.";
+        model="ImportsFromTarkov\IFT_Items\Barter\CigarettesWilston\IFT_CigarettesWilston.p3d";
+        itemSize[]={1,1};
+        weight=20;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_StrikeCigarettes: Inventory_Base
+    {
+        scope=2;
+        displayName="Strike Cigarettes";
+        descriptionShort="Strike Cigarettes can be sold off to traders for their personal use later.";
+        model="ImportsFromTarkov\IFT_Items\Barter\CigarettesStrike\IFT_CigarettesStrike.p3d";
+        itemSize[]={1,1};
+        weight=20;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\CigarettesSoyuzApollo\data\ift_scrap.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DVDDrive: Inventory_Base
+    {
+        scope=2;
+        displayName="DVD drive";
+        descriptionShort="Magnets, laser diodes, and lenses make PC DVD drives a valuable resource for all sorts of makeshift survivor geekery, including motion detectors and designators.";
+        model="ImportsFromTarkov\IFT_Items\Barter\DvdDrive\IFT_DvdDrive.p3d";
+        itemSize[]={2,1};
+        weight=600;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DvdDrive\data\ift_dvd_rom_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DvdDrive\data\ift_dvd_rom.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DvdDrive\data\ift_dvd_rom.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DvdDrive\data\ift_dvd_rom.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DvdDrive\data\ift_dvd_rom.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DvdDrive\data\ift_dvd_rom.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DvdDrive\data\ift_dvd_rom.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_HorseFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Horse figurine";
+        descriptionShort="A horrendously kitsch horse figurine is useless in Tarkov - just as anywhere else - but somewhere out there, there are dealers still willing to buy such things. Something is not right about this.";
+        model="ImportsFromTarkov\IFT_Items\Barter\HorseFigurine\IFT_HorseFigurine.p3d";
+        itemSize[]={1,2};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\HorseFigurine\data\ift_horse_statue_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\HorseFigurine\data\ift_horse_statue.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\HorseFigurine\data\ift_horse_statue.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\HorseFigurine\data\ift_horse_statue.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\HorseFigurine\data\ift_horse_statue.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\HorseFigurine\data\ift_horse_statue.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\HorseFigurine\data\ift_horse_statue.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_InsulatingTape: DuctTape
+    {
+        scope=2;
+        displayName="Insulating tape";
+        descriptionShort="Although insulating tape is primarily intended for insulation of wires, its practical application is limited only by the creativity of its owner. Most typical cases include minor maintenance, holding together split parts, binding some stuff together and anti-slip wrapping of handles.";
+        model="ImportsFromTarkov\IFT_Items\Barter\InsulationTape\IFT_InsulationTape.p3d";
+        itemSize[]={1,1};
+        weight=50;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\InsulationTape\data\ift_izolenta_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\InsulationTape\data\ift_izolenta.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\InsulationTape\data\ift_izolenta.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\InsulationTape\data\ift_izolenta.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\InsulationTape\data\ift_izolenta.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\InsulationTape\data\ift_izolenta.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\InsulationTape\data\ift_izolenta.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ClassicMatches: Matchbox
+    {
+        scope=2;
+        displayName="Classic matches";
+        descriptionShort="A matchbox full of safety matches. Lighters are more reliable and easier to use, but that's exactly why everybody tries to keep them hidden when asked for a light.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Matches\IFT_Matches.p3d";
+        itemSize[]={1,1};
+        weight=5;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Matches\data\ift_matches_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Matches\data\ift_matches.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Matches\data\ift_matches.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Matches\data\ift_matches.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Matches\data\ift_matches.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Matches\data\ift_matches.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Matches\data\ift_matches.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DuctTape: DuctTape
+    {
+        scope=2;
+        displayName="Duct tape";
+        descriptionShort="Duct tape is a universal tool to fix in one place something that moves, but shouldn't.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Ducttape\IFT_Ducttape.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Ducttape\data\ift_montaj_skotch_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Ducttape\data\ift_montaj_skotch.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Ducttape\data\ift_montaj_skotch.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Ducttape\data\ift_montaj_skotch.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Ducttape\data\ift_montaj_skotch.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Ducttape\data\ift_montaj_skotch.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Ducttape\data\ift_montaj_skotch.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Bolts: Inventory_Base
+    {
+        scope=2;
+        displayName="Bolts";
+        descriptionShort="Bolts, together with screw nuts, are used to fasten things in place. An essential item for organizing a Hideout.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\IFT_ScrewBolts.p3d";
+        itemSize[]={1,1};
+        weight=400;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ScrewNuts: Inventory_Base
+    {
+        scope=2;
+        displayName="Screw nuts";
+        descriptionShort="Just a handful of commonplace screw nuts, with no apparent use. An essential item for organizing a Hideout.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ScrewNuts\IFT_ScrewNuts.p3d";
+        itemSize[]={1,1};
+        weight=400;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ScrewBolts\data\ift_screw_nut_bolt.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Toothpaste: Inventory_Base
+    {
+        scope=2;
+        displayName="Toothpaste";
+        descriptionShort="Not that teeth hygiene is so essential in the city these days, but why not, if a chance is here.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Toothpaste\IFT_Toothpaste.p3d";
+        itemSize[]={1,1};
+        weight=200;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Toothpaste\data\ift_toothpaste_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Toothpaste\data\ift_toothpaste.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Toothpaste\data\ift_toothpaste.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Toothpaste\data\ift_toothpaste.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Toothpaste\data\ift_toothpaste.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Toothpaste\data\ift_toothpaste.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Toothpaste\data\ift_toothpaste.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_TShapedPlug: Inventory_Base
+    {
+        scope=2;
+        displayName="T-Shaped plug";
+        descriptionShort="A T-shaped splitter adapter for the wall power outlet.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Tplug\IFT_Tplug.p3d";
+        itemSize[]={1,1};
+        weight=130;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Tplug\data\ift_vilka_troinik_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Tplug\data\ift_vilka_troinik.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Tplug\data\ift_vilka_troinik.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Tplug\data\ift_vilka_troinik.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Tplug\data\ift_vilka_troinik.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Tplug\data\ift_vilka_troinik.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Tplug\data\ift_vilka_troinik.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PrinterPaper: Inventory_Base
+    {
+        scope=2;
+        displayName="Printer paper";
+        descriptionShort="Office-grade paper for printers and copiers, it can nevertheless be used for writing as well, just like any paper.";
+        model="ImportsFromTarkov\IFT_Items\Barter\CopyPaper\IFT_CopyPaper.p3d";
+        itemSize[]={2,1};
+        weight=700;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\CopyPaper\data\ift_pachka_bumagi_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\CopyPaper\data\ift_pachka_bumagi.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\CopyPaper\data\ift_pachka_bumagi.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\CopyPaper\data\ift_pachka_bumagi.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\CopyPaper\data\ift_pachka_bumagi.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\CopyPaper\data\ift_pachka_bumagi.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\CopyPaper\data\ift_pachka_bumagi.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_RechargeableBattery: Inventory_Base
+    {
+        scope=2;
+        displayName="Rechargeable battery";
+        descriptionShort="A chemical source of electric current, reusable source of voltage, characterized by the reversibility of internal chemical processes that ensures its repeated cyclic use (via charge-discharge) for energy accumulation and autonomous power supply of various electrical devices and equipment, as well as providing backup power sources in medicine, manufacturing and other areas.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Accum\IFT_Accum.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Accum\data\ift_item_energy_accum_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Accum\data\ift_item_energy_accum.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Accum\data\ift_item_energy_accum.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Accum\data\ift_item_energy_accum.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Accum\data\ift_item_energy_accum.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Accum\data\ift_item_energy_accum.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Accum\data\ift_item_energy_accum.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DryFuel: Inventory_Base
+    {
+        scope=2;
+        displayName="Dry fuel";
+        descriptionShort="Dry fuel - in household use it is commonly referred to as dry alcohol. Dry fuel consists of urotropine pressed with a small amount of wax. Typically used for heating or cooking food in field conditions by tourists, military and rescue organizations.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Dry\IFT_Dry.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Dry\data\ift_no_name_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Dry\data\ift_no_name.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Dry\data\ift_no_name.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Dry\data\ift_no_name.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Dry\data\ift_no_name.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Dry\data\ift_no_name.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Dry\data\ift_no_name.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Pliers: Pliers
+    {
+        scope=2;
+        displayName="Pliers";
+        descriptionShort="A tool for capturing, manipulating, and cutting wire.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Pliers\IFT_Pliers.p3d";
+        itemSize[]={1,1};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ConstructionMeasuringTape: Inventory_Base
+    {
+        scope=2;
+        displayName="Construction measuring tape";
+        descriptionShort="A tool designed to measure length. Indispensable in construction and renovation.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Roulette\IFT_Roulette.p3d";
+        itemSize[]={1,1};
+        weight=150;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Screwdriver: Screwdriver
+    {
+        scope=2;
+        displayName="Screwdriver";
+        descriptionShort="A manual bench work tool designed for screwing and unscrewing threaded fasteners, most commonly screws that have spline on their heads. Usually it’s a metal rod with a tip and grip (plastic or wood).";
+        model="ImportsFromTarkov\IFT_Items\Barter\Screwdriver\IFT_Screwdriver.p3d";
+        itemSize[]={1,1};
+        weight=150;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Toolset: Inventory_Base
+    {
+        scope=2;
+        displayName="Toolset";
+        descriptionShort="A repairman’s bag with a set of different tools.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Toolset\IFT_Toolset.p3d";
+        itemSize[]={2,2};
+        weight=900;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Toolset\data\ift_tool_belt_co.paa","ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Toolset\data\ift_tool_belt.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Toolset\data\ift_tool_belt.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Toolset\data\ift_tool_belt.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Toolset\data\ift_tool_belt.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Toolset\data\ift_tool_belt.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Toolset\data\ift_tool_belt.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Wrench: Wrench
+    {
+        scope=2;
+        displayName="Wrench";
+        descriptionShort="A twin-head wrench. Despite the simplicity of design, the wrench is used in almost all areas of technology to build mechanisms of various levels of difficulty.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Wrench\IFT_Wrench.p3d";
+        itemSize[]={1,1};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Pliers\data\ift_tools.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PackOfNails: NailBox
+    {
+        scope=2;
+        displayName="Pack of nails";
+        descriptionShort="A package of construction nails. In conditions of continuing crisis they are used for construction of temporary shelters, bunkhouses, and other assembly.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Nails\IFT_Nails.p3d";
+        itemSize[]={1,1};
+        weight=600;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Nails\data\ift_nails_pack_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Nails\data\ift_nails_pack_dif.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Nails\data\ift_nails_pack_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Nails\data\ift_nails_pack_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Nails\data\ift_nails_pack_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Nails\data\ift_nails_pack_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Nails\data\ift_nails_pack_dif.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_XenomorphSealingFoam: Inventory_Base
+    {
+        scope=2;
+        displayName="Xenomorph sealing foam";
+        descriptionShort="Xenomorph is a sealing foam with an excellent structure of cells and high mechanical strength. Easy to use, applied with a thin applicator tube. Foam is an expandable material that doubles its volume on solidification. Has excellent adhesion to most building materials such as wood, concrete, stone, metal, etc. This product does not contain any chloro-fluoro-carbon propellants. A reliable and cost-effective solution for sealing and filling the voids.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Foam\IFT_Foam.p3d";
+        itemSize[]={1,3};
+        weight=800;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ShustriloSealingFoam: Inventory_Base
+    {
+        scope=2;
+        displayName="Shustrilo sealing foam";
+        descriptionShort="Shustrilo is a professional premium sealing foam for use with a foam pistol. Distinguished by high output of foam from a cylinder, improved parameters of strength, stability, etc. Highest quality of Shustrilo products ensures guaranteed work results.";
+        model="ImportsFromTarkov\IFT_Items\Barter\PolyurethaneFoamOpen\IFT_PolyurethaneFoamOpen.p3d";
+        itemSize[]={1,3};
+        weight=1000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Foam\data\ift_polyurethane_foam_dif.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GasMaskAirFilter: GasMask_Filter
+    {
+        scope=2;
+        displayName="Gas mask air filter";
+        descriptionShort="The GP-7k FPK filter in a metal case for the GP-7 gas mask.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Filter\IFT_Filter.p3d";
+        itemSize[]={2,1};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Filter\data\ift_item_other_filter_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Filter\data\ift_item_other_filter.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Filter\data\ift_item_other_filter.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Filter\data\ift_item_other_filter.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Filter\data\ift_item_other_filter.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Filter\data\ift_item_other_filter.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Filter\data\ift_item_other_filter.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GunpowderKite: Inventory_Base
+    {
+        scope=2;
+        displayName="Gunpowder ""Kite""";
+        descriptionShort="A tin with gunpowder. An essential resource for creating weapon cartridges. The composition of the Kite gunpowder is distinguished by the use of pyroxylin with presence of graphite, which is necessary to reduce the electrification of the mixture.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Powder\IFT_Powder.p3d";
+        itemSize[]={1,2};
+        weight=600;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Powder\data\ift_item_other_powder_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Powder\data\ift_item_other_powder.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Powder\data\ift_item_other_powder.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Powder\data\ift_item_other_powder.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Powder\data\ift_item_other_powder.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Powder\data\ift_item_other_powder.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Powder\data\ift_item_other_powder.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_WD40100ml: Inventory_Base
+    {
+        scope=2;
+        displayName="WD-40 (100ml)";
+        descriptionShort="Initially, this agent was developed for industrial consumers as an anti-corrosive water repellent. It was later discovered that it also had plenty of domestic use applications. According to the legend, the product's formula was developed on the fortieth attempt (WD-40 as short for Water Displacement - 40th Attempt). The product consists mostly of various hydrocarbons.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\IFT_Wd40100ml.p3d";
+        itemSize[]={1,1};
+        weight=200;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_WD40400ml: Inventory_Base
+    {
+        scope=2;
+        displayName="WD-40 (400ml)";
+        descriptionShort="Initially, this agent was developed for industrial consumers as an anti-corrosive water repellent. It was later discovered that it also had plenty of domestic use applications. According to legend, the product's formula was developed on the fortieth attempt (WD-40 as short for Water Displacement-40th Attempt). The product consists mostly of various hydrocarbons.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Wd40400ml\IFT_Wd40400ml.p3d";
+        itemSize[]={1,2};
+        weight=600;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Wd40100ml\data\ift_wd40_dif.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_AntiqueTeapot: Inventory_Base
+    {
+        scope=2;
+        displayName="Antique teapot";
+        descriptionShort="An item from a rare collection of antique silver tea service set.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Teapot\IFT_Teapot.p3d";
+        itemSize[]={1,2};
+        weight=1100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Teapot\data\ift_antique_teapot_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Teapot\data\ift_antique_teapot.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Teapot\data\ift_antique_teapot.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Teapot\data\ift_antique_teapot.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Teapot\data\ift_antique_teapot.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Teapot\data\ift_antique_teapot.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Teapot\data\ift_antique_teapot.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_AntiqueVase: Inventory_Base
+    {
+        scope=2;
+        displayName="Antique vase";
+        descriptionShort="A porcelain vase from a private collection. In theory, can serve as a beer pitcher.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Vase\IFT_Vase.p3d";
+        itemSize[]={2,2};
+        weight=2000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Vase\data\ift_old_vase_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Vase\data\ift_old_vase.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Vase\data\ift_old_vase.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Vase\data\ift_old_vase.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Vase\data\ift_old_vase.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Vase\data\ift_old_vase.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Vase\data\ift_old_vase.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GoldPocketWatchOnAChain: Inventory_Base
+    {
+        scope=2;
+        displayName="Gold pocket watch on a chain";
+        descriptionShort="A golden pocket watch on a chain with an eagle on the cover, from a private antique collection.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Watch\IFT_Watch.p3d";
+        itemSize[]={1,1};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SilverPocketWatchOnAChain: Inventory_Base
+    {
+        scope=2;
+        displayName="Silver pocket watch on a chain";
+        descriptionShort="A silver pocket watch on a chain with an eagle on the cover, from a private antique collection.";
+        model="ImportsFromTarkov\IFT_Items\Barter\WatchSilver\IFT_WatchSilver.p3d";
+        itemSize[]={1,1};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\WatchSilver\data\ift_watch_with_chain_silver_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\WatchSilver\data\ift_watch_with_chain_silver.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\WatchSilver\data\ift_watch_with_chain_silver.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\WatchSilver\data\ift_watch_with_chain_silver.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\WatchSilver\data\ift_watch_with_chain_silver.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\WatchSilver\data\ift_watch_with_chain_silver.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\WatchSilver\data\ift_watch_with_chain_silver.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_BronzePocketWatchOnAChain: Inventory_Base
+    {
+        scope=2;
+        displayName="Bronze pocket watch on a chain";
+        descriptionShort="A bronze pocket watch on a chain with an eagle on the cover, from a private antique collection.";
+        model="ImportsFromTarkov\IFT_Items\Barter\WatchBronze\IFT_WatchBronze.p3d";
+        itemSize[]={1,1};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Watch\data\ift_watch_with_chain.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GoldenZibboLighter: PetrolLighter
+    {
+        scope=2;
+        displayName="Golden Zibbo lighter";
+        descriptionShort="A golden gasoline Zibbo lighter. Property of a certain Uruguay - a local bandit.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ZibboGold\IFT_ZibboGold.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ZibboGold\data\ift_lighters_gold_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ZibboGold\data\ift_lighters_gold.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ZibboGold\data\ift_lighters_gold.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ZibboGold\data\ift_lighters_gold.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ZibboGold\data\ift_lighters_gold.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ZibboGold\data\ift_lighters_gold.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ZibboGold\data\ift_lighters_gold.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_OxBleach: Inventory_Base
+    {
+        scope=2;
+        displayName="Ox bleach";
+        descriptionShort="The ""Ox"" special bleach and stain remover. The bleaching agent destroys chemical bonds, which is actively used in chemical production.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Bleach\IFT_Bleach.p3d";
+        itemSize[]={1,2};
+        weight=1200;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Bleach\data\ift_item_barter_household_bleach_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bleach\data\ift_item_barter_household_bleach.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bleach\data\ift_item_barter_household_bleach.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bleach\data\ift_item_barter_household_bleach.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bleach\data\ift_item_barter_household_bleach.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bleach\data\ift_item_barter_household_bleach.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bleach\data\ift_item_barter_household_bleach.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ClinWindowCleaner: Inventory_Base
+    {
+        scope=2;
+        displayName="Clin window cleaner";
+        descriptionShort="The ""Clin"" window cleaner fluid. Actively used in home-made chemical production.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Wiper\IFT_Wiper.p3d";
+        itemSize[]={1,2};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Wiper\data\ift_item_barter_household_wiper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Wiper\data\ift_item_barter_household_wiper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Wiper\data\ift_item_barter_household_wiper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Wiper\data\ift_item_barter_household_wiper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Wiper\data\ift_item_barter_household_wiper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Wiper\data\ift_item_barter_household_wiper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Wiper\data\ift_item_barter_household_wiper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PAIDAntiRoachSpray: Inventory_Base
+    {
+        scope=2;
+        displayName="PAID AntiRoach spray";
+        descriptionShort="Tactical combat spray for annihilating cockroaches and ants. An indispensable thing for Hideout maintenance.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Antiinsect\IFT_Antiinsect.p3d";
+        itemSize[]={1,2};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Antiinsect\data\ift_item_barter_household_antiinsect_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Antiinsect\data\ift_item_barter_household_antiinsect.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Antiinsect\data\ift_item_barter_household_antiinsect.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Antiinsect\data\ift_item_barter_household_antiinsect.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Antiinsect\data\ift_item_barter_household_antiinsect.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Antiinsect\data\ift_item_barter_household_antiinsect.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Antiinsect\data\ift_item_barter_household_antiinsect.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PackOfSodiumBicarbonate: Inventory_Base
+    {
+        scope=2;
+        displayName="Pack of sodium bicarbonate";
+        descriptionShort="An acidic salt of carbonic acid and sodium. It is usually a fine-grained white powder. Used in the food industry, cooking, or medicine as a neutralizer of skin burns and mucous membranes of human acids and reducing the acidity of gastric juice.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Soda\IFT_Soda.p3d";
+        itemSize[]={1,1};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Soda\data\ift_item_barter_household_soda_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Soda\data\ift_item_barter_household_soda.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Soda\data\ift_item_barter_household_soda.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Soda\data\ift_item_barter_household_soda.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Soda\data\ift_item_barter_household_soda.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Soda\data\ift_item_barter_household_soda.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Soda\data\ift_item_barter_household_soda.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_CorrugatedHose: Inventory_Base
+    {
+        scope=2;
+        displayName="Corrugated hose";
+        descriptionShort="Corrugated hose for use in gardens. Could be useful for organizing a Hideout.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Hose\IFT_Hose.p3d";
+        itemSize[]={2,1};
+        weight=600;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Hose\data\ift_item_barter_building_hose_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Hose\data\ift_item_barter_building_hose.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Hose\data\ift_item_barter_building_hose.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Hose\data\ift_item_barter_building_hose.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Hose\data\ift_item_barter_building_hose.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Hose\data\ift_item_barter_building_hose.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Hose\data\ift_item_barter_building_hose.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PackOfScrews: Inventory_Base
+    {
+        scope=2;
+        displayName="Pack of screws";
+        descriptionShort="A self-tapping screw is a fastening product in the form of a rod with a head and a special external thread that forms an internal thread in the hole of the object to be connected. Used for the installation of wooden, plasterboard, and plastic panels.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Screw\IFT_Screw.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Screw\data\ift_item_barter_building_screw_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Screw\data\ift_item_barter_building_screw.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Screw\data\ift_item_barter_building_screw.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Screw\data\ift_item_barter_building_screw.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Screw\data\ift_item_barter_building_screw.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Screw\data\ift_item_barter_building_screw.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Screw\data\ift_item_barter_building_screw.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_BottleOfSalineSolution: Inventory_Base
+    {
+        scope=2;
+        displayName="Bottle of saline solution";
+        descriptionShort="Physiological saline solution, whose osmotic pressure is equal to the osmotic pressure of the blood. There are several types of physiological solutions, the composition of which depends on the purposes for which they are applied.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Nacl\IFT_Nacl.p3d";
+        itemSize[]={1,1};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Nacl\data\ift_item_barter_medical_nacl_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Nacl\data\ift_item_barter_medical_nacl.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Nacl\data\ift_item_barter_medical_nacl.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Nacl\data\ift_item_barter_medical_nacl.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Nacl\data\ift_item_barter_medical_nacl.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Nacl\data\ift_item_barter_medical_nacl.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Nacl\data\ift_item_barter_medical_nacl.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_BottleOfHydrogenPeroxide: Inventory_Base
+    {
+        scope=2;
+        displayName="Bottle of hydrogen peroxide";
+        descriptionShort="Hydrogen peroxide is used in medicine as a cleaning and antiseptic treatment for wounds.";
+        model="ImportsFromTarkov\IFT_Items\Barter\H2o2\IFT_H2o2.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\H2o2\data\ift_item_barter_medical_h2o2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\H2o2\data\ift_item_barter_medical_h2o2.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\H2o2\data\ift_item_barter_medical_h2o2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\H2o2\data\ift_item_barter_medical_h2o2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\H2o2\data\ift_item_barter_medical_h2o2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\H2o2\data\ift_item_barter_medical_h2o2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\H2o2\data\ift_item_barter_medical_h2o2.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_WoodenClock: Inventory_Base
+    {
+        scope=2;
+        displayName="Wooden clock";
+        descriptionShort="Extremely artfully made wooden clock in the form of a two-headed eagle. A rare and expensive thing.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Woodclock\IFT_Woodclock.p3d";
+        itemSize[]={2,2};
+        weight=3000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Woodclock\data\ift_item_barter_valuable_woodclock_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Woodclock\data\ift_item_barter_valuable_woodclock.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Woodclock\data\ift_item_barter_valuable_woodclock.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Woodclock\data\ift_item_barter_valuable_woodclock.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Woodclock\data\ift_item_barter_valuable_woodclock.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Woodclock\data\ift_item_barter_valuable_woodclock.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Woodclock\data\ift_item_barter_valuable_woodclock.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PieceOfPlexiglass: Inventory_Base
+    {
+        scope=2;
+        displayName="Piece of plexiglass";
+        descriptionShort="Organic glass is an acrylic resin, synthetic vinyl polymer of methyl methacrylate, thermoplastic transparent plastic, also known as plexiglass.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Plexiglass\IFT_Plexiglass.p3d";
+        itemSize[]={1,1};
+        weight=700;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Plexiglass\data\ift_item_barter_building_plexiglass_ca.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Plexiglass\data\ift_item_barter_building_plexiglass.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Plexiglass\data\ift_item_barter_building_plexiglass.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Plexiglass\data\ift_item_barter_building_plexiglass.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Plexiglass\data\ift_item_barter_building_plexiglass.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Plexiglass\data\ift_item_barter_building_plexiglass.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Plexiglass\data\ift_item_barter_building_plexiglass.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagBEAR: Inventory_Base
+    {
+        scope=2;
+        displayName="Dogtag BEAR";
+        descriptionShort="Army dogtags serve the purpose of quickly identifying the wounded and deceased in combat. This one belonged to a BEAR PMC operator.";
+        model="ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\IFT_DogtagsBear.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagUSEC: Inventory_Base
+    {
+        scope=2;
+        displayName="Dogtag USEC";
+        descriptionShort="Army dogtags serve the purpose of quickly identifying the wounded and deceased in combat. This one belonged to a USEC PMC operator.";
+        model="ImportsFromTarkov\IFT_Items\Barter\DogtagsUsec\IFT_DogtagsUsec.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBear\data\ift_zheton_army.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_RolerSubmarinerGoldWristWatch: Inventory_Base
+    {
+        scope=2;
+        displayName="Roler Submariner gold wrist watch";
+        descriptionShort="A gold watch of the famous Roler brand. The case is made of 18 karats yellow gold.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Rolex\IFT_Rolex.p3d";
+        itemSize[]={1,1};
+        weight=180;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex_glass_ca.paa","ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex_glass.rvmat","ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex_glass.rvmat","ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex_glass.rvmat","ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex_glass.rvmat","ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex_glass.rvmat","ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex_glass.rvmat","ImportsFromTarkov\IFT_Items\Barter\Rolex\data\ift_item_barter_valuable_rolex.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_AlkalineCleanerForHeatExchangers: Inventory_Base
+    {
+        scope=2;
+        displayName="Alkaline cleaner for heat exchangers";
+        descriptionShort="Alkali is actively used to remove various deposits in pipes and heating elements. Also used in artisanal chemical production.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Alkali\IFT_Alkali.p3d";
+        itemSize[]={1,2};
+        weight=1000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Alkali\data\ift_item_barter_household_alkali_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Alkali\data\ift_item_barter_household_alkali.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Alkali\data\ift_item_barter_household_alkali.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Alkali\data\ift_item_barter_household_alkali.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Alkali\data\ift_item_barter_household_alkali.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Alkali\data\ift_item_barter_household_alkali.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Alkali\data\ift_item_barter_household_alkali.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PropaneTank5L: Inventory_Base
+    {
+        scope=2;
+        displayName="Propane tank (5L)";
+        descriptionShort="Propane is an extremely explosive gas that is used for welding and for gas stoves in houses or places where there is no central gas supply.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Propane\IFT_Propane.p3d";
+        itemSize[]={2,2};
+        weight=5300;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Propane\data\ift_item_barter_flam_propane_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Propane\data\ift_item_barter_flam_propane.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Propane\data\ift_item_barter_flam_propane.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Propane\data\ift_item_barter_flam_propane.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Propane\data\ift_item_barter_flam_propane.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Propane\data\ift_item_barter_flam_propane.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Propane\data\ift_item_barter_flam_propane.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_BloodSample: Inventory_Base
+    {
+        scope=2;
+        displayName="Blood sample";
+        descriptionShort="A blood sample found on the car door. It was hard getting even this much.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Bloodsample\IFT_Bloodsample.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodsample\data\ift_item_quest_bloodsample_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodsample\data\ift_item_quest_bloodsample.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodsample\data\ift_item_quest_bloodsample.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodsample\data\ift_item_quest_bloodsample.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodsample\data\ift_item_quest_bloodsample.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodsample\data\ift_item_quest_bloodsample.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodsample\data\ift_item_quest_bloodsample.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SecretComponent: IFT_Barter_BloodSample
+    {
+        scope=2;
+        displayName="Secret component";
+        descriptionShort="A vial with a secret component used to make the most delicious food. May also make you agree to ridiculous deals and tell all your company secrets.";
+        itemSize[]={2,1};
+        weight=230;
+    };
+    class IFT_Barter_BloodSample_Bloodsample: IFT_Barter_BloodSample
+    {
+        scope=2;
+        displayName="Blood sample";
+        descriptionShort="A blood sample taken from the body of one of the workers at Chemical Plant No. 16. The bodies are clearly not recent, but the blood has not even dried up. Even the texture is the same as fresh blood.";
+        itemSize[]={1,1};
+        weight=100;
+    };
+    class IFT_Barter_InfectedBloodSample: IFT_Barter_BloodSample
+    {
+        scope=2;
+        displayName="Infected blood sample";
+        descriptionShort="Without proper analysis, you would be unlikely to know how this blood differs from that of a healthy person.";
+        itemSize[]={1,1};
+        weight=230;
+    };
+    class IFT_Barter_CanOfMajaicaCoffeeBeans: Inventory_Base
+    {
+        scope=2;
+        displayName="Can of Majaica coffee beans";
+        descriptionShort="100% Arabica Majaica coffee. Can be stored for a long time without losing flavor.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Coffee\IFT_Coffee.p3d";
+        itemSize[]={1,1};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Coffee\data\ift_coffee_opened_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Coffee\data\ift_coffee_opened.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Coffee\data\ift_coffee_opened.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Coffee\data\ift_coffee_opened.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Coffee\data\ift_coffee_opened.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Coffee\data\ift_coffee_opened.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Coffee\data\ift_coffee_opened.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PliersElite: Pliers
+    {
+        scope=2;
+        displayName="Pliers Elite";
+        descriptionShort="A high-quality tool for capturing, manipulating, and cutting wire.";
+        model="ImportsFromTarkov\IFT_Items\Barter\PliersElite\IFT_PliersElite.p3d";
+        itemSize[]={1,1};
+        weight=250;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Ophthalmoscope: Inventory_Base
+    {
+        scope=2;
+        displayName="Ophthalmoscope";
+        descriptionShort="A medical device for diagnostic eye examination.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Diagset\IFT_Diagset.p3d";
+        itemSize[]={1,1};
+        weight=67;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Diagset\data\ift_item_barter_medical_diagset_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Diagset\data\ift_item_barter_medical_diagset.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Diagset\data\ift_item_barter_medical_diagset.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Diagset\data\ift_item_barter_medical_diagset.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Diagset\data\ift_item_barter_medical_diagset.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Diagset\data\ift_item_barter_medical_diagset.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Diagset\data\ift_item_barter_medical_diagset.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PortablePowerbank: Inventory_Base
+    {
+        scope=2;
+        displayName="Portable Powerbank";
+        descriptionShort="A portable rechargeable high-capacity battery.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Powerbank\IFT_Powerbank.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Powerbank\data\ift_item_barter_energy_powerbank_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Powerbank\data\ift_item_barter_energy_powerbank_dif.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Powerbank\data\ift_item_barter_energy_powerbank_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Powerbank\data\ift_item_barter_energy_powerbank_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Powerbank\data\ift_item_barter_energy_powerbank_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Powerbank\data\ift_item_barter_energy_powerbank_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Powerbank\data\ift_item_barter_energy_powerbank_dif.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ChemicalContainer1: Inventory_Base
+    {
+        scope=2;
+        displayName="Chemical container #1";
+        descriptionShort="Hermetic container for storing various chemicals.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Chemcontainer\IFT_Chemcontainer.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chemcontainer\data\ift_item_quest_chemcontainer_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Chemcontainer\data\ift_item_quest_chemcontainer.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Chemcontainer\data\ift_item_quest_chemcontainer.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Chemcontainer\data\ift_item_quest_chemcontainer.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Chemcontainer\data\ift_item_quest_chemcontainer.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Chemcontainer\data\ift_item_quest_chemcontainer.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Chemcontainer\data\ift_item_quest_chemcontainer.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ChemicalContainer2: IFT_Barter_ChemicalContainer1
+    {
+        scope=2;
+        displayName="Chemical container #2";
+        descriptionShort="Hermetic container for storing various chemicals.";
+        itemSize[]={1,1};
+        weight=100;
+    };
+    class IFT_Barter_ChemicalContainer3: IFT_Barter_ChemicalContainer1
+    {
+        scope=2;
+        displayName="Chemical container #3";
+        descriptionShort="Hermetic container for storing various chemicals.";
+        itemSize[]={1,1};
+        weight=100;
+    };
+    class IFT_Barter_ChemicalContainerWithSamples: IFT_Barter_ChemicalContainer1
+    {
+        scope=2;
+        displayName="Chemical container with samples";
+        descriptionShort="Hermetic container for storing various chemicals.";
+        itemSize[]={1,1};
+        weight=100;
+    };
+    class IFT_Barter_ChemicalContainer: IFT_Barter_ChemicalContainer1
+    {
+        scope=2;
+        displayName="Chemical container";
+        descriptionShort="Hermetic container for storing various chemicals.";
+        itemSize[]={1,1};
+        weight=100;
+    };
+    class IFT_Barter_MedicalBloodset: Inventory_Base
+    {
+        scope=2;
+        displayName="Medical bloodset";
+        descriptionShort="A set of medical instruments necessary for blood transfusion.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Bloodset\IFT_Bloodset.p3d";
+        itemSize[]={1,1};
+        weight=200;
+        hiddenSelections[]={"camo","camo2","camo3"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif_co.paa","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif_co.paa",""};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_FuelConditioner: Inventory_Base
+    {
+        scope=2;
+        displayName="Fuel conditioner";
+        descriptionShort="A fuel conditioner that improves the quality of diesel fuel. Rare and specific composition.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Fuelconditioner\IFT_Fuelconditioner.p3d";
+        itemSize[]={1,2};
+        weight=1800;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Fuelconditioner\data\ift_item_quest_fuelconditioner_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Fuelconditioner\data\ift_item_quest_fuelconditioner.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Fuelconditioner\data\ift_item_quest_fuelconditioner.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Fuelconditioner\data\ift_item_quest_fuelconditioner.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Fuelconditioner\data\ift_item_quest_fuelconditioner.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Fuelconditioner\data\ift_item_quest_fuelconditioner.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Fuelconditioner\data\ift_item_quest_fuelconditioner.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Dogtagt: Inventory_Base
+    {
+        scope=2;
+        displayName="dogtagt";
+        descriptionShort="dogtagt";
+        model="ImportsFromTarkov\IFT_Items\Barter\DogtagT2\IFT_DogtagT2.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagT2\data\ift_dogtag_t2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagT2\data\ift_dogtag_t2.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagT2\data\ift_dogtag_t2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagT2\data\ift_dogtag_t2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagT2\data\ift_dogtag_t2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagT2\data\ift_dogtag_t2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagT2\data\ift_dogtag_t2.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_FireKleanGunLube: Inventory_Base
+    {
+        scope=2;
+        displayName="#FireKlean gun lube";
+        descriptionShort="The FireKlean gun lube is considered one of the highest quality in the world. Can also be used in some other cases!";
+        model="ImportsFromTarkov\IFT_Items\Barter\Klean\IFT_Klean.p3d";
+        itemSize[]={1,1};
+        weight=200;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Klean\data\ift_item_barter_flammable_klean_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Klean\data\ift_item_barter_flammable_klean.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Klean\data\ift_item_barter_flammable_klean.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Klean\data\ift_item_barter_flammable_klean.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Klean\data\ift_item_barter_flammable_klean.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Klean\data\ift_item_barter_flammable_klean.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Klean\data\ift_item_barter_flammable_klean.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Golden1GPhoneSmartphone: Inventory_Base
+    {
+        scope=2;
+        displayName="Golden 1GPhone smartphone";
+        descriptionShort="A golden GPhone 1G Edition Orange Gold smarthphone. There is a small 1G logo on the back side.";
+        model="ImportsFromTarkov\IFT_Items\Barter\1gphone\IFT_1gphone.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\1gphone\data\ift_item_barter_valuable_1gphone_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\1gphone\data\ift_item_barter_valuable_1gphone.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\1gphone\data\ift_item_barter_valuable_1gphone.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\1gphone\data\ift_item_barter_valuable_1gphone.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\1gphone\data\ift_item_barter_valuable_1gphone.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\1gphone\data\ift_item_barter_valuable_1gphone.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\1gphone\data\ift_item_barter_valuable_1gphone.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_TheUnheardSPhone: IFT_Barter_Golden1GPhoneSmartphone
+    {
+        scope=2;
+        displayName="The Unheard's phone";
+        descriptionShort="A phone from one of the most popular manufacturers. Belonged to The Unheard.";
+        itemSize[]={1,1};
+        weight=300;
+    };
+    class IFT_Barter_TheUnheardSPhone_1gphone: IFT_Barter_Golden1GPhoneSmartphone
+    {
+        scope=2;
+        displayName="The Unheard's phone";
+        descriptionShort="A phone from one of the most popular manufacturers. Belonged to The Unheard.";
+        itemSize[]={1,1};
+        weight=300;
+    };
+    class IFT_Barter_ProgrammerSPhone: IFT_Barter_Golden1GPhoneSmartphone
+    {
+        scope=2;
+        displayName="Programmer's phone";
+        descriptionShort="A broken generic phone, nothing out of the ordinary. However it might help to find Mechanic's acquaintance.";
+        itemSize[]={1,1};
+        weight=300;
+    };
+    class IFT_Barter_DeadlyslobSBeardOil: Inventory_Base
+    {
+        scope=2;
+        displayName="Deadlyslob's beard oil";
+        descriptionShort="The ""DeadlySlob's"" brand specialized beard oil with a maple syrop flavor. Fancy and rare!";
+        model="ImportsFromTarkov\IFT_Items\Barter\Beardoil\IFT_Beardoil.p3d";
+        itemSize[]={1,1};
+        weight=60;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Beardoil\data\ift_item_barter_valuable_beardoil_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Beardoil\data\ift_item_barter_valuable_beardoil.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Beardoil\data\ift_item_barter_valuable_beardoil.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Beardoil\data\ift_item_barter_valuable_beardoil.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Beardoil\data\ift_item_barter_valuable_beardoil.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Beardoil\data\ift_item_barter_valuable_beardoil.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Beardoil\data\ift_item_barter_valuable_beardoil.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GoldenRoosterFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Golden rooster figurine";
+        descriptionShort="A golden rooster on an acrylic platform with an engraved ""ChickenPrism"" logo.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Chicken\IFT_Chicken.p3d";
+        itemSize[]={2,2};
+        weight=3800;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chicken\data\ift_item_barter_valuable_chicken_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Chicken\data\ift_item_barter_valuable_chicken.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Chicken\data\ift_item_barter_valuable_chicken.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Chicken\data\ift_item_barter_valuable_chicken.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Chicken\data\ift_item_barter_valuable_chicken.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Chicken\data\ift_item_barter_valuable_chicken.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Chicken\data\ift_item_barter_valuable_chicken.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SilverBadge: Inventory_Base
+    {
+        scope=2;
+        displayName="Silver Badge";
+        descriptionShort="An old silver badge, probably belonged to some sheriff.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Elibadge\IFT_Elibadge.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Elibadge\data\ift_item_barter_valuable_elibadge_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Elibadge\data\ift_item_barter_valuable_elibadge.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Elibadge\data\ift_item_barter_valuable_elibadge.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Elibadge\data\ift_item_barter_valuable_elibadge.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Elibadge\data\ift_item_barter_valuable_elibadge.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Elibadge\data\ift_item_barter_valuable_elibadge.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Elibadge\data\ift_item_barter_valuable_elibadge.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_42SignatureBlendEnglishTea: Inventory_Base
+    {
+        scope=2;
+        displayName="42 Signature Blend English Tea";
+        descriptionShort="A box of 42 Signature Blend English Tea. For real connoisseurs.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Tea\IFT_Tea.p3d";
+        itemSize[]={1,1};
+        weight=220;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Tea\data\ift_item_barter_other_tea_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Tea\data\ift_item_barter_other_tea.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Tea\data\ift_item_barter_other_tea.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Tea\data\ift_item_barter_other_tea.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Tea\data\ift_item_barter_other_tea.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Tea\data\ift_item_barter_other_tea.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Tea\data\ift_item_barter_other_tea.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_BatteredAntiqueBook: Inventory_Base
+    {
+        scope=2;
+        displayName="Battered antique book";
+        descriptionShort="An old, battered antique book. Will definitely be of interest to collectors of old and rare things. Wait, is that a sock used as a bookmark?";
+        model="ImportsFromTarkov\IFT_Items\Barter\Dobby\IFT_Dobby.p3d";
+        itemSize[]={1,2};
+        weight=400;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Dobby\data\ift_item_barter_other_dobby_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Dobby\data\ift_item_barter_other_dobby.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Dobby\data\ift_item_barter_other_dobby.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Dobby\data\ift_item_barter_other_dobby.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Dobby\data\ift_item_barter_other_dobby.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Dobby\data\ift_item_barter_other_dobby.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Dobby\data\ift_item_barter_other_dobby.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_OldFiresteel: Inventory_Base
+    {
+        scope=2;
+        displayName="Old firesteel";
+        descriptionShort="A strange thing classified as a firesteel is an ancient device for making fire. Another antique item.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Kresalo\IFT_Kresalo.p3d";
+        itemSize[]={1,1};
+        weight=500;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Kresalo\data\ift_item_barter_valuable_kresalo_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Kresalo\data\ift_item_barter_valuable_kresalo.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Kresalo\data\ift_item_barter_valuable_kresalo.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Kresalo\data\ift_item_barter_valuable_kresalo.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Kresalo\data\ift_item_barter_valuable_kresalo.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Kresalo\data\ift_item_barter_valuable_kresalo.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Kresalo\data\ift_item_barter_valuable_kresalo.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PortableDefibrillator: Defibrillator
+    {
+        scope=2;
+        displayName="Portable defibrillator";
+        descriptionShort="Sudden cardiac arrest (SCA) can happen to anyone, anytime, anywhere. Phipils uses SMART Biphasic technology in its HeartStart Defibrillators to deliver an effective, high current defibrillation shock at a lower energy dose to minimize side effects.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Defibrillator\IFT_Defibrillator.p3d";
+        itemSize[]={1,1};
+        weight=1500;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Defibrillator\data\ift_item_barter_medical_defibrillator_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Defibrillator\data\ift_item_barter_medical_defibrillator.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Defibrillator\data\ift_item_barter_medical_defibrillator.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Defibrillator\data\ift_item_barter_medical_defibrillator.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Defibrillator\data\ift_item_barter_medical_defibrillator.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Defibrillator\data\ift_item_barter_medical_defibrillator.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Defibrillator\data\ift_item_barter_medical_defibrillator.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ChainWithProkillMedallion: Inventory_Base
+    {
+        scope=2;
+        displayName="Chain with Prokill medallion";
+        descriptionShort="A chain with the Prokill medallion. An attribute of the Contract Wars, and now - a relic.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Prokill\IFT_Prokill.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Prokill\data\ift_item_barter_valuable_prokill_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Prokill\data\ift_item_barter_valuable_prokill.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Prokill\data\ift_item_barter_valuable_prokill.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Prokill\data\ift_item_barter_valuable_prokill.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Prokill\data\ift_item_barter_valuable_prokill.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Prokill\data\ift_item_barter_valuable_prokill.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Prokill\data\ift_item_barter_valuable_prokill.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Paracord: Rope
+    {
+        scope=2;
+        displayName="Paracord";
+        descriptionShort="A lightweight polymeric cord made of nylon, originally used in parachute slings. Paracord can be used for many other purposes, both military and civilian.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Paracord\IFT_Paracord.p3d";
+        itemSize[]={2,1};
+        weight=350;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Paracord\data\ift_item_barter_other_paracord_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Paracord\data\ift_item_barter_other_paracord.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Paracord\data\ift_item_barter_other_paracord.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Paracord\data\ift_item_barter_other_paracord.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Paracord\data\ift_item_barter_other_paracord.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Paracord\data\ift_item_barter_other_paracord.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Paracord\data\ift_item_barter_other_paracord.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Soap: Inventory_Base
+    {
+        scope=2;
+        displayName="Soap";
+        descriptionShort="A piece of usual soap. Do not eat!";
+        model="ImportsFromTarkov\IFT_Items\Barter\Soap\IFT_Soap.p3d";
+        itemSize[]={1,1};
+        weight=80;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Soap\data\ift_item_barter_household_soap_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Soap\data\ift_item_barter_household_soap.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Soap\data\ift_item_barter_household_soap.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Soap\data\ift_item_barter_household_soap.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Soap\data\ift_item_barter_household_soap.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Soap\data\ift_item_barter_household_soap.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Soap\data\ift_item_barter_household_soap.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ToiletPaper: Inventory_Base
+    {
+        scope=2;
+        displayName="Toilet paper";
+        descriptionShort="A roll of clean two-layer delicate toilet paper. The treasure in these dark times.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Toiletpaper\IFT_Toiletpaper.p3d";
+        itemSize[]={1,1};
+        weight=70;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Toiletpaper\data\ift_item_barter_household_toiletpaper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Toiletpaper\data\ift_item_barter_household_toiletpaper.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Toiletpaper\data\ift_item_barter_household_toiletpaper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Toiletpaper\data\ift_item_barter_household_toiletpaper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Toiletpaper\data\ift_item_barter_household_toiletpaper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Toiletpaper\data\ift_item_barter_household_toiletpaper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Toiletpaper\data\ift_item_barter_household_toiletpaper.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_6STEN140MMilitaryBattery: Inventory_Base
+    {
+        scope=2;
+        displayName="6-STEN-140-M military battery";
+        descriptionShort="Tank battery with increased capacity. Milspec electronics.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Batterymilitary\IFT_Batterymilitary.p3d";
+        itemSize[]={4,2};
+        weight=43200;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Batterymilitary\data\ift_item_barter_energy_batterymilitary_materials_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Batterymilitary\data\ift_item_barter_energy_batterymilitary_materials.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Batterymilitary\data\ift_item_barter_energy_batterymilitary_materials.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Batterymilitary\data\ift_item_barter_energy_batterymilitary_materials.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Batterymilitary\data\ift_item_barter_energy_batterymilitary_materials.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Batterymilitary\data\ift_item_barter_energy_batterymilitary_materials.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Batterymilitary\data\ift_item_barter_energy_batterymilitary_materials.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_OFZ30x165mmShell: Inventory_Base
+    {
+        scope=2;
+        displayName="OFZ 30x165mm shell";
+        descriptionShort="A 30mm high-explosive fragmentation projectile for a 30mm 2A42 cannon used on armored combat vehicles and helicopters.";
+        model="ImportsFromTarkov\IFT_Items\Barter\30mmround\IFT_30mmround.p3d";
+        itemSize[]={1,2};
+        weight=839;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\30mmround\data\ift_item_barter_other_30mmround_materials_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\30mmround\data\ift_item_barter_other_30mmround_materials.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\30mmround\data\ift_item_barter_other_30mmround_materials.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\30mmround\data\ift_item_barter_other_30mmround_materials.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\30mmround\data\ift_item_barter_other_30mmround_materials.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\30mmround\data\ift_item_barter_other_30mmround_materials.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\30mmround\data\ift_item_barter_other_30mmround_materials.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_FP100FilterAbsorber: Inventory_Base
+    {
+        scope=2;
+        displayName="FP-100 filter absorber";
+        descriptionShort="The FP-100 filter absorber is designed to clean the polluted air of various industries from the chemical industry, radioactive dust and bacterial (biological) aerosols.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Airfilter\IFT_Airfilter.p3d";
+        itemSize[]={3,3};
+        weight=13000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Airfilter\data\ift_item_barter_other_airfilter_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Airfilter\data\ift_item_barter_other_airfilter.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Airfilter\data\ift_item_barter_other_airfilter.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Airfilter\data\ift_item_barter_other_airfilter.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Airfilter\data\ift_item_barter_other_airfilter.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Airfilter\data\ift_item_barter_other_airfilter.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Airfilter\data\ift_item_barter_other_airfilter.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_HandDrill: Inventory_Base
+    {
+        scope=2;
+        displayName="Hand drill";
+        descriptionShort="A rare and old instrument, almost was out of use before the conflict. However, it's especially useful in current times.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Handdrill\IFT_Handdrill.p3d";
+        itemSize[]={3,2};
+        weight=2300;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Handdrill\data\ift_item_barter_tools_handdrill_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Handdrill\data\ift_item_barter_tools_handdrill.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Handdrill\data\ift_item_barter_tools_handdrill.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Handdrill\data\ift_item_barter_tools_handdrill.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Handdrill\data\ift_item_barter_tools_handdrill.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Handdrill\data\ift_item_barter_tools_handdrill.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Handdrill\data\ift_item_barter_tools_handdrill.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_RoundPliers: Pliers
+    {
+        scope=2;
+        displayName="Round pliers";
+        descriptionShort="A tool that allows you to bend wires with different radius.";
+        model="ImportsFromTarkov\IFT_Items\Barter\PliersRound\IFT_PliersRound.p3d";
+        itemSize[]={1,1};
+        weight=250;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PressureGauge: Inventory_Base
+    {
+        scope=2;
+        displayName="Pressure gauge";
+        descriptionShort="A device for measuring pressure in pipes, tanks and other isolated systems.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\IFT_Pressuregauge.p3d";
+        itemSize[]={2,1};
+        weight=800;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge_co.paa","ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge_glass_ca.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge_glass.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge_glass.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge_glass.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge_glass.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge_glass.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge.rvmat","ImportsFromTarkov\IFT_Items\Barter\Pressuregauge\data\ift_item_barter_building_pressuregauge_glass.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_AnalogThermometer: Inventory_Base
+    {
+        scope=2;
+        displayName="Analog thermometer";
+        descriptionShort="An analog thermometer designed to measure and control the temperature of liquid materials.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Thermometer\IFT_Thermometer.p3d";
+        itemSize[]={1,2};
+        weight=300;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Thermometer\data\ift_item_barter_building_thermometer_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Thermometer\data\ift_item_barter_building_thermometer.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Thermometer\data\ift_item_barter_building_thermometer.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Thermometer\data\ift_item_barter_building_thermometer.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Thermometer\data\ift_item_barter_building_thermometer.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Thermometer\data\ift_item_barter_building_thermometer.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Thermometer\data\ift_item_barter_building_thermometer.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_MetalFuelTank: Inventory_Base
+    {
+        scope=2;
+        displayName="Metal fuel tank";
+        descriptionShort="A metal fuel tank for liquid flammable materials.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Gasoline\IFT_Gasoline.p3d";
+        itemSize[]={2,3};
+        weight=9250;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Gasoline\data\ift_item_barter_flam_gasoline_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Gasoline\data\ift_item_barter_flam_gasoline.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Gasoline\data\ift_item_barter_flam_gasoline.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Gasoline\data\ift_item_barter_flam_gasoline.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Gasoline\data\ift_item_barter_flam_gasoline.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Gasoline\data\ift_item_barter_flam_gasoline.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Gasoline\data\ift_item_barter_flam_gasoline.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ExpeditionaryFuelTank: Inventory_Base
+    {
+        scope=2;
+        displayName="Expeditionary fuel tank";
+        descriptionShort="A plastic lightweight expeditionary canister for fuel.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Kerosine\IFT_Kerosine.p3d";
+        itemSize[]={2,2};
+        weight=5600;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Kerosine\data\ift_item_barter_flam_kerosine_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Kerosine\data\ift_item_barter_flam_kerosine.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Kerosine\data\ift_item_barter_flam_kerosine.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Kerosine\data\ift_item_barter_flam_kerosine.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Kerosine\data\ift_item_barter_flam_kerosine.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Kerosine\data\ift_item_barter_flam_kerosine.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Kerosine\data\ift_item_barter_flam_kerosine.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_WaterFilter: Inventory_Base
+    {
+        scope=2;
+        displayName="Water filter";
+        descriptionShort="A charcoal water filter used both in production in the food industry and at home. Designed to purify water from harmful impurities.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Waterfilter\IFT_Waterfilter.p3d";
+        itemSize[]={1,2};
+        weight=400;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Waterfilter\data\ift_item_barter_other_waterfilter_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Waterfilter\data\ift_item_barter_other_waterfilter.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Waterfilter\data\ift_item_barter_other_waterfilter.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Waterfilter\data\ift_item_barter_other_waterfilter.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Waterfilter\data\ift_item_barter_other_waterfilter.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Waterfilter\data\ift_item_barter_other_waterfilter.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Waterfilter\data\ift_item_barter_other_waterfilter.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SiliconeTube: Inventory_Base
+    {
+        scope=2;
+        displayName="Silicone tube";
+        descriptionShort="A silicone 20mm diameter tube. An indispensable thing in the chemical industry and, in particular, moonshine production.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Silicontube\IFT_Silicontube.p3d";
+        itemSize[]={1,1};
+        weight=220;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Silicontube\data\ift_item_barter_building_silicontube_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Silicontube\data\ift_item_barter_building_silicontube.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Silicontube\data\ift_item_barter_building_silicontube.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Silicontube\data\ift_item_barter_building_silicontube.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Silicontube\data\ift_item_barter_building_silicontube.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Silicontube\data\ift_item_barter_building_silicontube.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Silicontube\data\ift_item_barter_building_silicontube.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DisposableSyringe: Syringe
+    {
+        scope=2;
+        displayName="Disposable syringe";
+        descriptionShort="A disposable syringe in individual sterile packaging.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Syringe\IFT_Syringe.p3d";
+        itemSize[]={1,1};
+        weight=60;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_1_co.paa","ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_1.rvmat","ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_2.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_1.rvmat","ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_1.rvmat","ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_1.rvmat","ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_1.rvmat","ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_1.rvmat","ImportsFromTarkov\IFT_Items\Barter\Syringe\data\ift_item_barter_medical_syringe_2.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_WeaponParts: Inventory_Base
+    {
+        scope=2;
+        displayName="Weapon parts";
+        descriptionShort="Various weapon parts needed for replacing broken parts, or for the production of homemade weapons.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Weaponparts\IFT_Weaponparts.p3d";
+        itemSize[]={2,1};
+        weight=560;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Weaponparts\data\ift_item_barter_other_weaponparts_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Weaponparts\data\ift_item_barter_other_weaponparts.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Weaponparts\data\ift_item_barter_other_weaponparts.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Weaponparts\data\ift_item_barter_other_weaponparts.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Weaponparts\data\ift_item_barter_other_weaponparts.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Weaponparts\data\ift_item_barter_other_weaponparts.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Weaponparts\data\ift_item_barter_other_weaponparts.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GoldSkullRing: Inventory_Base
+    {
+        scope=2;
+        displayName="Gold skull ring";
+        descriptionShort="A ring in the shape of a skull, a real attribute of a goon who has reached success.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Skullring\IFT_Skullring.p3d";
+        itemSize[]={1,1};
+        weight=6;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Skullring\data\ift_item_barter_valuable_skullring_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Skullring\data\ift_item_barter_valuable_skullring.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Skullring\data\ift_item_barter_valuable_skullring.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Skullring\data\ift_item_barter_valuable_skullring.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Skullring\data\ift_item_barter_valuable_skullring.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Skullring\data\ift_item_barter_valuable_skullring.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Skullring\data\ift_item_barter_valuable_skullring.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SchamanShampoo: Inventory_Base
+    {
+        scope=2;
+        displayName="Schaman shampoo";
+        descriptionShort="The Schaman hair detergent with the smell of melon, barbecue, and bus station.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Shampoo\IFT_Shampoo.p3d";
+        itemSize[]={1,2};
+        weight=450;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Shampoo\data\ift_item_barter_household_shampoo_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Shampoo\data\ift_item_barter_household_shampoo.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Shampoo\data\ift_item_barter_household_shampoo.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Shampoo\data\ift_item_barter_household_shampoo.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Shampoo\data\ift_item_barter_household_shampoo.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Shampoo\data\ift_item_barter_household_shampoo.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Shampoo\data\ift_item_barter_household_shampoo.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_MetalCuttingScissors: Inventory_Base
+    {
+        scope=2;
+        displayName="Metal cutting scissors";
+        descriptionShort="Special scissors for cutting sheet metal.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Metalscissors\IFT_Metalscissors.p3d";
+        itemSize[]={1,2};
+        weight=890;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_OrtodontoxToothpaste: Inventory_Base
+    {
+        scope=2;
+        displayName="Ortodontox toothpaste";
+        descriptionShort="A toothpaste approved by 9 out of 10 dentists. The one dentist who did not approve was clearly out of his mind, since he recommended shoe polish at first.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Toothpaste2\IFT_Toothpaste2.p3d";
+        itemSize[]={1,1};
+        weight=200;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Toothpaste2\data\ift_item_barter_household_toothpaste2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Toothpaste2\data\ift_item_barter_household_toothpaste2.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Toothpaste2\data\ift_item_barter_household_toothpaste2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Toothpaste2\data\ift_item_barter_household_toothpaste2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Toothpaste2\data\ift_item_barter_household_toothpaste2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Toothpaste2\data\ift_item_barter_household_toothpaste2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Toothpaste2\data\ift_item_barter_household_toothpaste2.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Nippers: Inventory_Base
+    {
+        scope=2;
+        displayName="Nippers";
+        descriptionShort="A tool designed for wire cutting.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Nippers\IFT_Nippers.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_FlatScrewdriverLong: Screwdriver
+    {
+        scope=2;
+        displayName="Flat screwdriver (Long)";
+        descriptionShort="A long flathead screwdriver for installation work in hard to reach places.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ScrewdriverFlatLong\IFT_ScrewdriverFlatLong.p3d";
+        itemSize[]={1,2};
+        weight=350;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_FlatScrewdriver: Screwdriver
+    {
+        scope=2;
+        displayName="Flat screwdriver";
+        descriptionShort="A flathead screwdriver for installation work in hard to reach places.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ScrewdriverFlat\IFT_ScrewdriverFlat.p3d";
+        itemSize[]={1,1};
+        weight=300;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PliersElite\data\ift_instruments_2.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GunpowderEagle: Inventory_Base
+    {
+        scope=2;
+        displayName="Gunpowder ""Eagle""";
+        descriptionShort="A tin with gunpowder. An essential resource for creating cartridges. The main advantage of gunpowder of this brand is its dense composition and the large energy released during combustion.";
+        model="ImportsFromTarkov\IFT_Items\Barter\PowderGreen\IFT_PowderGreen.p3d";
+        itemSize[]={1,2};
+        weight=600;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PowderGreen\data\ift_item_other_powder_d_03_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\PowderGreen\data\ift_item_other_powder_d_03.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PowderGreen\data\ift_item_other_powder_d_03.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PowderGreen\data\ift_item_other_powder_d_03.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PowderGreen\data\ift_item_other_powder_d_03.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PowderGreen\data\ift_item_other_powder_d_03.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PowderGreen\data\ift_item_other_powder_d_03.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GunpowderHawk: Inventory_Base
+    {
+        scope=2;
+        displayName="Gunpowder ""Hawk""";
+        descriptionShort="A tin with gunpowder. An essential resource for creating cartridges. A rare and high-quality mixture of high-energy ballistic gunpowder with stabilizing components.";
+        model="ImportsFromTarkov\IFT_Items\Barter\PowderRed\IFT_PowderRed.p3d";
+        itemSize[]={1,2};
+        weight=600;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PowderRed\data\ift_item_other_powder_d_02_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\PowderRed\data\ift_item_other_powder_d_02.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PowderRed\data\ift_item_other_powder_d_02.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PowderRed\data\ift_item_other_powder_d_02.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PowderRed\data\ift_item_other_powder_d_02.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PowderRed\data\ift_item_other_powder_d_02.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PowderRed\data\ift_item_other_powder_d_02.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ChristmasTreeOrnamentRed: Inventory_Base
+    {
+        scope=2;
+        displayName="Christmas tree ornament (Red)";
+        descriptionShort="A red ornament ball for decorating the Christmas tree.";
+        model="ImportsFromTarkov\IFT_Items\Barter\NyballRed\IFT_NyballRed.p3d";
+        itemSize[]={1,1};
+        weight=50;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\NyballRed\data\ift_item_barter_valuable_nyball_red_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\NyballRed\data\ift_item_barter_valuable_nyball_red.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\NyballRed\data\ift_item_barter_valuable_nyball_red.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\NyballRed\data\ift_item_barter_valuable_nyball_red.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\NyballRed\data\ift_item_barter_valuable_nyball_red.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\NyballRed\data\ift_item_barter_valuable_nyball_red.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\NyballRed\data\ift_item_barter_valuable_nyball_red.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ChristmasTreeOrnamentSilver: Inventory_Base
+    {
+        scope=2;
+        displayName="Christmas tree ornament (Silver)";
+        descriptionShort="A silver ornament ball for decorating the Christmas tree.";
+        model="ImportsFromTarkov\IFT_Items\Barter\NyballSilver\IFT_NyballSilver.p3d";
+        itemSize[]={1,1};
+        weight=50;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\NyballSilver\data\ift_item_barter_valuable_nyball_silver_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\NyballSilver\data\ift_item_barter_valuable_nyball_silver.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\NyballSilver\data\ift_item_barter_valuable_nyball_silver.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\NyballSilver\data\ift_item_barter_valuable_nyball_silver.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\NyballSilver\data\ift_item_barter_valuable_nyball_silver.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\NyballSilver\data\ift_item_barter_valuable_nyball_silver.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\NyballSilver\data\ift_item_barter_valuable_nyball_silver.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ChristmasTreeOrnamentViolet: Inventory_Base
+    {
+        scope=2;
+        displayName="Christmas tree ornament (Violet)";
+        descriptionShort="A violet ornament ball for decorating the Christmas tree.";
+        model="ImportsFromTarkov\IFT_Items\Barter\NyballViolet\IFT_NyballViolet.p3d";
+        itemSize[]={1,1};
+        weight=50;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\NyballViolet\data\ift_item_barter_valuable_nyball_violet_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\NyballViolet\data\ift_item_barter_valuable_nyball_violet.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\NyballViolet\data\ift_item_barter_valuable_nyball_violet.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\NyballViolet\data\ift_item_barter_valuable_nyball_violet.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\NyballViolet\data\ift_item_barter_valuable_nyball_violet.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\NyballViolet\data\ift_item_barter_valuable_nyball_violet.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\NyballViolet\data\ift_item_barter_valuable_nyball_violet.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GreenBatLithiumBattery: Inventory_Base
+    {
+        scope=2;
+        displayName="GreenBat lithium battery";
+        descriptionShort="3.7 volt battery with a nominal capacity of 3400 mAh. Used in lighting and engineering devices.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Greenbat\IFT_Greenbat.p3d";
+        itemSize[]={1,1};
+        weight=43;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Greenbat\data\ift_item_barter_energy_greenbat_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Greenbat\data\ift_item_barter_energy_greenbat.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Greenbat\data\ift_item_barter_energy_greenbat.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Greenbat\data\ift_item_barter_energy_greenbat.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Greenbat\data\ift_item_barter_energy_greenbat.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Greenbat\data\ift_item_barter_energy_greenbat.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Greenbat\data\ift_item_barter_energy_greenbat.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_CyclonRechargeableBattery: Inventory_Base
+    {
+        scope=2;
+        displayName="Cyclon rechargeable battery";
+        descriptionShort="A special rechargeable battery for industrial and military devices.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Cyclon\IFT_Cyclon.p3d";
+        itemSize[]={2,1};
+        weight=1700;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Cyclon\data\ift_item_barter_energy_cyclon_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Cyclon\data\ift_item_barter_energy_cyclon.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Cyclon\data\ift_item_barter_energy_cyclon.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Cyclon\data\ift_item_barter_energy_cyclon.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Cyclon\data\ift_item_barter_energy_cyclon.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Cyclon\data\ift_item_barter_energy_cyclon.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Cyclon\data\ift_item_barter_energy_cyclon.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Repellent: Inventory_Base
+    {
+        scope=2;
+        displayName="Repellent";
+        descriptionShort="An aerosol against mosquitoes, flies, and other small insects.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Repellent\IFT_Repellent.p3d";
+        itemSize[]={1,2};
+        weight=150;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Repellent\data\ift_item_barter_household_repellent_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Repellent\data\ift_item_barter_household_repellent.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Repellent\data\ift_item_barter_household_repellent.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Repellent\data\ift_item_barter_household_repellent.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Repellent\data\ift_item_barter_household_repellent.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Repellent\data\ift_item_barter_household_repellent.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Repellent\data\ift_item_barter_household_repellent.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SmokedChimneyDrainCleaner: Inventory_Base
+    {
+        scope=2;
+        displayName="Smoked Chimney drain cleaner";
+        descriptionShort="A solution of inorganic alkali, additionally containing active additives. Used for cleaning toilets, pipes and drains.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Pipecleaner\IFT_Pipecleaner.p3d";
+        itemSize[]={1,2};
+        weight=750;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Pipecleaner\data\ift_item_barter_household_pipecleaner_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Pipecleaner\data\ift_item_barter_household_pipecleaner.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Pipecleaner\data\ift_item_barter_household_pipecleaner.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Pipecleaner\data\ift_item_barter_household_pipecleaner.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Pipecleaner\data\ift_item_barter_household_pipecleaner.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Pipecleaner\data\ift_item_barter_household_pipecleaner.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Pipecleaner\data\ift_item_barter_household_pipecleaner.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PackOfChlorine: Inventory_Base
+    {
+        scope=2;
+        displayName="Pack of chlorine";
+        descriptionShort="Chlorine lime is a highly hazardous technical mixture of hypochlorite, chloride and calcium hydroxide. Widely used for bleaching and disinfection.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Chlorine\IFT_Chlorine.p3d";
+        itemSize[]={2,1};
+        weight=350;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chlorine\data\ift_item_barter_household_chlorine_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Chlorine\data\ift_item_barter_household_chlorine.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Chlorine\data\ift_item_barter_household_chlorine.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Chlorine\data\ift_item_barter_household_chlorine.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Chlorine\data\ift_item_barter_household_chlorine.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Chlorine\data\ift_item_barter_household_chlorine.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Chlorine\data\ift_item_barter_household_chlorine.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_TubeOfPoxeramColdWelding: Inventory_Base
+    {
+        scope=2;
+        displayName="Tube of Poxeram cold welding";
+        descriptionShort="An adhesive composition that has a high degree of plasticity. It consists of epoxy resin and is a two-component substance with metal dust.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Poxeram\IFT_Poxeram.p3d";
+        itemSize[]={1,1};
+        weight=20;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Poxeram\data\ift_item_barter_building_poxeram_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Poxeram\data\ift_item_barter_building_poxeram.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Poxeram\data\ift_item_barter_building_poxeram.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Poxeram\data\ift_item_barter_building_poxeram.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Poxeram\data\ift_item_barter_building_poxeram.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Poxeram\data\ift_item_barter_building_poxeram.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Poxeram\data\ift_item_barter_building_poxeram.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_HuntingMatches: Matchbox
+    {
+        scope=2;
+        displayName="Hunting matches";
+        descriptionShort="Special hunting matches that burn in the wind and in the water (yeah, for real!). Soviet heritage.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Huntermatches\IFT_Huntermatches.p3d";
+        itemSize[]={1,1};
+        weight=5;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches_2_co.paa","ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches_2.rvmat","ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches_2.rvmat","ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches_2.rvmat","ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches_2.rvmat","ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches_2.rvmat","ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches_2.rvmat","ImportsFromTarkov\IFT_Items\Barter\Huntermatches\data\ift_item_barter_flammable_huntermatches.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SurvLSurvivorLighter: PetrolLighter
+    {
+        scope=2;
+        displayName="SurvL Survivor Lighter";
+        descriptionShort="Water- and windproof lighter for survival in difficult conditions. Well, or just for lighting up a cig, you decide, brother.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Survlighter\IFT_Survlighter.p3d";
+        itemSize[]={1,1};
+        weight=60;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Survlighter\data\ift_item_barter_flammable_survlighter_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Survlighter\data\ift_item_barter_flammable_survlighter.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Survlighter\data\ift_item_barter_flammable_survlighter.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Survlighter\data\ift_item_barter_flammable_survlighter.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Survlighter\data\ift_item_barter_flammable_survlighter.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Survlighter\data\ift_item_barter_flammable_survlighter.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Survlighter\data\ift_item_barter_flammable_survlighter.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_CorduraPolyamideFabric: Inventory_Base
+    {
+        scope=2;
+        displayName="Cordura polyamide fabric";
+        descriptionShort="A polyamide fabric, in which due to the special structure of the thread (made from cut and twisted fibers) fourfold resistance to abrasion is achieved compared to plain nylon, also consisting of polyamide. Significantly superior to conventional fabric in tensile strength and abrasion resistance. Used for the manufacture of equipment for various purposes: bags, backpack modular pouches, waist and bag belts, cases for carrying weapons and so on.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ClothCordura\IFT_ClothCordura.p3d";
+        itemSize[]={2,1};
+        weight=110;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ClothCordura\data\ift_item_barter_other_cloth_cordura_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ClothCordura\data\ift_item_barter_other_cloth_cordura.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ClothCordura\data\ift_item_barter_other_cloth_cordura.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ClothCordura\data\ift_item_barter_other_cloth_cordura.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ClothCordura\data\ift_item_barter_other_cloth_cordura.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ClothCordura\data\ift_item_barter_other_cloth_cordura.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ClothCordura\data\ift_item_barter_other_cloth_cordura.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_FleeceFabric: Inventory_Base
+    {
+        scope=2;
+        displayName="Fleece fabric";
+        descriptionShort="An insulated lightweight water-repellent fabric for the production of various clothes, both military and civilian.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ClothFleece\IFT_ClothFleece.p3d";
+        itemSize[]={2,1};
+        weight=50;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ClothFleece\data\ift_item_barter_other_cloth_fleece_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ClothFleece\data\ift_item_barter_other_cloth_fleece.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ClothFleece\data\ift_item_barter_other_cloth_fleece.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ClothFleece\data\ift_item_barter_other_cloth_fleece.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ClothFleece\data\ift_item_barter_other_cloth_fleece.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ClothFleece\data\ift_item_barter_other_cloth_fleece.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ClothFleece\data\ift_item_barter_other_cloth_fleece.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_RipstopFabric: Inventory_Base
+    {
+        scope=2;
+        displayName="Ripstop fabric";
+        descriptionShort="Ripstop fabrics are woven fabrics, often made of nylon, using a special reinforcing technique that makes them resistant to tearing and ripping. Used for special and military cloth and gear production.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ClothRipstop\IFT_ClothRipstop.p3d";
+        itemSize[]={2,1};
+        weight=90;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ClothRipstop\data\ift_item_barter_other_cloth_ripstop_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ClothRipstop\data\ift_item_barter_other_cloth_ripstop.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ClothRipstop\data\ift_item_barter_other_cloth_ripstop.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ClothRipstop\data\ift_item_barter_other_cloth_ripstop.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ClothRipstop\data\ift_item_barter_other_cloth_ripstop.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ClothRipstop\data\ift_item_barter_other_cloth_ripstop.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ClothRipstop\data\ift_item_barter_other_cloth_ripstop.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_AramidFiberFabric: Inventory_Base
+    {
+        scope=2;
+        displayName="Aramid fiber fabric";
+        descriptionShort="Aramid fibers are a class of heat-resistant and strong synthetic fabric. They are used in aerospace and military applications, for ballistic-rated body armor fabric and ballistic composites, in bicycle tires, marine cordage, marine hull reinforcement, and as an asbestos substitute.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ClothAramid\IFT_ClothAramid.p3d";
+        itemSize[]={2,1};
+        weight=140;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ClothAramid\data\ift_item_barter_other_cloth_aramid_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ClothAramid\data\ift_item_barter_other_cloth_aramid.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ClothAramid\data\ift_item_barter_other_cloth_aramid.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ClothAramid\data\ift_item_barter_other_cloth_aramid.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ClothAramid\data\ift_item_barter_other_cloth_aramid.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ClothAramid\data\ift_item_barter_other_cloth_aramid.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ClothAramid\data\ift_item_barter_other_cloth_aramid.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_UZRGMGrenadeFuze: Inventory_Base
+    {
+        scope=2;
+        displayName="UZRGM grenade fuze";
+        descriptionShort="UZRGM (Universalny Zapal Ruchnoy Granaty Modernizirovanny - ""Universal Hand Grenade Fuze Modified"") - unlike UZRG, it contains a slow-burned pyrotechnic composition with high combustion stability and an azide detonator capsule in an aluminum sleeve inside the aluminum bushings. A vital component for the production of grenades.";
+        model="ImportsFromTarkov\IFT_Items\Barter\UzrgmFuse\IFT_UzrgmFuse.p3d";
+        itemSize[]={1,1};
+        weight=55;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\UzrgmFuse\data\ift_item_barter_other_uzrgm_fuse_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\UzrgmFuse\data\ift_item_barter_other_uzrgm_fuse.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\UzrgmFuse\data\ift_item_barter_other_uzrgm_fuse.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\UzrgmFuse\data\ift_item_barter_other_uzrgm_fuse.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\UzrgmFuse\data\ift_item_barter_other_uzrgm_fuse.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\UzrgmFuse\data\ift_item_barter_other_uzrgm_fuse.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\UzrgmFuse\data\ift_item_barter_other_uzrgm_fuse.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_RavenFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Raven figurine";
+        descriptionShort="A raven figurine made out of rare materials. The word ""Markstrom"" is engraved on the base.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Raven\IFT_Raven.p3d";
+        itemSize[]={1,2};
+        weight=420;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Raven\data\ift_item_barter_valuable_raven_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Raven\data\ift_item_barter_valuable_raven.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Raven\data\ift_item_barter_valuable_raven.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Raven\data\ift_item_barter_valuable_raven.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Raven\data\ift_item_barter_valuable_raven.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Raven\data\ift_item_barter_valuable_raven.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Raven\data\ift_item_barter_valuable_raven.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_CanOfDrLupoSCoffeeBeans: Inventory_Base
+    {
+        scope=2;
+        displayName="Can of Dr. Lupo's coffee beans";
+        descriptionShort="The famous Dr.Lupo's huge coffee beans. They are humongous! The roasting is as hardcore as possible, definitely will hit hard.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Lupo\IFT_Lupo.p3d";
+        itemSize[]={1,1};
+        weight=600;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo_co.paa","ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat","ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat","ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat","ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat","ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat","ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat","ImportsFromTarkov\IFT_Items\Barter\Lupo\data\ift_item_barter_other_lupo.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_VeritasGuitarPick: Inventory_Base
+    {
+        scope=2;
+        displayName="Veritas guitar pick";
+        descriptionShort="A high-quality 0.5mm thick guitar pick with the Veritas logo.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Mediator\IFT_Mediator.p3d";
+        itemSize[]={1,1};
+        weight=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Mediator\data\ift_item_barter_other_mediator_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Mediator\data\ift_item_barter_other_mediator.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Mediator\data\ift_item_barter_other_mediator.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Mediator\data\ift_item_barter_other_mediator.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Mediator\data\ift_item_barter_other_mediator.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Mediator\data\ift_item_barter_other_mediator.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Mediator\data\ift_item_barter_other_mediator.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_CanOfThermite: Inventory_Base
+    {
+        scope=2;
+        displayName="Can of thermite";
+        descriptionShort="Thermite-based incendiary mixtures are a mixture of aluminum powder and iron oxide. These compounds have a very high combustion temperature and are capable of burning without the presence of oxygen. Thermite has an extremely strong burning effect and is almost impossible to extinguish.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Thermite\IFT_Thermite.p3d";
+        itemSize[]={1,1};
+        weight=650;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Thermite\data\ift_item_barter_flammable_thermite_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Thermite\data\ift_item_barter_flammable_thermite.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Thermite\data\ift_item_barter_flammable_thermite.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Thermite\data\ift_item_barter_flammable_thermite.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Thermite\data\ift_item_barter_flammable_thermite.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Thermite\data\ift_item_barter_flammable_thermite.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Thermite\data\ift_item_barter_flammable_thermite.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_RatchetWrench: Wrench
+    {
+        scope=2;
+        displayName="Ratchet wrench";
+        descriptionShort="Ratchets are an indispensable tool that every locksmith and mechanic at a service station should have for car maintenance. Allows you to work in a confined space. Has the ability to quickly change working heads. A proper instrument!";
+        model="ImportsFromTarkov\IFT_Items\Barter\Ratchetwrench\IFT_Ratchetwrench.p3d";
+        itemSize[]={1,2};
+        weight=1200;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Ratchetwrench\data\ift_item_barter_tools_ratchetwrench_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Ratchetwrench\data\ift_item_barter_tools_ratchetwrench.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Ratchetwrench\data\ift_item_barter_tools_ratchetwrench.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Ratchetwrench\data\ift_item_barter_tools_ratchetwrench.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Ratchetwrench\data\ift_item_barter_tools_ratchetwrench.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Ratchetwrench\data\ift_item_barter_tools_ratchetwrench.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Ratchetwrench\data\ift_item_barter_tools_ratchetwrench.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_TP200TNTBrick: Inventory_Base
+    {
+        scope=2;
+        displayName="TP-200 TNT brick";
+        descriptionShort="TP-200 is intended for use as charges in the production of seismic surveys, intermediate detonators when initiating borehole explosive charges, crushing oversized items and performing special blasting operations.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Trotil\IFT_Trotil.p3d";
+        itemSize[]={1,1};
+        weight=200;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Trotil\data\ift_item_barter_flammable_trotil_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Trotil\data\ift_item_barter_flammable_trotil.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Trotil\data\ift_item_barter_flammable_trotil.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Trotil\data\ift_item_barter_flammable_trotil.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Trotil\data\ift_item_barter_flammable_trotil.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Trotil\data\ift_item_barter_flammable_trotil.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Trotil\data\ift_item_barter_flammable_trotil.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_T90MCommanderControlPanel: Inventory_Base
+    {
+        scope=2;
+        displayName="T-90M Commander Control Panel";
+        descriptionShort="A tank commander control panel for controlling tank artillery. Allows the control of T-90M main cannon.";
+        model="ImportsFromTarkov\IFT_Items\Barter\QuestCommanderControlPanelT90\IFT_QuestCommanderControlPanelT90.p3d";
+        itemSize[]={2,1};
+        weight=2000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\QuestCommanderControlPanelT90\data\ift_quest_commander_control_panel_t90_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\QuestCommanderControlPanelT90\data\ift_quest_commander_control_panel_t90.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\QuestCommanderControlPanelT90\data\ift_quest_commander_control_panel_t90.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\QuestCommanderControlPanelT90\data\ift_quest_commander_control_panel_t90.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\QuestCommanderControlPanelT90\data\ift_quest_commander_control_panel_t90.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\QuestCommanderControlPanelT90\data\ift_quest_commander_control_panel_t90.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\QuestCommanderControlPanelT90\data\ift_quest_commander_control_panel_t90.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LVNDMARKSRatPoison: Inventory_Base
+    {
+        scope=2;
+        displayName="LVNDMARK's rat poison";
+        descriptionShort="A special agent for the extermination of camper rats and small factory rodents. Contains the special CHAD formula.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Ratkiller\IFT_Ratkiller.p3d";
+        itemSize[]={1,2};
+        weight=400;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Ratkiller\data\ift_item_barter_ratkiller_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Ratkiller\data\ift_item_barter_ratkiller.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Ratkiller\data\ift_item_barter_ratkiller.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Ratkiller\data\ift_item_barter_ratkiller.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Ratkiller\data\ift_item_barter_ratkiller.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Ratkiller\data\ift_item_barter_ratkiller.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Ratkiller\data\ift_item_barter_ratkiller.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_MBTIntegratedNavigationSystem: Inventory_Base
+    {
+        scope=2;
+        displayName="MBT Integrated Navigation System";
+        descriptionShort="The central control block of the GALS-D3 navigational complex for T-72 and T-90 tanks.";
+        model="ImportsFromTarkov\IFT_Items\Barter\QuestGalsD3\IFT_QuestGalsD3.p3d";
+        itemSize[]={2,1};
+        weight=2000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\QuestGalsD3\data\ift_quest_gals_d3_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\QuestGalsD3\data\ift_quest_gals_d3.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\QuestGalsD3\data\ift_quest_gals_d3.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\QuestGalsD3\data\ift_quest_gals_d3.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\QuestGalsD3\data\ift_quest_gals_d3.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\QuestGalsD3\data\ift_quest_gals_d3.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\QuestGalsD3\data\ift_quest_gals_d3.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_MilitaryCorrugatedTube: Inventory_Base
+    {
+        scope=2;
+        displayName="Military corrugated tube";
+        descriptionShort="A military-issued corrugated tube for ventilation systems of military equipment or air purification systems.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Hosemilitary\IFT_Hosemilitary.p3d";
+        itemSize[]={1,1};
+        weight=400;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Hosemilitary\data\ift_item_barter_other_hosemilitary_materials_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Hosemilitary\data\ift_item_barter_other_hosemilitary_materials.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Hosemilitary\data\ift_item_barter_other_hosemilitary_materials.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Hosemilitary\data\ift_item_barter_other_hosemilitary_materials.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Hosemilitary\data\ift_item_barter_other_hosemilitary_materials.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Hosemilitary\data\ift_item_barter_other_hosemilitary_materials.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Hosemilitary\data\ift_item_barter_other_hosemilitary_materials.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PipeGripWrench: PipeWrench
+    {
+        scope=2;
+        displayName="Pipe grip wrench";
+        descriptionShort="The pipe grip wrench is designed to perform operations on assembly and disassembly of a core or guide set, changing worn bits, screwing/unscrewing casing pipes.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Advwrench\IFT_Advwrench.p3d";
+        itemSize[]={1,2};
+        weight=1500;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Advwrench\data\ift_item_barter_tools_advwrench_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Advwrench\data\ift_item_barter_tools_advwrench.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Advwrench\data\ift_item_barter_tools_advwrench.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Advwrench\data\ift_item_barter_tools_advwrench.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Advwrench\data\ift_item_barter_tools_advwrench.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Advwrench\data\ift_item_barter_tools_advwrench.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Advwrench\data\ift_item_barter_tools_advwrench.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_BulbexCableCutter: Inventory_Base
+    {
+        scope=2;
+        displayName="Bulbex cable cutter";
+        descriptionShort="A high-quality lever cable cutting tool. It is used for the installation and laying of cable routes and power lines.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Cablecutter\IFT_Cablecutter.p3d";
+        itemSize[]={1,2};
+        weight=550;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Cablecutter\data\ift_item_barter_tools_cablecutter_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Cablecutter\data\ift_item_barter_tools_cablecutter.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Cablecutter\data\ift_item_barter_tools_cablecutter.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Cablecutter\data\ift_item_barter_tools_cablecutter.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Cablecutter\data\ift_item_barter_tools_cablecutter.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Cablecutter\data\ift_item_barter_tools_cablecutter.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Cablecutter\data\ift_item_barter_tools_cablecutter.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_MetalSpareParts: Inventory_Base
+    {
+        scope=2;
+        displayName="Metal spare parts";
+        descriptionShort="A set of various metal technical parts, clamps and spacers. Extremely useful items for the repair of various mechanical devices and assemblies.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Metalparts\IFT_Metalparts.p3d";
+        itemSize[]={1,1};
+        weight=450;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Metalparts\data\ift_item_barter_building_metalparts_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Metalparts\data\ift_item_barter_building_metalparts.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Metalparts\data\ift_item_barter_building_metalparts.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Metalparts\data\ift_item_barter_building_metalparts.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Metalparts\data\ift_item_barter_building_metalparts.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Metalparts\data\ift_item_barter_building_metalparts.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Metalparts\data\ift_item_barter_building_metalparts.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SewingKit: SewingKit
+    {
+        scope=2;
+        displayName="Sewing kit";
+        descriptionShort="The simple ""Krasavchik"" sewing kit made to patch up clothes or create something new in the fashion world.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Sewing\IFT_Sewing.p3d";
+        itemSize[]={1,1};
+        weight=360;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Sewing\data\ift_item_barter_tools_sewing_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Sewing\data\ift_item_barter_tools_sewing.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Sewing\data\ift_item_barter_tools_sewing.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Sewing\data\ift_item_barter_tools_sewing.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Sewing\data\ift_item_barter_tools_sewing.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Sewing\data\ift_item_barter_tools_sewing.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Sewing\data\ift_item_barter_tools_sewing.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_BEARBuddyPlushToy: Inventory_Base
+    {
+        scope=2;
+        displayName="BEAR Buddy plush toy";
+        descriptionShort="The ""BEAR Buddy"" toy from a famous Tarkov resident - Annemunition. A very rare collectible!";
+        model="ImportsFromTarkov\IFT_Items\Barter\Teddyb\IFT_Teddyb.p3d";
+        itemSize[]={2,2};
+        weight=380;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Teddyb\data\ift_item_barter_other_teddyb_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Teddyb\data\ift_item_barter_other_teddyb.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Teddyb\data\ift_item_barter_other_teddyb.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Teddyb\data\ift_item_barter_other_teddyb.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Teddyb\data\ift_item_barter_other_teddyb.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Teddyb\data\ift_item_barter_other_teddyb.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Teddyb\data\ift_item_barter_other_teddyb.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_AxelParrotFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Axel parrot figurine";
+        descriptionShort="A figurine of Axel - the Lab Parrot.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Parrot\IFT_Parrot.p3d";
+        itemSize[]={1,2};
+        weight=330;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Parrot\data\ift_item_barter_valuable_parrot_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Parrot\data\ift_item_barter_valuable_parrot.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Parrot\data\ift_item_barter_valuable_parrot.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Parrot\data\ift_item_barter_valuable_parrot.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Parrot\data\ift_item_barter_valuable_parrot.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Parrot\data\ift_item_barter_valuable_parrot.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Parrot\data\ift_item_barter_valuable_parrot.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PressPassIssuedForNoiceGuy: Inventory_Base
+    {
+        scope=2;
+        displayName="Press pass (issued for NoiceGuy)";
+        descriptionShort="A press pass issued to the famous journalist and reporter of Tarkov - NoiceGuy.";
+        model="ImportsFromTarkov\IFT_Items\Barter\BageNg1\IFT_BageNg1.p3d";
+        itemSize[]={1,2};
+        weight=120;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\BageNg1\data\ift_item_barter_other_bage_ng_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\BageNg1\data\ift_item_barter_other_bage_ng.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\BageNg1\data\ift_item_barter_other_bage_ng.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\BageNg1\data\ift_item_barter_other_bage_ng.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\BageNg1\data\ift_item_barter_other_bage_ng.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\BageNg1\data\ift_item_barter_other_bage_ng.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\BageNg1\data\ift_item_barter_other_bage_ng.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_GoldenEgg: Inventory_Base
+    {
+        scope=2;
+        displayName="Golden egg";
+        descriptionShort="A golden egg with a ""Meyer"" engraving.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Egg\IFT_Egg.p3d";
+        itemSize[]={1,1};
+        weight=200;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Egg\data\ift_item_barter_valuable_egg_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Egg\data\ift_item_barter_valuable_egg.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Egg\data\ift_item_barter_valuable_egg.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Egg\data\ift_item_barter_valuable_egg.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Egg\data\ift_item_barter_valuable_egg.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Egg\data\ift_item_barter_valuable_egg.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Egg\data\ift_item_barter_valuable_egg.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_CanOfWhiteSalt: Inventory_Base
+    {
+        scope=2;
+        displayName="Can of white salt";
+        descriptionShort="Simple edible salt needed for cooking.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Salt\IFT_Salt.p3d";
+        itemSize[]={1,1};
+        weight=320;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Salt\data\ift_item_barter_household_salt_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Salt\data\ift_item_barter_household_salt.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Salt\data\ift_item_barter_household_salt.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Salt\data\ift_item_barter_household_salt.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Salt\data\ift_item_barter_household_salt.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Salt\data\ift_item_barter_household_salt.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Salt\data\ift_item_barter_household_salt.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_BottleOfOLOLOMultivitamins: VitaminBottle
+    {
+        scope=2;
+        displayName="Bottle of OLOLO Multivitamins";
+        descriptionShort="A bottle with multivitamins. A demanded item in conditions of reduced immunity.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Vitamins\IFT_Vitamins.p3d";
+        itemSize[]={1,1};
+        weight=200;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Vitamins\data\ift_item_barter_medical_vitamins_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Vitamins\data\ift_item_barter_medical_vitamins.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Vitamins\data\ift_item_barter_medical_vitamins.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Vitamins\data\ift_item_barter_medical_vitamins.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Vitamins\data\ift_item_barter_medical_vitamins.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Vitamins\data\ift_item_barter_medical_vitamins.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Vitamins\data\ift_item_barter_medical_vitamins.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Awl: Inventory_Base
+    {
+        scope=2;
+        displayName="Awl";
+        descriptionShort="An Awl. A necessary tool for making clothes.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Awl\IFT_Awl.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Awl\data\ift_item_barter_tools_awl_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Awl\data\ift_item_barter_tools_awl.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Awl\data\ift_item_barter_tools_awl.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Awl\data\ift_item_barter_tools_awl.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Awl\data\ift_item_barter_tools_awl.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Awl\data\ift_item_barter_tools_awl.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Awl\data\ift_item_barter_tools_awl.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SetOfFilesMaster: Inventory_Base
+    {
+        scope=2;
+        displayName="Set of files ""Master""";
+        descriptionShort="A set of various small files. An indispensable set for every Russian gunsmith to perform the dark magic ritual called ""Napiling"".";
+        model="ImportsFromTarkov\IFT_Items\Barter\Files\IFT_Files.p3d";
+        itemSize[]={2,2};
+        weight=450;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Files\data\ift_item_barter_tools_files_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Files\data\ift_item_barter_tools_files.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Files\data\ift_item_barter_tools_files.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Files\data\ift_item_barter_tools_files.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Files\data\ift_item_barter_tools_files.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Files\data\ift_item_barter_tools_files.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Files\data\ift_item_barter_tools_files.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PackOfArseniyBuckwheat: Inventory_Base
+    {
+        scope=2;
+        displayName="Pack of Arseniy buckwheat";
+        descriptionShort="There is nothing more valuable in a difficult time than buckwheat. Granular gold, food of the gods.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Grechka\IFT_Grechka.p3d";
+        itemSize[]={1,2};
+        weight=800;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Grechka\data\ift_item_barter_other_grechka_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Grechka\data\ift_item_barter_other_grechka.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Grechka\data\ift_item_barter_other_grechka.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Grechka\data\ift_item_barter_other_grechka.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Grechka\data\ift_item_barter_other_grechka.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Grechka\data\ift_item_barter_other_grechka.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Grechka\data\ift_item_barter_other_grechka.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_AquapepsWaterPurificationTablets: PurificationTablets
+    {
+        scope=2;
+        displayName="Aquapeps water purification tablets";
+        descriptionShort="These tablets are used to prepare drinking water potentially contaminated with pathogens.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Aquatabs\IFT_Aquatabs.p3d";
+        itemSize[]={1,1};
+        weight=1100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Aquatabs\data\ift_item_barter_medical_aquatabs_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Aquatabs\data\ift_item_barter_medical_aquatabs.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Aquatabs\data\ift_item_barter_medical_aquatabs.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Aquatabs\data\ift_item_barter_medical_aquatabs.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Aquatabs\data\ift_item_barter_medical_aquatabs.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Aquatabs\data\ift_item_barter_medical_aquatabs.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Aquatabs\data\ift_item_barter_medical_aquatabs.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_AGGuitarPick: Inventory_Base
+    {
+        scope=2;
+        displayName="AG guitar pick";
+        descriptionShort="A guitar pick with the letters ""AG"" engraved on it.";
+        model="ImportsFromTarkov\IFT_Items\Barter\MediatorAg\IFT_MediatorAg.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\MediatorAg\data\ift_item_barter_other_mediator_ag_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\MediatorAg\data\ift_item_barter_other_mediator_ag.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\MediatorAg\data\ift_item_barter_other_mediator_ag.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\MediatorAg\data\ift_item_barter_other_mediator_ag.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\MediatorAg\data\ift_item_barter_other_mediator_ag.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\MediatorAg\data\ift_item_barter_other_mediator_ag.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\MediatorAg\data\ift_item_barter_other_mediator_ag.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_FierceBlowSledgehammer: SledgeHammer
+    {
+        scope=2;
+        displayName="Fierce Blow sledgehammer";
+        descriptionShort="The ""Fierce Blow"" sledgehammer is used as a hit tool for dismantling various technical and building structures.";
+        model="ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\IFT_HultaforsDb5000.p3d";
+        itemSize[]={2,5};
+        weight=5500;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_co.paa","ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_lod_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000.rvmat","ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_lod.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000.rvmat","ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_lod.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000.rvmat","ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_lod.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000.rvmat","ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_lod.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000.rvmat","ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_lod.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000.rvmat","ImportsFromTarkov\IFT_Items\Barter\HultaforsDb5000\data\ift_item_barter_hultafors_db5000_lod.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_BEAROperativeFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="BEAR operative figurine";
+        descriptionShort="The Tarko collectible figure of a BEAR PMC fighter. This collectible image of a soldier with an MP-155 Ultima perfectly conveys the spirit and willingness of Bears to fight to the end.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\IFT_TarkoBear02.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_bear_02_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_bear_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_bear_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_bear_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_bear_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_bear_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_bear_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_USECOperativeFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="USEC operative figurine";
+        descriptionShort="The Tarko collectible figure of a USEC PMC fighter. This USEC operative is tough, deadly, and doesn't really speak much Russian.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoUsec02\IFT_TarkoUsec02.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoUsec02\data\ift_item_barter_tarko_usec_02_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoUsec02\data\ift_item_barter_tarko_usec_02.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoUsec02\data\ift_item_barter_tarko_usec_02.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoUsec02\data\ift_item_barter_tarko_usec_02.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoUsec02\data\ift_item_barter_tarko_usec_02.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoUsec02\data\ift_item_barter_tarko_usec_02.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoUsec02\data\ift_item_barter_tarko_usec_02.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_CultistFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Cultist figurine";
+        descriptionShort="The Tarko collectible figure of a local cultist. The craftsman has very meticulously portrayed these hooded unidentified individuals. Particular attention was paid to the unusual knife. Looks like the author had familiarized himself firsthand with the sharpness of its blade.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoSectary\IFT_TarkoSectary.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSectary\data\ift_item_barter_tarko_sectary_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSectary\data\ift_item_barter_tarko_sectary.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSectary\data\ift_item_barter_tarko_sectary.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSectary\data\ift_item_barter_tarko_sectary.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSectary\data\ift_item_barter_tarko_sectary.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSectary\data\ift_item_barter_tarko_sectary.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSectary\data\ift_item_barter_tarko_sectary.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PoliticianMutkevichFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Politician Mutkevich figurine";
+        descriptionShort="The Tarko collectible figure of a politician called Mutkevich. The unknown craftsman was impressed with how the former politician and current fighter of the Arena cleanup crew from is fighting for his life.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoScav01\IFT_TarkoScav01.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav01\data\ift_item_barter_tarko_scav_01_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav01\data\ift_item_barter_tarko_scav_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav01\data\ift_item_barter_tarko_scav_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav01\data\ift_item_barter_tarko_scav_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav01\data\ift_item_barter_tarko_scav_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav01\data\ift_item_barter_tarko_scav_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav01\data\ift_item_barter_tarko_scav_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ScavFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Scav figurine";
+        descriptionShort="The Tarko collectible figure of a Scav. The unknown craftsman decided to portray a regular representative of the Scavs on Streets of Tarkov. It is unclear what impressed the author more: the memorable hat or how diligently the Scav tried to aim.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoScav02\IFT_TarkoScav02.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav02\data\ift_item_barter_tarko_scav_02_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav02\data\ift_item_barter_tarko_scav_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav02\data\ift_item_barter_tarko_scav_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav02\data\ift_item_barter_tarko_scav_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav02\data\ift_item_barter_tarko_scav_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav02\data\ift_item_barter_tarko_scav_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav02\data\ift_item_barter_tarko_scav_02.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_RyzhyFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Ryzhy figurine";
+        descriptionShort="The Tarko collectible figure of a Scav called Ryzhy. Having heard of the adventures of the well-known in certain circles Ryzhy, the unknown craftsman created this figurine.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoScav03\IFT_TarkoScav03.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav03\data\ift_item_barter_tarko_scav_03_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoScav03\data\ift_item_barter_tarko_scav_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav03\data\ift_item_barter_tarko_scav_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav03\data\ift_item_barter_tarko_scav_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav03\data\ift_item_barter_tarko_scav_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav03\data\ift_item_barter_tarko_scav_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoScav03\data\ift_item_barter_tarko_scav_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DedMorozFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Ded Moroz figurine";
+        descriptionShort="The Tarko collectible figure of a Ded Moroz. This time, the craftsman portrayed a collective image of one of the Scavs who changes his clothes every Christmas and New Year and gives everyone in the city gifts that he managed to loot during the year. Traditionally, PMC fighters and Scavs do not attack this oddball.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoSanta\IFT_TarkoSanta.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSanta\data\ift_item_barter_tarko_santa_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSanta\data\ift_item_barter_tarko_santa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSanta\data\ift_item_barter_tarko_santa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSanta\data\ift_item_barter_tarko_santa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSanta\data\ift_item_barter_tarko_santa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSanta\data\ift_item_barter_tarko_santa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSanta\data\ift_item_barter_tarko_santa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_MrKermanSCatHologram: Inventory_Base
+    {
+        scope=2;
+        displayName="Mr Kerman's cat hologram";
+        descriptionShort="Greetings from Mr. Kerman.";
+        model="ImportsFromTarkov\IFT_Items\Barter\MrKerman\IFT_MrKerman.p3d";
+        itemSize[]={1,2};
+        weight=300;
+        hiddenSelections[]={"camo","camo2","camo3"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_co.paa","",""};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LegaMedal: Inventory_Base
+    {
+        scope=2;
+        displayName="Lega Medal";
+        descriptionShort="A medal with the Legendary Kill mark. An extremely rare reward for Arena gladiators, which can be earned by completing Ref's hardest challenges.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Legendarykill\IFT_Legendarykill.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Legendarykill\data\ift_item_barter_jewelry_legendarykill_matcap_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Legendarykill\data\ift_item_barter_jewelry_legendarykill_matcap.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Legendarykill\data\ift_item_barter_jewelry_legendarykill_matcap.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Legendarykill\data\ift_item_barter_jewelry_legendarykill_matcap.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Legendarykill\data\ift_item_barter_jewelry_legendarykill_matcap.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Legendarykill\data\ift_item_barter_jewelry_legendarykill_matcap.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Legendarykill\data\ift_item_barter_jewelry_legendarykill_matcap.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedEquipmentCrateRare: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked equipment crate (Rare)";
+        descriptionShort="A trophy for participating in Arena battles. It contains various equipment to help you survive and kill in the harsh world of Tarkov. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseCommon\IFT_ContainerTrackcaseCommon.p3d";
+        itemSize[]={4,4};
+        weight=10000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseCommon\data\ift_item_container_trackcase_common_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseCommon\data\ift_item_container_trackcase_common.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseCommon\data\ift_item_container_trackcase_common.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseCommon\data\ift_item_container_trackcase_common.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseCommon\data\ift_item_container_trackcase_common.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseCommon\data\ift_item_container_trackcase_common.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseCommon\data\ift_item_container_trackcase_common.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedWeaponCrateRare: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked weapon crate (Rare)";
+        descriptionShort="A trophy for participating in Arena battles. Contains ammunition, weapon mods, or even weapons if you're lucky. Everything you need to make your enemies respect you. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\IFT_ContainerWeaponcaseCommon.p3d";
+        itemSize[]={5,2};
+        weight=10000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseCommon\data\ift_item_container_weaponcase_common.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedSupplyCrateRare: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked supply crate (Rare)";
+        descriptionShort="A trophy for participating in Arena battles. Outside the border, the contents of this box can hardly be considered valuable. However, Tarkov has its own notions of value. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\IFT_ContainerJunkboxCommon.p3d";
+        itemSize[]={4,4};
+        weight=10000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxCommon\data\ift_item_container_junkbox_common.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DenFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Den figurine";
+        descriptionShort="A limited edition Tarko figurine of a BEAR PMC operator and Ryzhy's battle buddy. Despite all the hardships, his beard looks surprisingly neat.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoBear01\IFT_TarkoBear01.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear01\data\ift_item_barter_tarko_bear_01_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear01\data\ift_item_barter_tarko_bear_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear01\data\ift_item_barter_tarko_bear_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear01\data\ift_item_barter_tarko_bear_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear01\data\ift_item_barter_tarko_bear_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear01\data\ift_item_barter_tarko_bear_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear01\data\ift_item_barter_tarko_bear_01.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedValuablesCrateRare: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked valuables crate (Rare)";
+        descriptionShort="A trophy for participating in Arena battles. Unlike cash, barter will always be viable, and the contents of this box may be more valuable than a few packs of crunchy paper. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyCommon\IFT_ContainerMoneyCommon.p3d";
+        itemSize[]={3,2};
+        weight=4000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyCommon\data\ift_item_container_money_common_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyCommon\data\ift_item_container_money_common.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyCommon\data\ift_item_container_money_common.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyCommon\data\ift_item_container_money_common.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyCommon\data\ift_item_container_money_common.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyCommon\data\ift_item_container_money_common.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyCommon\data\ift_item_container_money_common.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ReshalaFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Reshala figurine";
+        descriptionShort="A limited edition Tarko figurine. A lover of expensive watches and golden handguns. Knows how to roundhouse kick. All bark and no bite.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoReshala\IFT_TarkoReshala.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoReshala\data\ift_item_barter_tarko_reshala_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoReshala\data\ift_item_barter_tarko_reshala.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoReshala\data\ift_item_barter_tarko_reshala.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoReshala\data\ift_item_barter_tarko_reshala.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoReshala\data\ift_item_barter_tarko_reshala.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoReshala\data\ift_item_barter_tarko_reshala.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoReshala\data\ift_item_barter_tarko_reshala.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_KillaFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Killa figurine";
+        descriptionShort="A limited edition Tarko figurine. Killa loves hardbass, three stripes and is waiting to meet you at the mall. Tarko's swaggiest figure, and whoever said otherwise, has been missing ever since. The figurine is rumored to be made of the same material as his helmet.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoKilla\IFT_TarkoKilla.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoKilla\data\ift_item_barter_tarko_killa_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoKilla\data\ift_item_barter_tarko_killa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoKilla\data\ift_item_barter_tarko_killa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoKilla\data\ift_item_barter_tarko_killa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoKilla\data\ift_item_barter_tarko_killa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoKilla\data\ift_item_barter_tarko_killa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoKilla\data\ift_item_barter_tarko_killa.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_TagillaFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Tagilla figurine";
+        descriptionShort="A limited edition Tarko figurine. As a child, Tagilla fell into a tub of protein. His welding mask protects him not only from bullets, but also from blood spatter. Many parts of the Polikhim factory are rumored to be forged with his hammer.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoTagilla\IFT_TarkoTagilla.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoTagilla\data\ift_item_barter_tarko_tagilla_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTagilla\data\ift_item_barter_tarko_tagilla.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTagilla\data\ift_item_barter_tarko_tagilla.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTagilla\data\ift_item_barter_tarko_tagilla.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTagilla\data\ift_item_barter_tarko_tagilla.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTagilla\data\ift_item_barter_tarko_tagilla.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTagilla\data\ift_item_barter_tarko_tagilla.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedEquipmentCrateEpic: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked equipment crate (Epic)";
+        descriptionShort="A trophy for participating in Arena battles. It contains various equipment to help you survive and kill in the harsh world of Tarkov. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseLegendary\IFT_ContainerTrackcaseLegendary.p3d";
+        itemSize[]={4,4};
+        weight=10000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseLegendary\data\ift_item_container_trackcase_legendary_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseLegendary\data\ift_item_container_trackcase_legendary.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseLegendary\data\ift_item_container_trackcase_legendary.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseLegendary\data\ift_item_container_trackcase_legendary.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseLegendary\data\ift_item_container_trackcase_legendary.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseLegendary\data\ift_item_container_trackcase_legendary.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseLegendary\data\ift_item_container_trackcase_legendary.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedEquipmentCrateBattlePass0: IFT_Barter_LockedEquipmentCrateEpic
+    {
+        scope=2;
+        displayName="Locked equipment crate (BattlePass 0)";
+        descriptionShort="A reward for progress in BattlePass Season 0. It contains various equipment to help you survive and kill in the harsh world of Tarkov. But first, you need to find a way to open this box.";
+        itemSize[]={4,4};
+        weight=10000;
+    };
+    class IFT_Barter_LockedWeaponCrateEpic: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked weapon crate (Epic)";
+        descriptionShort="A trophy for participating in Arena battles. Contains ammunition, weapon mods, or even weapons if you're lucky. Everything you need to make your enemies respect you. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseLegendary\IFT_ContainerWeaponcaseLegendary.p3d";
+        itemSize[]={5,2};
+        weight=10000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseLegendary\data\ift_item_container_weaponcase_legendary_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseLegendary\data\ift_item_container_weaponcase_legendary.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseLegendary\data\ift_item_container_weaponcase_legendary.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseLegendary\data\ift_item_container_weaponcase_legendary.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseLegendary\data\ift_item_container_weaponcase_legendary.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseLegendary\data\ift_item_container_weaponcase_legendary.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseLegendary\data\ift_item_container_weaponcase_legendary.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedSupplyCrateEpic: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked supply crate (Epic)";
+        descriptionShort="A trophy for participating in Arena battles. Outside the border, the contents of this box can hardly be considered valuable. However, Tarkov has its own notions of value. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxLegendary\IFT_ContainerJunkboxLegendary.p3d";
+        itemSize[]={4,4};
+        weight=10000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxLegendary\data\ift_item_container_junkbox_legendary_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxLegendary\data\ift_item_container_junkbox_legendary.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxLegendary\data\ift_item_container_junkbox_legendary.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxLegendary\data\ift_item_container_junkbox_legendary.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxLegendary\data\ift_item_container_junkbox_legendary.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxLegendary\data\ift_item_container_junkbox_legendary.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxLegendary\data\ift_item_container_junkbox_legendary.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedValuablesCrateEpic: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked valuables crate (Epic)";
+        descriptionShort="A trophy for participating in Arena battles. Unlike cash, barter will always be viable, and the contents of this box may be more valuable than a few packs of crunchy paper. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyLegendary\IFT_ContainerMoneyLegendary.p3d";
+        itemSize[]={3,2};
+        weight=4000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyLegendary\data\ift_item_container_money_legendary_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyLegendary\data\ift_item_container_money_legendary.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyLegendary\data\ift_item_container_money_legendary.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyLegendary\data\ift_item_container_money_legendary.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyLegendary\data\ift_item_container_money_legendary.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyLegendary\data\ift_item_container_money_legendary.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyLegendary\data\ift_item_container_money_legendary.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedEquipmentCrateCommon: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked equipment crate (Common)";
+        descriptionShort="A trophy for participating in Arena battles. It contains various equipment to help you survive and kill in the harsh world of Tarkov. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseRare\IFT_ContainerTrackcaseRare.p3d";
+        itemSize[]={4,4};
+        weight=10000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseRare\data\ift_item_container_trackcase_rare_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseRare\data\ift_item_container_trackcase_rare.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseRare\data\ift_item_container_trackcase_rare.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseRare\data\ift_item_container_trackcase_rare.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseRare\data\ift_item_container_trackcase_rare.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseRare\data\ift_item_container_trackcase_rare.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerTrackcaseRare\data\ift_item_container_trackcase_rare.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedWeaponCrateCommon: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked weapon crate (Common)";
+        descriptionShort="A trophy for participating in Arena battles. Contains ammunition, weapon mods, or even weapons if you're lucky. Everything you need to make your enemies respect you. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseRare\IFT_ContainerWeaponcaseRare.p3d";
+        itemSize[]={5,2};
+        weight=10000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseRare\data\ift_item_container_weaponcase_rare_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseRare\data\ift_item_container_weaponcase_rare.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseRare\data\ift_item_container_weaponcase_rare.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseRare\data\ift_item_container_weaponcase_rare.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseRare\data\ift_item_container_weaponcase_rare.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseRare\data\ift_item_container_weaponcase_rare.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseRare\data\ift_item_container_weaponcase_rare.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedSupplyCrateCommon: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked supply crate (Common)";
+        descriptionShort="A trophy for participating in Arena battles. Outside the border, the contents of this box can hardly be considered valuable. However, Tarkov has its own notions of value. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxRare\IFT_ContainerJunkboxRare.p3d";
+        itemSize[]={4,4};
+        weight=10000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxRare\data\ift_item_container_junkbox_rare_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxRare\data\ift_item_container_junkbox_rare.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxRare\data\ift_item_container_junkbox_rare.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxRare\data\ift_item_container_junkbox_rare.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxRare\data\ift_item_container_junkbox_rare.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxRare\data\ift_item_container_junkbox_rare.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxRare\data\ift_item_container_junkbox_rare.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_LockedValuablesCrateCommon: Inventory_Base
+    {
+        scope=2;
+        displayName="Locked valuables crate (Common)";
+        descriptionShort="A trophy for participating in Arena battles. Unlike cash, barter will always be viable, and the contents of this box may be more valuable than a few packs of crunchy paper. But first, you need to find a way to open this box.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyRare\IFT_ContainerMoneyRare.p3d";
+        itemSize[]={3,2};
+        weight=4000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyRare\data\ift_item_container_money_rare_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyRare\data\ift_item_container_money_rare.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyRare\data\ift_item_container_money_rare.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyRare\data\ift_item_container_money_rare.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyRare\data\ift_item_container_money_rare.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyRare\data\ift_item_container_money_rare.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerMoneyRare\data\ift_item_container_money_rare.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagBEAR_DogtagsBearEod: Inventory_Base
+    {
+        scope=2;
+        displayName="Dogtag BEAR";
+        descriptionShort="Army dogtags serve the purpose of quickly identifying the wounded and deceased in combat. This one belonged to a BEAR PMC operator that went through the Tarkov hell from the very beginning.";
+        model="ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\IFT_DogtagsBearEod.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagBEAR_DogtagsBearTue: Inventory_Base
+    {
+        scope=2;
+        displayName="Dogtag BEAR";
+        descriptionShort="Army dogtags serve the purpose of quickly identifying the wounded and deceased in combat. This one belonged to a BEAR PMC operator that remained loyal to his ideals.";
+        model="ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\IFT_DogtagsBearTue.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagUSEC_DogtagsUsecEod: Inventory_Base
+    {
+        scope=2;
+        displayName="Dogtag USEC";
+        descriptionShort="Army dogtags serve the purpose of quickly identifying the wounded and deceased in combat. This one belonged to a USEC PMC operator that went through the Tarkov hell from the very beginning.";
+        model="ImportsFromTarkov\IFT_Items\Barter\DogtagsUsecEod\IFT_DogtagsUsecEod.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearEod\data\ift_item_barter_dogtags_bear_eod.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagUSEC_DogtagsUsecTue: Inventory_Base
+    {
+        scope=2;
+        displayName="Dogtag USEC";
+        descriptionShort="Army dogtags serve the purpose of quickly identifying the wounded and deceased in combat. This one belonged to a USEC PMC operator that remained loyal to his ideals.";
+        model="ImportsFromTarkov\IFT_Items\Barter\DogtagsUsecTue\IFT_DogtagsUsecTue.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsBearTue\data\ift_item_barter_dogtags_bear_tue.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ChemicalSample: Inventory_Base
+    {
+        scope=2;
+        displayName="Chemical sample";
+        descriptionShort="There's no telling what was in the tank container. It looks nasty, and smells even worse. TerraGroup must have used these tanks to store precursors for their research.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Chimicalsample\IFT_Chimicalsample.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Chimicalsample\data\ift_item_quest_chimicalsample_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Chimicalsample\data\ift_item_quest_chimicalsample.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Chimicalsample\data\ift_item_quest_chimicalsample.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Chimicalsample\data\ift_item_quest_chimicalsample.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Chimicalsample\data\ift_item_quest_chimicalsample.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Chimicalsample\data\ift_item_quest_chimicalsample.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Chimicalsample\data\ift_item_quest_chimicalsample.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_TamatthiKunaiKnifeReplica: Inventory_Base
+    {
+        scope=2;
+        displayName="Tamatthi kunai knife replica";
+        descriptionShort="A replica of the Tamatthi ninja knife.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Kunai\IFT_Kunai.p3d";
+        itemSize[]={1,2};
+        weight=438;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Kunai\data\ift_item_barter_valuable_kunai_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Kunai\data\ift_item_barter_valuable_kunai.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Kunai\data\ift_item_barter_valuable_kunai.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Kunai\data\ift_item_barter_valuable_kunai.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Kunai\data\ift_item_barter_valuable_kunai.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Kunai\data\ift_item_barter_valuable_kunai.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Kunai\data\ift_item_barter_valuable_kunai.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_ViibiinSneaker: Inventory_Base
+    {
+        scope=2;
+        displayName="Viibiin sneaker";
+        descriptionShort="A single Viibiin brand sneaker. Wonder where the other one is.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Sneaker\IFT_Sneaker.p3d";
+        itemSize[]={2,1};
+        weight=420;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Sneaker\data\ift_item_barter_valuable_sneaker_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Sneaker\data\ift_item_barter_valuable_sneaker.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Sneaker\data\ift_item_barter_valuable_sneaker.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Sneaker\data\ift_item_barter_valuable_sneaker.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Sneaker\data\ift_item_barter_valuable_sneaker.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Sneaker\data\ift_item_barter_valuable_sneaker.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Sneaker\data\ift_item_barter_valuable_sneaker.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_InseqGasPipeWrench: PipeWrench
+    {
+        scope=2;
+        displayName="Inseq gas pipe wrench";
+        descriptionShort="An Inseq brand adjustable wrench in a cerulean blue color, reminiscent of the cold depths of the Siberian sky. Combines reliability with functional simplicity.";
+        model="ImportsFromTarkov\IFT_Items\Barter\PlumberWrench\IFT_PlumberWrench.p3d";
+        itemSize[]={1,2};
+        weight=533;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\PlumberWrench\data\ift_item_barter_rools_plumber_wrench_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\PlumberWrench\data\ift_item_barter_rools_plumber_wrench.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\PlumberWrench\data\ift_item_barter_rools_plumber_wrench.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\PlumberWrench\data\ift_item_barter_rools_plumber_wrench.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\PlumberWrench\data\ift_item_barter_rools_plumber_wrench.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\PlumberWrench\data\ift_item_barter_rools_plumber_wrench.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\PlumberWrench\data\ift_item_barter_rools_plumber_wrench.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_RadarStationSpareParts: Inventory_Base
+    {
+        scope=2;
+        displayName="Radar station spare parts";
+        descriptionShort="Some spare parts for radar stations. Probably not useful unless you're an advanced radar specialist PMC. Which you probably aren't.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ContainerParls\IFT_ContainerParls.p3d";
+        itemSize[]={3,3};
+        weight=8000;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerParls\data\ift_item_barter_container_parls_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerParls\data\ift_item_barter_container_parls.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerParls\data\ift_item_barter_container_parls.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ContainerParls\data\ift_item_barter_container_parls.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ContainerParls\data\ift_item_barter_container_parls.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ContainerParls\data\ift_item_barter_container_parls.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ContainerParls\data\ift_item_barter_container_parls.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_KOSAUAVElectronicJammingDevice: Inventory_Base
+    {
+        scope=2;
+        displayName="KOSA UAV electronic jamming device";
+        descriptionShort="The device is designed to suppress UAV guidance systems. Helps to reliably protect any facility from airborne attacks.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Countermeasure\IFT_Countermeasure.p3d";
+        itemSize[]={3,2};
+        weight=3000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Countermeasure\data\ift_item_barter_electr_countermeasure_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Countermeasure\data\ift_item_barter_electr_countermeasure.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Countermeasure\data\ift_item_barter_electr_countermeasure.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Countermeasure\data\ift_item_barter_electr_countermeasure.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Countermeasure\data\ift_item_barter_electr_countermeasure.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Countermeasure\data\ift_item_barter_electr_countermeasure.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Countermeasure\data\ift_item_barter_electr_countermeasure.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_KOSAUAVElectronicJammingDevice_Countermeasure: IFT_Barter_KOSAUAVElectronicJammingDevice
+    {
+        scope=2;
+        displayName="KOSA UAV electronic jamming device";
+        descriptionShort="The device is designed to suppress UAV guidance systems. Helps to reliably protect any facility from airborne attacks.";
+        itemSize[]={3,2};
+        weight=3000;
+    };
+    class IFT_Barter_KOSAUAVElectronicJammingDevice_Countermeasure2: IFT_Barter_KOSAUAVElectronicJammingDevice
+    {
+        scope=2;
+        displayName="KOSA UAV electronic jamming device";
+        descriptionShort="The device is designed to suppress UAV guidance systems. Helps to reliably protect any facility from airborne attacks.";
+        itemSize[]={3,2};
+        weight=3000;
+    };
+    class IFT_Barter_GARYZONTPortableElectronicWarfareDevice: Inventory_Base
+    {
+        scope=2;
+        displayName="GARY ZONT portable electronic warfare device";
+        descriptionShort="The device suppresses satellite navigation system signals within a several kilometers radius. Sometimes these “umbrellas” can be more important than good body armor.";
+        model="ImportsFromTarkov\IFT_Items\Barter\GaryZont\IFT_GaryZont.p3d";
+        itemSize[]={1,2};
+        weight=800;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\GaryZont\data\ift_item_barter_electr_gary_zont_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\GaryZont\data\ift_item_barter_electr_gary_zont.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\GaryZont\data\ift_item_barter_electr_gary_zont.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\GaryZont\data\ift_item_barter_electr_gary_zont.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\GaryZont\data\ift_item_barter_electr_gary_zont.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\GaryZont\data\ift_item_barter_electr_gary_zont.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\GaryZont\data\ift_item_barter_electr_gary_zont.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_JarOfPickles: Inventory_Base
+    {
+        scope=2;
+        displayName="Jar of pickles";
+        descriptionShort="The jar has been sealed either a few months or a few years ago. There's hardly anyone left in the city who would waste time making fresh pickles.";
+        model="ImportsFromTarkov\IFT_Items\Barter\Cucumbers\IFT_Cucumbers.p3d";
+        itemSize[]={1,2};
+        weight=2000;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Cucumbers\data\ift_item_barter_cucumbers_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Cucumbers\data\ift_item_barter_cucumbers.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Cucumbers\data\ift_item_barter_cucumbers.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Cucumbers\data\ift_item_barter_cucumbers.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Cucumbers\data\ift_item_barter_cucumbers.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Cucumbers\data\ift_item_barter_cucumbers.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Cucumbers\data\ift_item_barter_cucumbers.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_OlivierSaladBox: Inventory_Base
+    {
+        scope=2;
+        displayName="Olivier salad box";
+        descriptionShort="Even during a military conflict, experienced warriors strive to celebrate the holiday. Olivier salad is the mainstay of the New Year's Eve table.";
+        model="ImportsFromTarkov\IFT_Items\Barter\SaladBox\IFT_SaladBox.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\SaladBox\data\ift_item_barter_other_salad_box_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\SaladBox\data\ift_item_barter_other_salad_box.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\SaladBox\data\ift_item_barter_other_salad_box.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\SaladBox\data\ift_item_barter_other_salad_box.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\SaladBox\data\ift_item_barter_other_salad_box.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\SaladBox\data\ift_item_barter_other_salad_box.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\SaladBox\data\ift_item_barter_other_salad_box.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_Special40DegreeFuel: Inventory_Base
+    {
+        scope=2;
+        displayName="Special 40-degree fuel";
+        descriptionShort="Even gasoline can fail in extreme cold. That is why you have to use something stronger outdoors.";
+        model="ImportsFromTarkov\IFT_Items\Barter\ChristmasFuel\IFT_ChristmasFuel.p3d";
+        itemSize[]={2,2};
+        weight=1500;
+        itemBehaviour=2;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ChristmasFuel\data\ift_item_barter_flam_christmas_fuel_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ChristmasFuel\data\ift_item_barter_flam_christmas_fuel.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\ChristmasFuel\data\ift_item_barter_flam_christmas_fuel.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\ChristmasFuel\data\ift_item_barter_flam_christmas_fuel.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\ChristmasFuel\data\ift_item_barter_flam_christmas_fuel.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\ChristmasFuel\data\ift_item_barter_flam_christmas_fuel.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\ChristmasFuel\data\ift_item_barter_flam_christmas_fuel.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_SHYSHKAChristmasTreeLifeExtender: Inventory_Base
+    {
+        scope=2;
+        displayName="SHYSHKA Christmas tree life extender";
+        descriptionShort="A special product designed for preserving the cut Christmas trees.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TreeLifeExtender\IFT_TreeLifeExtender.p3d";
+        itemSize[]={1,2};
+        weight=300;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TreeLifeExtender\data\ift_item_barter_household_tree_life_extender_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TreeLifeExtender\data\ift_item_barter_household_tree_life_extender.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TreeLifeExtender\data\ift_item_barter_household_tree_life_extender.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TreeLifeExtender\data\ift_item_barter_household_tree_life_extender.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TreeLifeExtender\data\ift_item_barter_household_tree_life_extender.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TreeLifeExtender\data\ift_item_barter_household_tree_life_extender.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TreeLifeExtender\data\ift_item_barter_household_tree_life_extender.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagBEAR_DogtagsPrestige01: Inventory_Base
+    {
+        scope=2;
+        displayName="Dogtag BEAR";
+        descriptionShort="A special army dogtag with rubber sides serving the purpose of quickly identifying the wounded and deceased in combat. An indicator of the PMC operative's status.";
+        model="ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige01\IFT_DogtagsPrestige01.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige01\data\ift_item_barter_dogtags_prestige_01_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige01\data\ift_item_barter_dogtags_prestige_01.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige01\data\ift_item_barter_dogtags_prestige_01.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige01\data\ift_item_barter_dogtags_prestige_01.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige01\data\ift_item_barter_dogtags_prestige_01.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige01\data\ift_item_barter_dogtags_prestige_01.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige01\data\ift_item_barter_dogtags_prestige_01.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagUSEC_DogtagsPrestige01: IFT_Barter_DogtagBEAR_DogtagsPrestige01
+    {
+        scope=2;
+        displayName="Dogtag USEC";
+        descriptionShort="A special army dogtag with rubber sides serving the purpose of quickly identifying the wounded and deceased in combat. An indicator of the PMC operative's status.";
+        itemSize[]={1,1};
+        weight=10;
+    };
+    class IFT_Barter_DogtagBEAR_DogtagsPrestige02: Inventory_Base
+    {
+        scope=2;
+        displayName="Dogtag BEAR";
+        descriptionShort="A special stainless steel army dogtag serving the purpose of quickly identifying the wounded and deceased in combat. Available only to the most experienced PMC operatives.";
+        model="ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige02\IFT_DogtagsPrestige02.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige02\data\ift_item_barter_dogtags_prestige_02_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige02\data\ift_item_barter_dogtags_prestige_02.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige02\data\ift_item_barter_dogtags_prestige_02.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige02\data\ift_item_barter_dogtags_prestige_02.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige02\data\ift_item_barter_dogtags_prestige_02.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige02\data\ift_item_barter_dogtags_prestige_02.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige02\data\ift_item_barter_dogtags_prestige_02.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagUSEC_DogtagsPrestige02: IFT_Barter_DogtagBEAR_DogtagsPrestige02
+    {
+        scope=2;
+        displayName="Dogtag USEC";
+        descriptionShort="A special stainless steel army dogtag serving the purpose of quickly identifying the wounded and deceased in combat. Available only to the most experienced PMC operatives.";
+        itemSize[]={1,1};
+        weight=10;
+    };
+    class IFT_Barter_ContainerWithSuspiciousSubstance: Inventory_Base
+    {
+        scope=2;
+        displayName="Container with suspicious substance";
+        descriptionShort="A chemical container with a thick, murky liquid inside. Only a lunatic like Sanitar would want to study something like this.";
+        model="ImportsFromTarkov\IFT_Items\Barter\EventLabyrinthChemContainer\IFT_EventLabyrinthChemContainer.p3d";
+        itemSize[]={1,1};
+        weight=100;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\EventLabyrinthChemContainer\data\ift_item_quest_event_labyrinth_chem_container_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\EventLabyrinthChemContainer\data\ift_item_quest_event_labyrinth_chem_container.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\EventLabyrinthChemContainer\data\ift_item_quest_event_labyrinth_chem_container.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\EventLabyrinthChemContainer\data\ift_item_quest_event_labyrinth_chem_container.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\EventLabyrinthChemContainer\data\ift_item_quest_event_labyrinth_chem_container.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\EventLabyrinthChemContainer\data\ift_item_quest_event_labyrinth_chem_container.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\EventLabyrinthChemContainer\data\ift_item_quest_event_labyrinth_chem_container.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_NailheadFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Nailhead figurine";
+        descriptionShort="A limited edition Tarko figurine. What's more strange: the pale skin or the nails stuck in his head? It looks like this poor guy has experienced the full spectrum of human pain.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\IFT_TarkoSpikeMask.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_spike_mask_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_stand_02_spike_mask_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_spike_mask.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_stand_02_spike_mask.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_spike_mask.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_stand_02_spike_mask.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_spike_mask.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_stand_02_spike_mask.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_spike_mask.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_stand_02_spike_mask.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_spike_mask.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_stand_02_spike_mask.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_spike_mask.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoSpikeMask\data\ift_item_barter_tarko_stand_02_spike_mask.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PetyaCrookerFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Petya Crooker figurine";
+        descriptionShort="A limited edition Tarko figurine. A creepy dude with a disfigured face and blades on his arm. Doing Obdolbos would give you nightmares.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\IFT_TarkoDreamKiller.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_dream_killer_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_stand_02_dream_killer_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_dream_killer.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_stand_02_dream_killer.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_dream_killer.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_stand_02_dream_killer.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_dream_killer.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_stand_02_dream_killer.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_dream_killer.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_stand_02_dream_killer.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_dream_killer.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_stand_02_dream_killer.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_dream_killer.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoDreamKiller\data\ift_item_barter_tarko_stand_02_dream_killer.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_CountBloodsuckerFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Count Bloodsucker figurine";
+        descriptionShort="A limited edition Tarko figurine. Count Bloodsucker wouldn't have lasted more than a couple days in Tarkov. Sucking blood is cool and all, but does it work against flashbangs and .308?";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\IFT_TarkoBloodLord.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_blood_lord_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_stand_02_blood_lord_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_blood_lord.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_stand_02_blood_lord.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_blood_lord.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_stand_02_blood_lord.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_blood_lord.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_stand_02_blood_lord.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_blood_lord.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_stand_02_blood_lord.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_blood_lord.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_stand_02_blood_lord.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_blood_lord.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBloodLord\data\ift_item_barter_tarko_stand_02_blood_lord.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_XenoalienFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Xenoalien figurine";
+        descriptionShort="A limited edition Tarko figurine. Looks like a monster with a disproportionately elongated head and a double mouth. Totally ""Alien"" (good one) to the Tarko universe.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\IFT_TarkoAlienBeast.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_alien_beast_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_stand_02_alien_beast_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_alien_beast.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_stand_02_alien_beast.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_alien_beast.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_stand_02_alien_beast.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_alien_beast.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_stand_02_alien_beast.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_alien_beast.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_stand_02_alien_beast.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_alien_beast.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_stand_02_alien_beast.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_alien_beast.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoAlienBeast\data\ift_item_barter_tarko_stand_02_alien_beast.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_PointyGuyFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="Pointy guy figurine";
+        descriptionShort="A limited edition Tarko figurine. This funny little character is wearing something like a pyramid on his head. A character like this could only exist in a fictional world, along with zombies and other monsters.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\IFT_TarkoTriangleFace.p3d";
+        itemSize[]={1,2};
+        weight=200;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_stand_02_triangle_face_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_triangle_face_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_stand_02_triangle_face.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_triangle_face.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_stand_02_triangle_face.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_triangle_face.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_stand_02_triangle_face.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_triangle_face.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_stand_02_triangle_face.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_triangle_face.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_stand_02_triangle_face.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_triangle_face.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_stand_02_triangle_face.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoTriangleFace\data\ift_item_barter_tarko_triangle_face.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_TagillaSWeldingMaskZABEYReplica: Inventory_Base
+    {
+        scope=2;
+        displayName="Tagilla's welding mask ""ZABEY"" (Replica)";
+        descriptionShort="Judging by this mask, the Labyrinth had severely affected Tagilla's mental state, making him even more unhinged and bloodthirsty. Who thought he could be any more crazy? It seems that this is merely a replica and cannot be worn. The mask was probably created as a souvenir, intended to remind survivors of their encounter with a ruthless killer.";
+        model="ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\IFT_EquipmentFacecoverWeldingMinotaur.p3d";
+        itemSize[]={2,2};
+        weight=1000;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur_co.paa","ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur_glass_ca.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur.rvmat","ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur_glass.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur.rvmat","ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur_glass.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur.rvmat","ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur_glass.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur.rvmat","ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur_glass.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur.rvmat","ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur_glass.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur.rvmat","ImportsFromTarkov\IFT_Items\Barter\EquipmentFacecoverWeldingMinotaur\data\ift_facecover_welding_minotaur_glass.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagUSEC_DogtagsPrestige03: Inventory_Base
+    {
+        scope=2;
+        displayName="Dogtag USEC";
+        descriptionShort="A special stainless steel army dogtag serving the purpose of quickly identifying the wounded and deceased in combat. It has an unusual golden tint to it.";
+        model="ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige03\IFT_DogtagsPrestige03.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige03\data\ift_item_barter_dogtags_prestige_03_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige03\data\ift_item_barter_dogtags_prestige_03.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige03\data\ift_item_barter_dogtags_prestige_03.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige03\data\ift_item_barter_dogtags_prestige_03.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige03\data\ift_item_barter_dogtags_prestige_03.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige03\data\ift_item_barter_dogtags_prestige_03.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige03\data\ift_item_barter_dogtags_prestige_03.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagBEAR_DogtagsPrestige03: IFT_Barter_DogtagUSEC_DogtagsPrestige03
+    {
+        scope=2;
+        displayName="Dogtag BEAR";
+        descriptionShort="A special stainless steel army dogtag serving the purpose of quickly identifying the wounded and deceased in combat. It has an unusual golden tint to it.";
+        itemSize[]={1,1};
+        weight=10;
+    };
+    class IFT_Barter_DogtagUSEC_DogtagsPrestige04: Inventory_Base
+    {
+        scope=2;
+        displayName="Dogtag USEC";
+        descriptionShort="A special stainless steel army dogtag serving the purpose of quickly identifying the wounded and deceased in combat. Not every PMC can get one of these.";
+        model="ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige04\IFT_DogtagsPrestige04.p3d";
+        itemSize[]={1,1};
+        weight=10;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige04\data\ift_item_barter_dogtags_prestige_04_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige04\data\ift_item_barter_dogtags_prestige_04.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige04\data\ift_item_barter_dogtags_prestige_04.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige04\data\ift_item_barter_dogtags_prestige_04.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige04\data\ift_item_barter_dogtags_prestige_04.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige04\data\ift_item_barter_dogtags_prestige_04.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\DogtagsPrestige04\data\ift_item_barter_dogtags_prestige_04.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Barter_DogtagBEAR_DogtagsPrestige04: IFT_Barter_DogtagUSEC_DogtagsPrestige04
+    {
+        scope=2;
+        displayName="Dogtag BEAR";
+        descriptionShort="A special stainless steel army dogtag serving the purpose of quickly identifying the wounded and deceased in combat. Not every PMC can get one of these.";
+        itemSize[]={1,1};
+        weight=10;
+    };
+    class IFT_Barter_PMCOriginsFigurine: Inventory_Base
+    {
+        scope=2;
+        displayName="PMC Origins figurine";
+        descriptionShort="This Tarko figurine depicts a very green PMC just setting foot in the city. There must be two more like this one out there somewhere.";
+        model="ImportsFromTarkov\IFT_Items\Barter\TarkoPrestige03\IFT_TarkoPrestige03.p3d";
+        itemSize[]={1,2};
+        weight=300;
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoPrestige03\data\ift_item_barter_tarko_prestige_03_co.paa","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\TarkoPrestige03\data\ift_item_barter_tarko_prestige_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoPrestige03\data\ift_item_barter_tarko_prestige_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\TarkoPrestige03\data\ift_item_barter_tarko_prestige_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\TarkoPrestige03\data\ift_item_barter_tarko_prestige_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\TarkoPrestige03\data\ift_item_barter_tarko_prestige_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\TarkoPrestige03\data\ift_item_barter_tarko_prestige_03.rvmat","ImportsFromTarkov\IFT_Items\Barter\TarkoBear02\data\ift_item_barter_tarko_stand.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    // ---- end IFT loot port ----
 };
