@@ -230,7 +230,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Melee_MillerM2: Sword
+    class IFT_Melee_MillerM2: Machete
     {
         scope=2;
         displayName="Miller Bros. Blades M-2 Tactical Sword";
@@ -238,7 +238,6 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Melee\MillerM2\IFT_MillerM2.p3d";
         itemSize[]={1,3};
         weight=1300;
-        itemBehaviour=2;
         hiddenSelections[]={"camo","camo2"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Melee\MillerM2\data\ift_weapon_miller_bros_m_2_lod0_co.paa","ImportsFromTarkov\IFT_Items\Melee\MillerM2\data\ift_weapon_miller_bros_m_2_lod1_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Melee\MillerM2\data\ift_weapon_miller_bros_m_2_lod0.rvmat","ImportsFromTarkov\IFT_Items\Melee\MillerM2\data\ift_weapon_miller_bros_m_2_lod1.rvmat"};
@@ -652,7 +651,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Melee_MillerM2Brown: Sword
+    class IFT_Melee_MillerM2Brown: Machete
     {
         scope=2;
         displayName="Miller Bros. Blades M-2 Tactical Sword (Brown)";
@@ -660,7 +659,6 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Melee\MillerM2Brown\IFT_MillerM2Brown.p3d";
         itemSize[]={1,3};
         weight=1300;
-        itemBehaviour=2;
         hiddenSelections[]={"camo","camo2"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Melee\MillerM2Brown\data\ift_weapon_miller_bros_m_2_brown_lod0_co.paa","ImportsFromTarkov\IFT_Items\Melee\MillerM2Brown\data\ift_weapon_miller_bros_m_2_brown_lod1_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Melee\MillerM2Brown\data\ift_weapon_miller_bros_m_2_brown_lod0.rvmat","ImportsFromTarkov\IFT_Items\Melee\MillerM2Brown\data\ift_weapon_miller_bros_m_2_brown_lod1.rvmat"};

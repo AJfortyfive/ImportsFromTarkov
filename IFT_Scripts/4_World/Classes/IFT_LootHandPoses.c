@@ -553,6 +553,8 @@ modded class ModItemRegisterCallbacks
 		pType.AddItemInHandsProfileIK("IFT_Melee_KibaTomahawk", "dz/anims/workspaces/player/player_main/weapons/player_main_1h_hatchet.asi", pBehavior, "dz/anims/anm/player/ik/gear/Hatchet.anm"); // Hatchet grip
 		pType.AddItemInHandsProfileIK("IFT_Melee_M48Kukri", "dz/anims/workspaces/player/player_main/weapons/player_main_1h_pipe.asi", pBehavior, "dz/anims/anm/player/ik/gear/machete.anm"); // Machete grip
 		pType.AddItemInHandsProfileIK("IFT_Melee_MPL50", "dz/anims/workspaces/player/player_main/props/player_main_1h_handshovel.asi", pBehavior, "dz/anims/anm/player/ik/gear/CSLA_Field_Shovel.anm"); // FieldShovel grip
+		pType.AddItemInHandsProfileIK("IFT_Melee_MillerM2", "dz/anims/workspaces/player/player_main/weapons/player_main_1h_pipe.asi", pBehavior, "dz/anims/anm/player/ik/gear/machete.anm"); // Machete grip
+		pType.AddItemInHandsProfileIK("IFT_Melee_MillerM2Brown", "dz/anims/workspaces/player/player_main/weapons/player_main_1h_pipe.asi", pBehavior, "dz/anims/anm/player/ik/gear/machete.anm"); // Machete grip
 		pType.AddItemInHandsProfileIK("IFT_Melee_PRTaran", "dz/anims/workspaces/player/player_main/weapons/player_main_1h_pipe.asi", pBehavior, "dz/anims/anm/player/ik/gear/TelescopicBaton.anm"); // PoliceBaton grip
 		pType.AddItemInHandsProfileIK("IFT_Melee_RedRebel", "dz/anims/workspaces/player/player_main/weapons/player_main_1h_hatchet.asi", pBehavior, "dz/anims/anm/player/ik/gear/Hatchet.anm"); // Hatchet grip
 		pType.AddItemInHandsProfileIK("IFT_Melee_SP8Machete", "dz/anims/workspaces/player/player_main/weapons/player_main_1h_pipe.asi", pBehavior, "dz/anims/anm/player/ik/gear/machete.anm"); // Machete grip
@@ -856,8 +858,6 @@ modded class ModItemRegisterCallbacks
 		pType.AddItemInHandsProfileIK("IFT_Household_FP100Filter", "dz/anims/workspaces/player/player_main/player_main_2h.asi", pBehavior, "dz/anims/anm/player/ik/two_handed/BatteryCar.anm"); // CarBattery grip
 		pType.AddItemInHandsProfileIK("IFT_MedSup_Defibrillator", "dz/anims/workspaces/player/player_main/weapons/player_main_2h_extinguisher.asi", pBehavior, "dz/anims/anm/player/ik/two_handed/defibrillator.anm"); // Defibrillator grip
 		pType.AddItemInHandsProfileIK("IFT_Melee_ChainedLabrys", "dz/anims/workspaces/player/player_main/weapons/player_main_2h_fireaxe.asi", pBehavior, "dz/anims/anm/player/ik/two_handed/FirefighterAxe.anm"); // FirefighterAxe grip
-		pType.AddItemInHandsProfileIK("IFT_Melee_MillerM2", "dz/anims/workspaces/player/player_main/weapons/player_main_2h_sword.asi", pBehavior, "dz/anims/anm/player/ik/two_handed/medieval_sword.anm"); // Sword grip
-		pType.AddItemInHandsProfileIK("IFT_Melee_MillerM2Brown", "dz/anims/workspaces/player/player_main/weapons/player_main_2h_sword.asi", pBehavior, "dz/anims/anm/player/ik/two_handed/medieval_sword.anm"); // Sword grip
 		pType.AddItemInHandsProfileIK("IFT_Poster_AscendedBasRelief", "dz/anims/workspaces/player/player_main/player_main_2h.asi", pBehavior, "dz/anims/anm/player/ik/vehicles/radiator_car.anm"); // CarRadiator grip
 		pType.AddItemInHandsProfileIK("IFT_Poster_AscendedBasRelief2", "dz/anims/workspaces/player/player_main/player_main_2h.asi", pBehavior, "dz/anims/anm/player/ik/vehicles/radiator_car.anm"); // CarRadiator grip
 		pType.AddItemInHandsProfileIK("IFT_Poster_RebornBasRelief", "dz/anims/workspaces/player/player_main/player_main_2h.asi", pBehavior, "dz/anims/anm/player/ik/vehicles/radiator_car.anm"); // CarRadiator grip
