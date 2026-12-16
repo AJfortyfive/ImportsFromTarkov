@@ -78,12 +78,10 @@ modded class ModItemRegisterCallbacks
 		pType.AddItemInHandsProfileIK("IFT_Build_XenomorphSealingFoam", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/spraycan.anm"); // Spraycan_ColorBase grip
 		pType.AddItemInHandsProfileIK("IFT_Case_Ammunition", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Case_CompromisingMaterials", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
-		pType.AddItemInHandsProfileIK("IFT_Case_DevJunkbox", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
 		pType.AddItemInHandsProfileIK("IFT_Case_Documents", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/book.anm"); // Book_Base grip
 		pType.AddItemInHandsProfileIK("IFT_Case_Documents2", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/book.anm"); // Book_Base grip
 		pType.AddItemInHandsProfileIK("IFT_Case_Dogtags", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/electronic_repair_kit.anm"); // ElectronicRepairKit grip
 		pType.AddItemInHandsProfileIK("IFT_Case_GingyKeychain", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/cassette.anm"); // Cassette grip
-		pType.AddItemInHandsProfileIK("IFT_Case_Grenade", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Case_HotRodCooler", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Case_Injector", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/book.anm"); // Book_Base grip
 		pType.AddItemInHandsProfileIK("IFT_Case_Item", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
@@ -102,27 +100,17 @@ modded class ModItemRegisterCallbacks
 		pType.AddItemInHandsProfileIK("IFT_Case_Pistol", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Case_PosterTube", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/vehicles/HeadlightH7.anm"); // HeadlightH7 grip
 		pType.AddItemInHandsProfileIK("IFT_Case_SICC", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/first_aid_kit.anm"); // FirstAidKit grip
-		pType.AddItemInHandsProfileIK("IFT_Case_ScavJunkbox", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
 		pType.AddItemInHandsProfileIK("IFT_Case_SimpleWallet", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/electronic_repair_kit.anm"); // ElectronicRepairKit grip
-		pType.AddItemInHandsProfileIK("IFT_Case_StreamerItem", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
-		pType.AddItemInHandsProfileIK("IFT_Case_THICCItem", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
-		pType.AddItemInHandsProfileIK("IFT_Case_THICCWeapon", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Case_Toolbox", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Case_TwitchDogtags", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/electronic_repair_kit.anm"); // ElectronicRepairKit grip
 		pType.AddItemInHandsProfileIK("IFT_Case_WZWallet", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/electronic_repair_kit.anm"); // ElectronicRepairKit grip
-		pType.AddItemInHandsProfileIK("IFT_Case_Weapon", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
-		pType.AddItemInHandsProfileIK("IFT_Case_Weapon2", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/book.anm"); // Book_Base grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_EquipmentCommon", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_EquipmentEpic", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_EquipmentRare", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
-		pType.AddItemInHandsProfileIK("IFT_Crate_SupplyCommon", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
-		pType.AddItemInHandsProfileIK("IFT_Crate_SupplyEpic", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_TGSuitcase", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_ValuablesCommon", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_ValuablesEpic", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_ValuablesRare", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/protector_case.anm"); // SmallProtectorCase grip
-		pType.AddItemInHandsProfileIK("IFT_Crate_WeaponCommon", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
-		pType.AddItemInHandsProfileIK("IFT_Crate_WeaponEpic", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/AmmoBox.anm"); // AmmoBox grip
 		pType.AddItemInHandsProfileIK("IFT_Dogtag_BDFerrum", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/vehicles/sparkplug.anm"); // SparkPlug grip
 		pType.AddItemInHandsProfileIK("IFT_Dogtag_BDGreen", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/vehicles/sparkplug.anm"); // SparkPlug grip
 		pType.AddItemInHandsProfileIK("IFT_Dogtag_BDRed", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/vehicles/sparkplug.anm"); // SparkPlug grip
@@ -791,7 +779,6 @@ modded class ModItemRegisterCallbacks
 		super.RegisterTwoHanded(pType, pBehavior);
 		pType.AddItemInHandsProfileIK("IFT_Barter_MCConverter", "dz/anims/workspaces/player/player_main/player_main_2h.asi", pBehavior, "dz/anims/anm/player/ik/two_handed/BatteryCar.anm"); // CarBattery grip
 		pType.AddItemInHandsProfileIK("IFT_Barter_Ultralink", "dz/anims/workspaces/player/player_main/player_main_2h.asi", pBehavior, "dz/anims/anm/player/ik/two_handed/BatteryCar.anm"); // CarBattery grip
-		pType.AddItemInHandsProfileIK("IFT_Case_BallisticPlate", "dz/anims/workspaces/player/player_main/player_main_2h.asi", pBehavior, "dz/anims/anm/player/ik/vehicles/BatteryTruck.anm"); // TruckBattery grip
 		pType.AddItemInHandsProfileIK("IFT_Elec_RadarParts", "dz/anims/workspaces/player/player_main/player_main_2h.asi", pBehavior, "dz/anims/anm/player/ik/two_handed/BatteryCar.anm"); // CarBattery grip
 		pType.AddItemInHandsProfileIK("IFT_Energy_CarBattery", "dz/anims/workspaces/player/player_main/player_main_2h.asi", pBehavior, "dz/anims/anm/player/ik/two_handed/BatteryCar.anm"); // CarBattery grip
 		pType.AddItemInHandsProfileIK("IFT_Energy_MilitaryBattery", "dz/anims/workspaces/player/player_main/player_main_2h.asi", pBehavior, "dz/anims/anm/player/ik/vehicles/BatteryTruck.anm"); // TruckBattery grip
@@ -818,6 +805,15 @@ modded class ModItemRegisterCallbacks
 	override void RegisterHeavy(DayZPlayerType pType, DayzPlayerItemBehaviorCfg pBehavior)
 	{
 		super.RegisterHeavy(pType, pBehavior);
+		pType.AddItemInHandsProfileIK("IFT_Case_BallisticPlate", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Case_DevJunkbox", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Case_Grenade", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Case_ScavJunkbox", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Case_StreamerItem", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Case_THICCItem", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Case_THICCWeapon", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Case_Weapon", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Case_Weapon2", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_ArenaSeason1", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_ArenaSeason1Elite", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_BlackDivisionGear", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
@@ -825,6 +821,10 @@ modded class ModItemRegisterCallbacks
 		pType.AddItemInHandsProfileIK("IFT_Crate_Morbus", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_Panacea", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_PlasticGear", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Crate_SupplyCommon", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Crate_SupplyEpic", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Crate_WeaponCommon", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
+		pType.AddItemInHandsProfileIK("IFT_Crate_WeaponEpic", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
 		pType.AddItemInHandsProfileIK("IFT_Crate_WoodenGear", "dz/anims/workspaces/player/player_main/player_main_heavy.asi", pBehavior, "dz/anims/anm/player/ik/heavy/wooden_crate.anm"); // WoodenCrate grip
 	}
 }

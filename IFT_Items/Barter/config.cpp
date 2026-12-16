@@ -6619,6 +6619,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseLegendary\IFT_ContainerWeaponcaseLegendary.p3d";
         itemSize[]={5,2};
         weight=10000;
+        itemBehaviour=0;
         hiddenSelections[]={"camo"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseLegendary\data\ift_item_container_weaponcase_legendary_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseLegendary\data\ift_item_container_weaponcase_legendary.rvmat"};
@@ -6649,6 +6650,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxLegendary\IFT_ContainerJunkboxLegendary.p3d";
         itemSize[]={4,4};
         weight=10000;
+        itemBehaviour=0;
         hiddenSelections[]={"camo"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxLegendary\data\ift_item_container_junkbox_legendary_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxLegendary\data\ift_item_container_junkbox_legendary.rvmat"};
@@ -6739,6 +6741,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseRare\IFT_ContainerWeaponcaseRare.p3d";
         itemSize[]={5,2};
         weight=10000;
+        itemBehaviour=0;
         hiddenSelections[]={"camo"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseRare\data\ift_item_container_weaponcase_rare_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerWeaponcaseRare\data\ift_item_container_weaponcase_rare.rvmat"};
@@ -6769,6 +6772,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxRare\IFT_ContainerJunkboxRare.p3d";
         itemSize[]={4,4};
         weight=10000;
+        itemBehaviour=0;
         hiddenSelections[]={"camo"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxRare\data\ift_item_container_junkbox_rare_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\ContainerJunkboxRare\data\ift_item_container_junkbox_rare.rvmat"};

@@ -285,6 +285,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerWeaponcase\IFT_ContainerWeaponcase.p3d";
         itemSize[]={5,2};
         weight=9000;
+        itemBehaviour=0;
         itemsCargoSize[]={5,10};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
@@ -417,6 +418,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerWeaponThicc\IFT_ContainerWeaponThicc.p3d";
         itemSize[]={5,2};
         weight=18000;
+        itemBehaviour=0;
         itemsCargoSize[]={6,15};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
@@ -450,6 +452,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerJunkbox\IFT_ContainerJunkbox.p3d";
         itemSize[]={4,4};
         weight=15000;
+        itemBehaviour=0;
         itemsCargoSize[]={14,14};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
@@ -549,6 +552,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\DeveloperContainerJunkbox\IFT_DeveloperContainerJunkbox.p3d";
         itemSize[]={4,4};
         weight=15000;
+        itemBehaviour=0;
         itemsCargoSize[]={20,12};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
@@ -582,6 +586,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerItemsThicc\IFT_ContainerItemsThicc.p3d";
         itemSize[]={5,3};
         weight=23000;
+        itemBehaviour=0;
         itemsCargoSize[]={14,14};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
@@ -681,6 +686,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerGrenadebox\IFT_ContainerGrenadebox.p3d";
         itemSize[]={3,3};
         weight=3000;
+        itemBehaviour=0;
         itemsCargoSize[]={8,8};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
@@ -846,6 +852,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\RandLootContainerTwitchEvent\IFT_RandLootContainerTwitchEvent.p3d";
         itemSize[]={3,3};
         weight=7000;
+        itemBehaviour=0;
         itemsCargoSize[]={7,11};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
@@ -879,7 +886,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerPlatesCase\IFT_ContainerPlatesCase.p3d";
         itemSize[]={4,2};
         weight=13000;
-        itemBehaviour=2;
+        itemBehaviour=0;
         itemsCargoSize[]={8,12};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
@@ -1498,6 +1505,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerWeaponcaseCandidate\IFT_ContainerWeaponcaseCandidate.p3d";
         itemSize[]={5,2};
         weight=9000;
+        itemBehaviour=0;
         itemsCargoSize[]={5,10};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
