@@ -3,3 +3,6 @@ IFT_Items/**/data/ift_*_co.png
 IFT_Items/**/data/ift_*_ca.png
 IFT_Items/**/data/ift_*_nohq.png
 IFT_Items/**/data/ift_*_smdi.png
+
+# generated world-prop texture sources (rebuildable from the EFT archive)
+IFT_StaticAssets/**/data/*.png
