@@ -14,7 +14,7 @@ class CfgVehicles
     class Pliers;
     class Compass;
     // ---- IFT loot port (generated) ----
-    class IFT_Misc_LeathermanMultitool: Pliers
+    class IFT_Gear_Leatherman: Pliers
     {
         scope=2;
         displayName="Leatherman Multitool";
@@ -44,7 +44,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_FactoryPlanMap: Inventory_Base
+    class IFT_Intel_FactoryPlanMap: Inventory_Base
     {
         scope=2;
         displayName="Factory plan map";
@@ -74,7 +74,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_BodyArmorRepairKit: Inventory_Base
+    class IFT_Gear_ArmorRepairKit: Inventory_Base
     {
         scope=2;
         displayName="Body armor repair kit";
@@ -104,7 +104,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_WeaponRepairKit: Inventory_Base
+    class IFT_Gear_WeaponRepairKit: Inventory_Base
     {
         scope=2;
         displayName="Weapon repair kit";
@@ -134,7 +134,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_MS2000Marker: Inventory_Base
+    class IFT_Gear_MS2000Marker: Inventory_Base
     {
         scope=2;
         displayName="MS2000 Marker";
@@ -164,7 +164,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_SignalJammer: Inventory_Base
+    class IFT_Gear_SignalJammer: Inventory_Base
     {
         scope=2;
         displayName="Signal Jammer";
@@ -194,7 +194,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_IMPMineDetector: Inventory_Base
+    class IFT_Gear_MineDetector: Inventory_Base
     {
         scope=2;
         displayName="IMP mine detector";
@@ -224,7 +224,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_WIFICamera: Inventory_Base
+    class IFT_Gear_WIFICamera: Inventory_Base
     {
         scope=2;
         displayName="WI-FI Camera";
@@ -254,7 +254,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_EYEMK2ProfessionalHandHeldCompass: Compass
+    class IFT_Gear_EyeCompass: Compass
     {
         scope=2;
         displayName="EYE MK.2 professional hand-held compass";
@@ -284,7 +284,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_RadioRepeater: Inventory_Base
+    class IFT_Gear_RadioRepeater: Inventory_Base
     {
         scope=2;
         displayName="Radio repeater";
@@ -314,7 +314,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_SacredAmulet: Inventory_Base
+    class IFT_Gear_SacredAmulet: Inventory_Base
     {
         scope=2;
         displayName="Sacred Amulet";
@@ -344,7 +344,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_MarkOfTheUnheard: Inventory_Base
+    class IFT_Gear_MarkOfTheUnheard: Inventory_Base
     {
         scope=2;
         displayName="Mark of The Unheard";
@@ -374,7 +374,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TheEyeMortarStrikeSignalingDevice: Inventory_Base
+    class IFT_Gear_MortarSignalDevice: Inventory_Base
     {
         scope=2;
         displayName="""The Eye"" mortar strike signaling device";
@@ -404,7 +404,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TripwireInstallationKit: Inventory_Base
+    class IFT_Gear_TripwireKit: Inventory_Base
     {
         scope=2;
         displayName="Tripwire installation kit";
@@ -434,7 +434,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_WhatYouSeekPoster: Inventory_Base
+    class IFT_Poster_WhatYouSeek: Inventory_Base
     {
         scope=2;
         displayName="What You Seek poster";
@@ -464,7 +464,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_IBearLootPoster: Inventory_Base
+    class IFT_Poster_IBearLoot: Inventory_Base
     {
         scope=2;
         displayName="I Bear Loot poster";
@@ -494,7 +494,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GirlPoster: Inventory_Base
+    class IFT_Poster_Girl: Inventory_Base
     {
         scope=2;
         displayName="Girl poster";
@@ -524,7 +524,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GirlPoster_FlyersGirl2: Inventory_Base
+    class IFT_Poster_Girl2: Inventory_Base
     {
         scope=2;
         displayName="Girl poster";
@@ -554,7 +554,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GirlPoster_FlyersGirl3: Inventory_Base
+    class IFT_Poster_Girl3: Inventory_Base
     {
         scope=2;
         displayName="Girl poster";
@@ -584,7 +584,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GirlPoster_FlyersGirl4: Inventory_Base
+    class IFT_Poster_Girl4: Inventory_Base
     {
         scope=2;
         displayName="Girl poster";
@@ -614,7 +614,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GirlPoster_FlyersGirl5: Inventory_Base
+    class IFT_Poster_Girl5: Inventory_Base
     {
         scope=2;
         displayName="Girl poster";
@@ -644,7 +644,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_SpecialGirlPoster: Inventory_Base
+    class IFT_Poster_SpecialGirl: Inventory_Base
     {
         scope=2;
         displayName="Special girl poster";
@@ -674,7 +674,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ArenaPoster: Inventory_Base
+    class IFT_Poster_Arena: Inventory_Base
     {
         scope=2;
         displayName="Arena poster";
@@ -704,7 +704,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_BisonVsUndertakerPoster: Inventory_Base
+    class IFT_Poster_BisonVsUndertaker: Inventory_Base
     {
         scope=2;
         displayName="Bison vs Undertaker poster";
@@ -734,7 +734,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ArenaPoster_FlyersArena3: Inventory_Base
+    class IFT_Poster_Arena2: Inventory_Base
     {
         scope=2;
         displayName="Arena poster";
@@ -764,7 +764,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_KillaAndTagillaPoster: Inventory_Base
+    class IFT_Poster_KillaAndTagilla: Inventory_Base
     {
         scope=2;
         displayName="Killa and Tagilla poster";
@@ -794,7 +794,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_AlexGreenPoster: Inventory_Base
+    class IFT_Poster_AlexGreen: Inventory_Base
     {
         scope=2;
         displayName="Alex Green poster";
@@ -824,7 +824,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ThingsSureAreStrangePoster: Inventory_Base
+    class IFT_Poster_ThingsSureAreStrange: Inventory_Base
     {
         scope=2;
         displayName="Things Sure Are Strange poster";
@@ -854,7 +854,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TerraGroupLabsAdvertisement: Inventory_Base
+    class IFT_Poster_LabsAdvertisement: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs advertisement";
@@ -884,7 +884,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GeneburnConcertAdvertisement: Inventory_Base
+    class IFT_Poster_GeneburnConcert: Inventory_Base
     {
         scope=2;
         displayName="Geneburn concert advertisement";
@@ -914,7 +914,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ExodusPoster: Inventory_Base
+    class IFT_Poster_Exodus: Inventory_Base
     {
         scope=2;
         displayName="Exodus poster";
@@ -944,7 +944,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_DenOfWolvesPoster: Inventory_Base
+    class IFT_Poster_DenWolves: Inventory_Base
     {
         scope=2;
         displayName="Den of Wolves poster";
@@ -974,7 +974,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_HighwayPoster: Inventory_Base
+    class IFT_Poster_Highway: Inventory_Base
     {
         scope=2;
         displayName="Highway poster";
@@ -1004,7 +1004,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_HellOrHighwaterPoster: Inventory_Base
+    class IFT_Poster_HellOrHighwater: Inventory_Base
     {
         scope=2;
         displayName="Hell or Highwater poster";
@@ -1034,7 +1034,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GunfightPoster: Inventory_Base
+    class IFT_Poster_Gunfight: Inventory_Base
     {
         scope=2;
         displayName="Gunfight poster";
@@ -1064,7 +1064,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_LastFlightPoster: Inventory_Base
+    class IFT_Poster_LastFlight: Inventory_Base
     {
         scope=2;
         displayName="Last Flight poster";
@@ -1094,7 +1094,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_SpookyMoviePoster: Inventory_Base
+    class IFT_Poster_SpookyMovie: Inventory_Base
     {
         scope=2;
         displayName="Spooky Movie poster";
@@ -1124,7 +1124,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_VasilyPoster: Inventory_Base
+    class IFT_Poster_Vasily: Inventory_Base
     {
         scope=2;
         displayName="Vasily poster";
@@ -1154,7 +1154,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_RUNPoster: Inventory_Base
+    class IFT_Poster_RUN: Inventory_Base
     {
         scope=2;
         displayName="RUN poster";
@@ -1184,7 +1184,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_SharpshooterPoster: Inventory_Base
+    class IFT_Poster_Sharpshooter: Inventory_Base
     {
         scope=2;
         displayName="Sharpshooter poster";
@@ -1214,7 +1214,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TheAmbushPoster: Inventory_Base
+    class IFT_Poster_Ambush: Inventory_Base
     {
         scope=2;
         displayName="The Ambush poster";
@@ -1244,7 +1244,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TheHuntedPoster: Inventory_Base
+    class IFT_Poster_Hunted: Inventory_Base
     {
         scope=2;
         displayName="The Hunted poster";
@@ -1274,7 +1274,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_USECPoster: Inventory_Base
+    class IFT_Poster_USEC: Inventory_Base
     {
         scope=2;
         displayName="USEC poster";
@@ -1304,7 +1304,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_LastBreathPoster: Inventory_Base
+    class IFT_Poster_LastBreath: Inventory_Base
     {
         scope=2;
         displayName="Last Breath poster";
@@ -1334,7 +1334,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_FinalMomentPoster: Inventory_Base
+    class IFT_Poster_FinalMoment: Inventory_Base
     {
         scope=2;
         displayName="Final Moment poster";
@@ -1364,7 +1364,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TaurusPoster: Inventory_Base
+    class IFT_Poster_Taurus: Inventory_Base
     {
         scope=2;
         displayName="Taurus poster";
@@ -1394,7 +1394,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TarkSoulsPoster: Inventory_Base
+    class IFT_Poster_TarkSouls: Inventory_Base
     {
         scope=2;
         displayName="Tark Souls poster";
@@ -1424,7 +1424,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_KillaFangirlPoster: Inventory_Base
+    class IFT_Poster_KillaFangirl: Inventory_Base
     {
         scope=2;
         displayName="Killa fangirl poster";
@@ -1454,7 +1454,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GrenadeGirlPoster: Inventory_Base
+    class IFT_Poster_GrenadeGirl: Inventory_Base
     {
         scope=2;
         displayName="Grenade girl poster";
@@ -1484,7 +1484,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_UnusualLeatherRigPoster: Inventory_Base
+    class IFT_Poster_UnusualLeatherRig: Inventory_Base
     {
         scope=2;
         displayName="Unusual leather rig poster";
@@ -1514,7 +1514,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_DiskDrive1: Inventory_Base
+    class IFT_Quest_DiskDrive1: Inventory_Base
     {
         scope=2;
         displayName="Disk drive 1";
@@ -1544,7 +1544,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GetALifePoster: Inventory_Base
+    class IFT_Poster_GetLife: Inventory_Base
     {
         scope=2;
         displayName="Get a Life poster";
@@ -1574,7 +1574,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GetAPawPoster: Inventory_Base
+    class IFT_Poster_GetPaw: Inventory_Base
     {
         scope=2;
         displayName="Get a Paw poster";
@@ -1604,7 +1604,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_DiskWithReleaseVersion: Inventory_Base
+    class IFT_Gear_DiskReleaseVersion: Inventory_Base
     {
         scope=2;
         displayName="Disk with release version";
@@ -1634,7 +1634,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TargradPoster: Inventory_Base
+    class IFT_Poster_Targrad: Inventory_Base
     {
         scope=2;
         displayName="Targrad poster";
@@ -1664,7 +1664,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TrioPoster: Inventory_Base
+    class IFT_Poster_Trio: Inventory_Base
     {
         scope=2;
         displayName="Trio poster";
@@ -1694,7 +1694,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_RitualPoster: Inventory_Base
+    class IFT_Poster_Ritual: Inventory_Base
     {
         scope=2;
         displayName="Ritual poster";
@@ -1724,7 +1724,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_CultPoster: Inventory_Base
+    class IFT_Poster_Cult: Inventory_Base
     {
         scope=2;
         displayName="Cult poster";
@@ -1754,7 +1754,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ControlPoster: Inventory_Base
+    class IFT_Poster_Control: Inventory_Base
     {
         scope=2;
         displayName="Control poster";
@@ -1784,7 +1784,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_RaidPoster: Inventory_Base
+    class IFT_Poster_Raid: Inventory_Base
     {
         scope=2;
         displayName="Raid poster";
@@ -1814,7 +1814,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TarkovTrainStationPoster: Inventory_Base
+    class IFT_Poster_TarkovTrainStation: Inventory_Base
     {
         scope=2;
         displayName="Tarkov train station poster";
@@ -1844,7 +1844,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_MeiMeiPoster: Inventory_Base
+    class IFT_Poster_MeiMei: Inventory_Base
     {
         scope=2;
         displayName="Mei Mei poster";
@@ -1874,7 +1874,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_EscapeFromDuckovPoster: Inventory_Base
+    class IFT_Poster_EscapeDuckov: Inventory_Base
     {
         scope=2;
         displayName="Escape from Duckov poster";
@@ -1904,7 +1904,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TarkovOfTheDeadPoster: Inventory_Base
+    class IFT_Poster_TarkovDead: Inventory_Base
     {
         scope=2;
         displayName="Tarkov of the Dead poster";
@@ -1934,7 +1934,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ValkyriePoster: Inventory_Base
+    class IFT_Poster_Valkyrie: Inventory_Base
     {
         scope=2;
         displayName="Valkyrie poster";
@@ -1964,7 +1964,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ParadigmShippingPoster: Inventory_Base
+    class IFT_Poster_ParadigmShipping: Inventory_Base
     {
         scope=2;
         displayName="Paradigm Shipping poster";
@@ -1994,7 +1994,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_RecruitBasRelief: Inventory_Base
+    class IFT_Poster_RecruitBasRelief: Inventory_Base
     {
         scope=2;
         displayName="Recruit Bas-Relief";
@@ -2025,7 +2025,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_SurvivorBasRelief: Inventory_Base
+    class IFT_Poster_SurvivorBasRelief: Inventory_Base
     {
         scope=2;
         displayName="Survivor Bas-Relief";
@@ -2056,7 +2056,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_VeteranBasRelief: Inventory_Base
+    class IFT_Poster_VeteranBasRelief: Inventory_Base
     {
         scope=2;
         displayName="Veteran Bas-Relief";
@@ -2087,7 +2087,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_RuthlessBasRelief: Inventory_Base
+    class IFT_Poster_RuthlessBasRelief: Inventory_Base
     {
         scope=2;
         displayName="Ruthless Bas-Relief";
@@ -2118,7 +2118,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_RebornBasRelief: Inventory_Base
+    class IFT_Poster_RebornBasRelief: Inventory_Base
     {
         scope=2;
         displayName="Reborn Bas-Relief";
@@ -2149,7 +2149,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_AscendedBasRelief: Inventory_Base
+    class IFT_Poster_AscendedBasRelief: Inventory_Base
     {
         scope=2;
         displayName="Ascended Bas-Relief";
@@ -2180,7 +2180,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_AscendedBasRelief2: Inventory_Base
+    class IFT_Poster_AscendedBasRelief2: Inventory_Base
     {
         scope=2;
         displayName="Ascended Bas-Relief";
@@ -2211,7 +2211,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_HalloweenInNorvinskPoster: Inventory_Base
+    class IFT_Poster_HalloweenNorvinsk: Inventory_Base
     {
         scope=2;
         displayName="Halloween in Norvinsk poster";
@@ -2241,7 +2241,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_KillagirlPoster: Inventory_Base
+    class IFT_Poster_Killagirl: Inventory_Base
     {
         scope=2;
         displayName="Killagirl poster";
@@ -2271,7 +2271,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ChroniclesOfRyzhyPoster: Inventory_Base
+    class IFT_Poster_ChroniclesRyzhy: Inventory_Base
     {
         scope=2;
         displayName="Chronicles of Ryzhy poster";
@@ -2301,7 +2301,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ThePathPoster: Inventory_Base
+    class IFT_Poster_Path: Inventory_Base
     {
         scope=2;
         displayName="The Path poster";
@@ -2331,7 +2331,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_TheAbyssPoster: Inventory_Base
+    class IFT_Poster_Abyss: Inventory_Base
     {
         scope=2;
         displayName="The Abyss poster";
@@ -2361,7 +2361,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GetLostPoster: Inventory_Base
+    class IFT_Poster_GetLost: Inventory_Base
     {
         scope=2;
         displayName="Get Lost poster";
@@ -2391,7 +2391,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GetWellPoster: Inventory_Base
+    class IFT_Poster_GetWell: Inventory_Base
     {
         scope=2;
         displayName="Get Well poster";
@@ -2421,7 +2421,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_DormSnakePoster: Inventory_Base
+    class IFT_Poster_DormSnake: Inventory_Base
     {
         scope=2;
         displayName="Dorm Snake poster";
@@ -2451,7 +2451,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_DYaLikeDagsPoster: Inventory_Base
+    class IFT_Poster_DyaLikeDags: Inventory_Base
     {
         scope=2;
         displayName="D'ya Like Dags poster";
@@ -2481,7 +2481,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_EXFILBrothers: Inventory_Base
+    class IFT_Poster_EXFILBrothers: Inventory_Base
     {
         scope=2;
         displayName="EXFIL Brothers";
@@ -2511,7 +2511,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_MenInTarkov: Inventory_Base
+    class IFT_Poster_MenInTarkov: Inventory_Base
     {
         scope=2;
         displayName="Men in Tarkov";
@@ -2541,7 +2541,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_PulpMission: Inventory_Base
+    class IFT_Poster_PulpMission: Inventory_Base
     {
         scope=2;
         displayName="Pulp Mission";
@@ -2571,7 +2571,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_SurvivorPoster: Inventory_Base
+    class IFT_Poster_Survivor: Inventory_Base
     {
         scope=2;
         displayName="Survivor poster";
@@ -2601,7 +2601,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ToFallInTheDarknessPoster: Inventory_Base
+    class IFT_Poster_FallDarkness: Inventory_Base
     {
         scope=2;
         displayName="To Fall in the Darkness poster";
@@ -2631,7 +2631,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_LighthousePoster: Inventory_Base
+    class IFT_Poster_Lighthouse: Inventory_Base
     {
         scope=2;
         displayName="Lighthouse poster";
@@ -2661,7 +2661,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ForHumanityPoster: Inventory_Base
+    class IFT_Poster_Humanity: Inventory_Base
     {
         scope=2;
         displayName="For Humanity poster";
@@ -2691,7 +2691,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_StreetsOfTarkovPoster: Inventory_Base
+    class IFT_Poster_StreetsTarkov: Inventory_Base
     {
         scope=2;
         displayName="Streets of Tarkov poster";
@@ -2721,7 +2721,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_BewareTheBearPoster: Inventory_Base
+    class IFT_Poster_BewareBear: Inventory_Base
     {
         scope=2;
         displayName="Beware the Bear poster";
@@ -2751,7 +2751,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_BURNPoster: Inventory_Base
+    class IFT_Poster_BURN: Inventory_Base
     {
         scope=2;
         displayName="BURN poster";
@@ -2781,7 +2781,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_GoingDarkPoster: Inventory_Base
+    class IFT_Poster_GoingDark: Inventory_Base
     {
         scope=2;
         displayName="Going Dark poster";
@@ -2811,7 +2811,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_KnifeRepairKit: Inventory_Base
+    class IFT_Gear_KnifeRepairKit: Inventory_Base
     {
         scope=2;
         displayName="Knife repair kit";
@@ -2841,7 +2841,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_ValveHandwheel: Inventory_Base
+    class IFT_Gear_ValveHandwheel2: Inventory_Base
     {
         scope=2;
         displayName="Valve handwheel";
@@ -2871,7 +2871,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Misc_SZ1ExplosiveCharge: Inventory_Base
+    class IFT_Gear_SZ1Charge: Inventory_Base
     {
         scope=2;
         displayName="SZ-1 explosive charge";

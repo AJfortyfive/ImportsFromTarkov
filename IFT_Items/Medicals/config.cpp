@@ -20,7 +20,7 @@ class CfgVehicles
     class BandageDressing;
     class AntiChemInjector;
     // ---- IFT loot port (generated) ----
-    class IFT_Med_AsepticBandage: BandageDressing
+    class IFT_Treat_AsepticBandage: BandageDressing
     {
         scope=2;
         displayName="Aseptic bandage";
@@ -50,7 +50,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_ImmobilizingSplint: Splint
+    class IFT_Treat_ImmobilizingSplint: Splint
     {
         scope=2;
         displayName="Immobilizing splint";
@@ -80,7 +80,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_AnalginPainkillers: PainkillerTablets
+    class IFT_Pills_Analgin: PainkillerTablets
     {
         scope=2;
         displayName="Analgin painkillers";
@@ -110,7 +110,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_MorphineInjector: Morphine
+    class IFT_Stim_Morphine: Morphine
     {
         scope=2;
         displayName="Morphine injector";
@@ -140,7 +140,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_SalewaFirstAidKit: BandageDressing
+    class IFT_Medkit_Salewa: BandageDressing
     {
         scope=2;
         displayName="Salewa first aid kit";
@@ -173,7 +173,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_ArmyBandage: BandageDressing
+    class IFT_Treat_ArmyBandage: BandageDressing
     {
         scope=2;
         displayName="Army bandage";
@@ -203,7 +203,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_GoldenStarBalm: PainkillerTablets
+    class IFT_Treat_GoldenStarBalm: PainkillerTablets
     {
         scope=2;
         displayName="Golden Star balm";
@@ -233,7 +233,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_AI2Medkit: BandageDressing
+    class IFT_Medkit_AI2: BandageDressing
     {
         scope=2;
         displayName="AI-2 medkit";
@@ -266,7 +266,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_VaselineBalm: PainkillerTablets
+    class IFT_Treat_Vaseline: PainkillerTablets
     {
         scope=2;
         displayName="Vaseline balm";
@@ -296,7 +296,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_GrizzlyMedicalKit: BandageDressing
+    class IFT_Medkit_Grizzly: BandageDressing
     {
         scope=2;
         displayName="Grizzly medical kit";
@@ -329,7 +329,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_CarFirstAidKit: BandageDressing
+    class IFT_Medkit_Car: BandageDressing
     {
         scope=2;
         displayName="Car first aid kit";
@@ -362,7 +362,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_IFAKIndividualFirstAidKit: BandageDressing
+    class IFT_Medkit_IFAK: BandageDressing
     {
         scope=2;
         displayName="IFAK individual first aid kit";
@@ -395,7 +395,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_AugmentinAntibioticPills: TetracyclineAntibiotics
+    class IFT_Pills_Augmentin: TetracyclineAntibiotics
     {
         scope=2;
         displayName="Augmentin antibiotic pills";
@@ -425,7 +425,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_AluminumSplint: Splint
+    class IFT_Treat_AluminumSplint: Splint
     {
         scope=2;
         displayName="Aluminum splint";
@@ -455,7 +455,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_IbuprofenPainkillers: PainkillerTablets
+    class IFT_Pills_Ibuprofen: PainkillerTablets
     {
         scope=2;
         displayName="Ibuprofen painkillers";
@@ -485,7 +485,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_PropitalRegenerativeStimulantInjector: Epinephrine
+    class IFT_Stim_Propital: Epinephrine
     {
         scope=2;
         displayName="Propital regenerative stimulant injector";
@@ -515,7 +515,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_SJ1TGLabsCombatStimulantInjector: Epinephrine
+    class IFT_Stim_SJ1: Epinephrine
     {
         scope=2;
         displayName="SJ1 TGLabs combat stimulant injector";
@@ -545,7 +545,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_SJ6TGLabsCombatStimulantInjector: Epinephrine
+    class IFT_Stim_SJ6: Epinephrine
     {
         scope=2;
         displayName="SJ6 TGLabs combat stimulant injector";
@@ -575,7 +575,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_ZagustinHemostaticDrugInjector: Epinephrine
+    class IFT_Stim_Zagustin: Epinephrine
     {
         scope=2;
         displayName="Zagustin hemostatic drug injector";
@@ -605,7 +605,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_ETGChangeRegenerativeStimulantInjector: Epinephrine
+    class IFT_Stim_ETGc: Epinephrine
     {
         scope=2;
         displayName="eTG-change regenerative stimulant injector";
@@ -635,7 +635,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_AdrenalineInjector: Epinephrine
+    class IFT_Stim_Adrenaline: Epinephrine
     {
         scope=2;
         displayName="Adrenaline injector";
@@ -665,7 +665,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_CMSSurgicalKit: Splint
+    class IFT_Treat_CMS: Splint
     {
         scope=2;
         displayName="CMS surgical kit";
@@ -695,7 +695,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_Surv12FieldSurgicalKit: Splint
+    class IFT_Treat_Surv12: Splint
     {
         scope=2;
         displayName="Surv12 field surgical kit";
@@ -725,7 +725,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_EsmarchTourniquet: BandageDressing
+    class IFT_Treat_Esmarch: BandageDressing
     {
         scope=2;
         displayName="Esmarch tourniquet";
@@ -755,7 +755,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_CALOKBHemostaticApplicator: BandageDressing
+    class IFT_Treat_CALOKB: BandageDressing
     {
         scope=2;
         displayName="CALOK-B hemostatic applicator";
@@ -785,7 +785,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_3BTGStimulantInjector: Epinephrine
+    class IFT_Stim_3bTG: Epinephrine
     {
         scope=2;
         displayName="3-(b-TG) stimulant injector";
@@ -815,7 +815,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_L1NorepinephrineInjector: Epinephrine
+    class IFT_Stim_L1: Epinephrine
     {
         scope=2;
         displayName="L1 (Norepinephrine) injector";
@@ -845,7 +845,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_P22Product22StimulantInjector: Epinephrine
+    class IFT_Stim_P22: Epinephrine
     {
         scope=2;
         displayName="P22 (Product 22) stimulant injector";
@@ -875,7 +875,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_AHF1MStimulantInjector: Epinephrine
+    class IFT_Stim_AHF1M: Epinephrine
     {
         scope=2;
         displayName="AHF1-M stimulant injector";
@@ -905,7 +905,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_MeldoninInjector: Epinephrine
+    class IFT_Stim_Meldonin: Epinephrine
     {
         scope=2;
         displayName="Meldonin injector";
@@ -935,7 +935,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_MULEStimulantInjector: Epinephrine
+    class IFT_Stim_MULE: Epinephrine
     {
         scope=2;
         displayName="M.U.L.E. stimulant injector";
@@ -965,7 +965,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_ObdolbosCocktailInjector: Epinephrine
+    class IFT_Stim_Obdolbos: Epinephrine
     {
         scope=2;
         displayName="Obdolbos cocktail injector";
@@ -995,7 +995,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_XTG12AntidoteInjector: AntiChemInjector
+    class IFT_Stim_XTG12: AntiChemInjector
     {
         scope=2;
         displayName="xTG-12 antidote injector";
@@ -1025,7 +1025,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_SJ9TGLabsCombatStimulantInjector: Epinephrine
+    class IFT_Stim_SJ9: Epinephrine
     {
         scope=2;
         displayName="SJ9 TGLabs combat stimulant injector";
@@ -1055,7 +1055,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_AFAKTacticalIndividualFirstAidKit: BandageDressing
+    class IFT_Medkit_AFAK: BandageDressing
     {
         scope=2;
         displayName="AFAK tactical individual first aid kit";
@@ -1088,7 +1088,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_CATHemostaticTourniquet: BandageDressing
+    class IFT_Treat_CAT: BandageDressing
     {
         scope=2;
         displayName="CAT hemostatic tourniquet";
@@ -1118,7 +1118,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_Obdolbos2CocktailInjector: Epinephrine
+    class IFT_Stim_Obdolbos2: Epinephrine
     {
         scope=2;
         displayName="Obdolbos 2 cocktail injector";
@@ -1148,7 +1148,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_SJ12TGLabsCombatStimulantInjector: Epinephrine
+    class IFT_Stim_SJ12: Epinephrine
     {
         scope=2;
         displayName="SJ12 TGLabs combat stimulant injector";
@@ -1178,7 +1178,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_PNBProduct16StimulantInjector: Epinephrine
+    class IFT_Stim_PNB: Epinephrine
     {
         scope=2;
         displayName="PNB (Product 16) stimulant injector";
@@ -1208,7 +1208,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_TrimadolStimulantInjector: Epinephrine
+    class IFT_Stim_Trimadol: Epinephrine
     {
         scope=2;
         displayName="Trimadol stimulant injector";
@@ -1238,7 +1238,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_PerfotoranBlueBloodStimulantInjector: Epinephrine
+    class IFT_Stim_Perfotoran: Epinephrine
     {
         scope=2;
         displayName="Perfotoran (Blue Blood) stimulant injector";
@@ -1268,7 +1268,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_2A2BTGStimulantInjector: Epinephrine
+    class IFT_Stim_2A2bTG: Epinephrine
     {
         scope=2;
         displayName="2A2-(b-TG) stimulant injector";
@@ -1298,7 +1298,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_TigzresqSplint: Splint
+    class IFT_Treat_TigzresqSplint: Splint
     {
         scope=2;
         displayName="Tigzresq splint";
@@ -1328,7 +1328,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_NoobyShieldPotassiumIodideTablets: ChelatingTablets
+    class IFT_MedSup_PotassiumIodide: ChelatingTablets
     {
         scope=2;
         displayName="Nooby Shield potassium iodide tablets";
@@ -1358,7 +1358,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_TGVi24VaccinePrototype: AntiChemInjector
+    class IFT_MedSup_TGVi24Prototype: AntiChemInjector
     {
         scope=2;
         displayName="TG-Vi-24 vaccine prototype (B.1.2 strain)";
@@ -1388,7 +1388,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Med_MedicalInjectorDevice: Inventory_Base
+    class IFT_MedSup_MedicalInjectorDevice: Inventory_Base
     {
         scope=2;
         displayName="Medical injector device";

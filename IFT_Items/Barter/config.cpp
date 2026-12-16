@@ -1830,7 +1830,7 @@ class CfgVehicles
         };
     };
     // ---- IFT loot port (generated) ----
-    class IFT_Barter_AABattery: Inventory_Base
+    class IFT_Energy_AABattery: Inventory_Base
     {
         scope=2;
         displayName="AA Battery";
@@ -1860,7 +1860,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DSizeBattery: Inventory_Base
+    class IFT_Energy_DSizeBattery: Inventory_Base
     {
         scope=2;
         displayName="D Size battery";
@@ -1890,7 +1890,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GeigerMullerCounter: Inventory_Base
+    class IFT_Elec_GeigerCounter: Inventory_Base
     {
         scope=2;
         displayName="Geiger-Muller counter";
@@ -1920,7 +1920,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_CrickentLighter: PetrolLighter
+    class IFT_Fuel_Crickent: PetrolLighter
     {
         scope=2;
         displayName="Crickent lighter";
@@ -1950,7 +1950,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ZibboLighter: PetrolLighter
+    class IFT_Fuel_ZibboLighter: PetrolLighter
     {
         scope=2;
         displayName="Zibbo lighter";
@@ -1980,7 +1980,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_CarBattery: Inventory_Base
+    class IFT_Energy_CarBattery: Inventory_Base
     {
         scope=2;
         displayName="Car battery";
@@ -2011,7 +2011,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Chainlet: Inventory_Base
+    class IFT_Valuable_Chainlet: Inventory_Base
     {
         scope=2;
         displayName="Chainlet";
@@ -2041,7 +2041,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GoldenNeckChain: Inventory_Base
+    class IFT_Valuable_GoldenNeckChain: Inventory_Base
     {
         scope=2;
         displayName="Golden neck chain";
@@ -2071,7 +2071,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ApolloSoyuzCigarettes: Inventory_Base
+    class IFT_Household_ApolloCigarettes: Inventory_Base
     {
         scope=2;
         displayName="Apollo Soyuz cigarettes";
@@ -2101,7 +2101,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MalboroCigarettes: Inventory_Base
+    class IFT_Household_MalboroCigarettes: Inventory_Base
     {
         scope=2;
         displayName="Malboro Cigarettes";
@@ -2131,7 +2131,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_WilstonCigarettes: Inventory_Base
+    class IFT_Household_WilstonCigarettes: Inventory_Base
     {
         scope=2;
         displayName="Wilston cigarettes";
@@ -2161,7 +2161,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_StrikeCigarettes: Inventory_Base
+    class IFT_Household_StrikeCigarettes: Inventory_Base
     {
         scope=2;
         displayName="Strike Cigarettes";
@@ -2191,7 +2191,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DVDDrive: Inventory_Base
+    class IFT_Elec_DVDDrive: Inventory_Base
     {
         scope=2;
         displayName="DVD drive";
@@ -2221,7 +2221,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_HorseFigurine: Inventory_Base
+    class IFT_Figurine_Horse: Inventory_Base
     {
         scope=2;
         displayName="Horse figurine";
@@ -2251,7 +2251,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_InsulatingTape: DuctTape
+    class IFT_Build_InsulatingTape: DuctTape
     {
         scope=2;
         displayName="Insulating tape";
@@ -2281,7 +2281,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ClassicMatches: Matchbox
+    class IFT_Fuel_ClassicMatches: Matchbox
     {
         scope=2;
         displayName="Classic matches";
@@ -2311,7 +2311,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DuctTape: DuctTape
+    class IFT_Build_DuctTape: DuctTape
     {
         scope=2;
         displayName="Duct tape";
@@ -2341,7 +2341,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Bolts: Inventory_Base
+    class IFT_Build_Bolts: Inventory_Base
     {
         scope=2;
         displayName="Bolts";
@@ -2371,7 +2371,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ScrewNuts: Inventory_Base
+    class IFT_Build_ScrewNuts: Inventory_Base
     {
         scope=2;
         displayName="Screw nuts";
@@ -2401,7 +2401,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Toothpaste: Inventory_Base
+    class IFT_Household_Toothpaste: Inventory_Base
     {
         scope=2;
         displayName="Toothpaste";
@@ -2431,7 +2431,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TShapedPlug: Inventory_Base
+    class IFT_Elec_TShapedPlug: Inventory_Base
     {
         scope=2;
         displayName="T-Shaped plug";
@@ -2461,7 +2461,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PrinterPaper: Inventory_Base
+    class IFT_Household_PrinterPaper: Inventory_Base
     {
         scope=2;
         displayName="Printer paper";
@@ -2491,7 +2491,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_RechargeableBattery: Inventory_Base
+    class IFT_Energy_RechargeableBattery: Inventory_Base
     {
         scope=2;
         displayName="Rechargeable battery";
@@ -2521,7 +2521,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DryFuel: Inventory_Base
+    class IFT_Fuel_DryFuel: Inventory_Base
     {
         scope=2;
         displayName="Dry fuel";
@@ -2551,7 +2551,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Pliers: Pliers
+    class IFT_Tool_Pliers: Pliers
     {
         scope=2;
         displayName="Pliers";
@@ -2581,7 +2581,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ConstructionMeasuringTape: Inventory_Base
+    class IFT_Tool_MeasuringTape: Inventory_Base
     {
         scope=2;
         displayName="Construction measuring tape";
@@ -2611,7 +2611,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Screwdriver: Screwdriver
+    class IFT_Tool_Screwdriver: Screwdriver
     {
         scope=2;
         displayName="Screwdriver";
@@ -2641,7 +2641,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Toolset: Inventory_Base
+    class IFT_Tool_Toolset: Inventory_Base
     {
         scope=2;
         displayName="Toolset";
@@ -2671,7 +2671,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Wrench: Wrench
+    class IFT_Tool_Wrench: Wrench
     {
         scope=2;
         displayName="Wrench";
@@ -2701,7 +2701,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PackOfNails: NailBox
+    class IFT_Build_Nails: NailBox
     {
         scope=2;
         displayName="Pack of nails";
@@ -2731,7 +2731,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_XenomorphSealingFoam: Inventory_Base
+    class IFT_Build_XenomorphSealingFoam: Inventory_Base
     {
         scope=2;
         displayName="Xenomorph sealing foam";
@@ -2761,7 +2761,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ShustriloSealingFoam: Inventory_Base
+    class IFT_Build_ShustriloSealingFoam: Inventory_Base
     {
         scope=2;
         displayName="Shustrilo sealing foam";
@@ -2791,7 +2791,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GasMaskAirFilter: GasMask_Filter
+    class IFT_Household_GasMaskAirFilter: GasMask_Filter
     {
         scope=2;
         displayName="Gas mask air filter";
@@ -2821,7 +2821,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GunpowderKite: Inventory_Base
+    class IFT_Fuel_GunpowderKite: Inventory_Base
     {
         scope=2;
         displayName="Gunpowder ""Kite""";
@@ -2851,7 +2851,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_WD40100ml: Inventory_Base
+    class IFT_Fuel_WD40100ml: Inventory_Base
     {
         scope=2;
         displayName="WD-40 (100ml)";
@@ -2881,7 +2881,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_WD40400ml: Inventory_Base
+    class IFT_Fuel_WD40400ml: Inventory_Base
     {
         scope=2;
         displayName="WD-40 (400ml)";
@@ -2911,7 +2911,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_AntiqueTeapot: Inventory_Base
+    class IFT_Valuable_AntiqueTeapot: Inventory_Base
     {
         scope=2;
         displayName="Antique teapot";
@@ -2941,7 +2941,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_AntiqueVase: Inventory_Base
+    class IFT_Valuable_AntiqueVase: Inventory_Base
     {
         scope=2;
         displayName="Antique vase";
@@ -2971,7 +2971,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GoldPocketWatchOnAChain: Inventory_Base
+    class IFT_Quest_GoldPocketWatch: Inventory_Base
     {
         scope=2;
         displayName="Gold pocket watch on a chain";
@@ -3001,7 +3001,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SilverPocketWatchOnAChain: Inventory_Base
+    class IFT_Quest_SilverPocketWatch: Inventory_Base
     {
         scope=2;
         displayName="Silver pocket watch on a chain";
@@ -3031,7 +3031,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BronzePocketWatchOnAChain: Inventory_Base
+    class IFT_Quest_BronzePocketWatch: Inventory_Base
     {
         scope=2;
         displayName="Bronze pocket watch on a chain";
@@ -3061,7 +3061,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GoldenZibboLighter: PetrolLighter
+    class IFT_Quest_GoldenZibbo: PetrolLighter
     {
         scope=2;
         displayName="Golden Zibbo lighter";
@@ -3091,7 +3091,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_OxBleach: Inventory_Base
+    class IFT_Household_OxBleach: Inventory_Base
     {
         scope=2;
         displayName="Ox bleach";
@@ -3121,7 +3121,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ClinWindowCleaner: Inventory_Base
+    class IFT_Household_Clin: Inventory_Base
     {
         scope=2;
         displayName="Clin window cleaner";
@@ -3151,7 +3151,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PAIDAntiRoachSpray: Inventory_Base
+    class IFT_Household_RoachSpray: Inventory_Base
     {
         scope=2;
         displayName="PAID AntiRoach spray";
@@ -3181,7 +3181,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PackOfSodiumBicarbonate: Inventory_Base
+    class IFT_Household_SodiumBicarbonate: Inventory_Base
     {
         scope=2;
         displayName="Pack of sodium bicarbonate";
@@ -3211,7 +3211,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_CorrugatedHose: Inventory_Base
+    class IFT_Build_CorrugatedHose: Inventory_Base
     {
         scope=2;
         displayName="Corrugated hose";
@@ -3241,7 +3241,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PackOfScrews: Inventory_Base
+    class IFT_Build_Screws: Inventory_Base
     {
         scope=2;
         displayName="Pack of screws";
@@ -3271,7 +3271,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BottleOfSalineSolution: Inventory_Base
+    class IFT_MedSup_SalineSolution: Inventory_Base
     {
         scope=2;
         displayName="Bottle of saline solution";
@@ -3301,7 +3301,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BottleOfHydrogenPeroxide: Inventory_Base
+    class IFT_MedSup_HydrogenPeroxide: Inventory_Base
     {
         scope=2;
         displayName="Bottle of hydrogen peroxide";
@@ -3331,7 +3331,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_WoodenClock: Inventory_Base
+    class IFT_Valuable_WoodenClock: Inventory_Base
     {
         scope=2;
         displayName="Wooden clock";
@@ -3361,7 +3361,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PieceOfPlexiglass: Inventory_Base
+    class IFT_Build_Plexiglass: Inventory_Base
     {
         scope=2;
         displayName="Piece of plexiglass";
@@ -3391,7 +3391,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR: Inventory_Base
+    class IFT_Dogtag_BEAR: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -3421,7 +3421,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagUSEC: Inventory_Base
+    class IFT_Dogtag_USEC: Inventory_Base
     {
         scope=2;
         displayName="Dogtag USEC";
@@ -3451,7 +3451,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_RolerSubmarinerGoldWristWatch: Inventory_Base
+    class IFT_Valuable_Roler: Inventory_Base
     {
         scope=2;
         displayName="Roler Submariner gold wrist watch";
@@ -3481,7 +3481,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_AlkalineCleanerForHeatExchangers: Inventory_Base
+    class IFT_Household_AlkalineCleaner: Inventory_Base
     {
         scope=2;
         displayName="Alkaline cleaner for heat exchangers";
@@ -3511,7 +3511,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PropaneTank5L: Inventory_Base
+    class IFT_Fuel_PropaneTank: Inventory_Base
     {
         scope=2;
         displayName="Propane tank (5L)";
@@ -3542,7 +3542,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BloodSample: Inventory_Base
+    class IFT_Quest_BloodSample: Inventory_Base
     {
         scope=2;
         displayName="Blood sample";
@@ -3572,7 +3572,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_CanOfMajaicaCoffeeBeans: Inventory_Base
+    class IFT_Household_MajaicaCoffee: Inventory_Base
     {
         scope=2;
         displayName="Can of Majaica coffee beans";
@@ -3602,7 +3602,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PliersElite: Pliers
+    class IFT_Tool_PliersElite: Pliers
     {
         scope=2;
         displayName="Pliers Elite";
@@ -3632,7 +3632,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Ophthalmoscope: Inventory_Base
+    class IFT_MedSup_Ophthalmoscope: Inventory_Base
     {
         scope=2;
         displayName="Ophthalmoscope";
@@ -3662,7 +3662,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PortablePowerbank: Inventory_Base
+    class IFT_Energy_Powerbank: Inventory_Base
     {
         scope=2;
         displayName="Portable Powerbank";
@@ -3692,7 +3692,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ChemicalContainer1: Inventory_Base
+    class IFT_Quest_ChemicalContainer1: Inventory_Base
     {
         scope=2;
         displayName="Chemical container #1";
@@ -3722,7 +3722,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MedicalBloodset: Inventory_Base
+    class IFT_MedSup_MedicalBloodset: Inventory_Base
     {
         scope=2;
         displayName="Medical bloodset";
@@ -3752,7 +3752,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_FuelConditioner: Inventory_Base
+    class IFT_Fuel_FuelConditioner: Inventory_Base
     {
         scope=2;
         displayName="Fuel conditioner";
@@ -3782,7 +3782,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Dogtagt: Inventory_Base
+    class IFT_Dogtag_Generic: Inventory_Base
     {
         scope=2;
         displayName="dogtagt";
@@ -3812,7 +3812,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_FireKleanGunLube: Inventory_Base
+    class IFT_Fuel_FireKlean: Inventory_Base
     {
         scope=2;
         displayName="#FireKlean gun lube";
@@ -3842,7 +3842,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Golden1GPhoneSmartphone: Inventory_Base
+    class IFT_Elec_Golden1GPhone: Inventory_Base
     {
         scope=2;
         displayName="Golden 1GPhone smartphone";
@@ -3872,7 +3872,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DeadlyslobSBeardOil: Inventory_Base
+    class IFT_Household_BeardOil: Inventory_Base
     {
         scope=2;
         displayName="Deadlyslob's beard oil";
@@ -3902,7 +3902,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GoldenRoosterFigurine: Inventory_Base
+    class IFT_Figurine_GoldenRooster: Inventory_Base
     {
         scope=2;
         displayName="Golden rooster figurine";
@@ -3932,7 +3932,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SilverBadge: Inventory_Base
+    class IFT_Valuable_SilverBadge: Inventory_Base
     {
         scope=2;
         displayName="Silver Badge";
@@ -3962,7 +3962,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_42SignatureBlendEnglishTea: Inventory_Base
+    class IFT_Household_EnglishTea: Inventory_Base
     {
         scope=2;
         displayName="42 Signature Blend English Tea";
@@ -3992,7 +3992,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BatteredAntiqueBook: Inventory_Base
+    class IFT_Valuable_AntiqueBook: Inventory_Base
     {
         scope=2;
         displayName="Battered antique book";
@@ -4022,7 +4022,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_OldFiresteel: Inventory_Base
+    class IFT_Valuable_OldFiresteel: Inventory_Base
     {
         scope=2;
         displayName="Old firesteel";
@@ -4052,7 +4052,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PortableDefibrillator: Defibrillator
+    class IFT_MedSup_Defibrillator: Defibrillator
     {
         scope=2;
         displayName="Portable defibrillator";
@@ -4083,7 +4083,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ChainWithProkillMedallion: Inventory_Base
+    class IFT_Valuable_ProkillMedallion: Inventory_Base
     {
         scope=2;
         displayName="Chain with Prokill medallion";
@@ -4113,7 +4113,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Paracord: Rope
+    class IFT_Household_Paracord: Rope
     {
         scope=2;
         displayName="Paracord";
@@ -4143,7 +4143,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Soap: Inventory_Base
+    class IFT_Household_Soap: Inventory_Base
     {
         scope=2;
         displayName="Soap";
@@ -4173,7 +4173,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ToiletPaper: Inventory_Base
+    class IFT_Household_ToiletPaper: Inventory_Base
     {
         scope=2;
         displayName="Toilet paper";
@@ -4203,7 +4203,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_6STEN140MMilitaryBattery: Inventory_Base
+    class IFT_Energy_MilitaryBattery: Inventory_Base
     {
         scope=2;
         displayName="6-STEN-140-M military battery";
@@ -4234,7 +4234,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_OFZ30x165mmShell: Inventory_Base
+    class IFT_Fuel_OFZShell: Inventory_Base
     {
         scope=2;
         displayName="OFZ 30x165mm shell";
@@ -4264,7 +4264,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_FP100FilterAbsorber: Inventory_Base
+    class IFT_Household_FP100Filter: Inventory_Base
     {
         scope=2;
         displayName="FP-100 filter absorber";
@@ -4295,7 +4295,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_HandDrill: Inventory_Base
+    class IFT_Tool_HandDrill: Inventory_Base
     {
         scope=2;
         displayName="Hand drill";
@@ -4325,7 +4325,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_RoundPliers: Pliers
+    class IFT_Tool_RoundPliers: Pliers
     {
         scope=2;
         displayName="Round pliers";
@@ -4355,7 +4355,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PressureGauge: Inventory_Base
+    class IFT_Build_PressureGauge: Inventory_Base
     {
         scope=2;
         displayName="Pressure gauge";
@@ -4385,7 +4385,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_AnalogThermometer: Inventory_Base
+    class IFT_Build_AnalogThermometer: Inventory_Base
     {
         scope=2;
         displayName="Analog thermometer";
@@ -4415,7 +4415,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MetalFuelTank: Inventory_Base
+    class IFT_Fuel_MetalFuelTank: Inventory_Base
     {
         scope=2;
         displayName="Metal fuel tank";
@@ -4446,7 +4446,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ExpeditionaryFuelTank: Inventory_Base
+    class IFT_Fuel_ExpeditionaryFuelTank: Inventory_Base
     {
         scope=2;
         displayName="Expeditionary fuel tank";
@@ -4477,7 +4477,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_WaterFilter: Inventory_Base
+    class IFT_Household_WaterFilter: Inventory_Base
     {
         scope=2;
         displayName="Water filter";
@@ -4507,7 +4507,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SiliconeTube: Inventory_Base
+    class IFT_Build_Silicone: Inventory_Base
     {
         scope=2;
         displayName="Silicone tube";
@@ -4537,7 +4537,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DisposableSyringe: Syringe
+    class IFT_MedSup_DisposableSyringe: Syringe
     {
         scope=2;
         displayName="Disposable syringe";
@@ -4567,7 +4567,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_WeaponParts: Inventory_Base
+    class IFT_Tool_WeaponParts: Inventory_Base
     {
         scope=2;
         displayName="Weapon parts";
@@ -4597,7 +4597,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GoldSkullRing: Inventory_Base
+    class IFT_Valuable_GoldSkullRing: Inventory_Base
     {
         scope=2;
         displayName="Gold skull ring";
@@ -4627,7 +4627,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SchamanShampoo: Inventory_Base
+    class IFT_Household_Shampoo: Inventory_Base
     {
         scope=2;
         displayName="Schaman shampoo";
@@ -4657,7 +4657,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MetalCuttingScissors: Inventory_Base
+    class IFT_Tool_MetalCuttingScissors: Inventory_Base
     {
         scope=2;
         displayName="Metal cutting scissors";
@@ -4687,7 +4687,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_OrtodontoxToothpaste: Inventory_Base
+    class IFT_Household_Ortodontox: Inventory_Base
     {
         scope=2;
         displayName="Ortodontox toothpaste";
@@ -4717,7 +4717,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Nippers: Inventory_Base
+    class IFT_Tool_Nippers: Inventory_Base
     {
         scope=2;
         displayName="Nippers";
@@ -4747,7 +4747,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_FlatScrewdriverLong: Screwdriver
+    class IFT_Tool_FlatScrewdriverLong: Screwdriver
     {
         scope=2;
         displayName="Flat screwdriver (Long)";
@@ -4777,7 +4777,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_FlatScrewdriver: Screwdriver
+    class IFT_Tool_FlatScrewdriver: Screwdriver
     {
         scope=2;
         displayName="Flat screwdriver";
@@ -4807,7 +4807,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GunpowderEagle: Inventory_Base
+    class IFT_Fuel_GunpowderEagle: Inventory_Base
     {
         scope=2;
         displayName="Gunpowder ""Eagle""";
@@ -4837,7 +4837,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GunpowderHawk: Inventory_Base
+    class IFT_Fuel_GunpowderHawk: Inventory_Base
     {
         scope=2;
         displayName="Gunpowder ""Hawk""";
@@ -4867,7 +4867,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ChristmasTreeOrnamentRed: Inventory_Base
+    class IFT_Valuable_OrnamentRed: Inventory_Base
     {
         scope=2;
         displayName="Christmas tree ornament (Red)";
@@ -4897,7 +4897,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ChristmasTreeOrnamentSilver: Inventory_Base
+    class IFT_Valuable_OrnamentSilver: Inventory_Base
     {
         scope=2;
         displayName="Christmas tree ornament (Silver)";
@@ -4927,7 +4927,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ChristmasTreeOrnamentViolet: Inventory_Base
+    class IFT_Valuable_OrnamentViolet: Inventory_Base
     {
         scope=2;
         displayName="Christmas tree ornament (Violet)";
@@ -4957,7 +4957,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GreenBatLithiumBattery: Inventory_Base
+    class IFT_Energy_GreenBat: Inventory_Base
     {
         scope=2;
         displayName="GreenBat lithium battery";
@@ -4987,7 +4987,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_CyclonRechargeableBattery: Inventory_Base
+    class IFT_Energy_CyclonBattery: Inventory_Base
     {
         scope=2;
         displayName="Cyclon rechargeable battery";
@@ -5017,7 +5017,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Repellent: Inventory_Base
+    class IFT_Household_Repellent: Inventory_Base
     {
         scope=2;
         displayName="Repellent";
@@ -5047,7 +5047,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SmokedChimneyDrainCleaner: Inventory_Base
+    class IFT_Household_DrainCleaner: Inventory_Base
     {
         scope=2;
         displayName="Smoked Chimney drain cleaner";
@@ -5077,7 +5077,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PackOfChlorine: Inventory_Base
+    class IFT_Household_Chlorine: Inventory_Base
     {
         scope=2;
         displayName="Pack of chlorine";
@@ -5107,7 +5107,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TubeOfPoxeramColdWelding: Inventory_Base
+    class IFT_Build_PoxeramColdWelding: Inventory_Base
     {
         scope=2;
         displayName="Tube of Poxeram cold welding";
@@ -5137,7 +5137,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_HuntingMatches: Matchbox
+    class IFT_Fuel_HuntingMatches: Matchbox
     {
         scope=2;
         displayName="Hunting matches";
@@ -5167,7 +5167,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SurvLSurvivorLighter: PetrolLighter
+    class IFT_Fuel_SurvLLighter: PetrolLighter
     {
         scope=2;
         displayName="SurvL Survivor Lighter";
@@ -5197,7 +5197,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_CorduraPolyamideFabric: Inventory_Base
+    class IFT_Household_CorduraFabric: Inventory_Base
     {
         scope=2;
         displayName="Cordura polyamide fabric";
@@ -5227,7 +5227,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_FleeceFabric: Inventory_Base
+    class IFT_Household_FleeceFabric: Inventory_Base
     {
         scope=2;
         displayName="Fleece fabric";
@@ -5257,7 +5257,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_RipstopFabric: Inventory_Base
+    class IFT_Household_RipstopFabric: Inventory_Base
     {
         scope=2;
         displayName="Ripstop fabric";
@@ -5287,7 +5287,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_AramidFiberFabric: Inventory_Base
+    class IFT_Household_AramidFabric: Inventory_Base
     {
         scope=2;
         displayName="Aramid fiber fabric";
@@ -5317,7 +5317,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_UZRGMGrenadeFuze: Inventory_Base
+    class IFT_Fuel_UZRGMFuze: Inventory_Base
     {
         scope=2;
         displayName="UZRGM grenade fuze";
@@ -5347,7 +5347,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_RavenFigurine: Inventory_Base
+    class IFT_Figurine_Raven: Inventory_Base
     {
         scope=2;
         displayName="Raven figurine";
@@ -5377,7 +5377,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_CanOfDrLupoSCoffeeBeans: Inventory_Base
+    class IFT_Household_DrLupoCoffee: Inventory_Base
     {
         scope=2;
         displayName="Can of Dr. Lupo's coffee beans";
@@ -5407,7 +5407,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_VeritasGuitarPick: Inventory_Base
+    class IFT_Valuable_GuitarPick: Inventory_Base
     {
         scope=2;
         displayName="Veritas guitar pick";
@@ -5437,7 +5437,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_CanOfThermite: Inventory_Base
+    class IFT_Fuel_Thermite: Inventory_Base
     {
         scope=2;
         displayName="Can of thermite";
@@ -5467,7 +5467,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_RatchetWrench: Wrench
+    class IFT_Tool_RatchetWrench: Wrench
     {
         scope=2;
         displayName="Ratchet wrench";
@@ -5497,7 +5497,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TP200TNTBrick: Inventory_Base
+    class IFT_Fuel_TNTBrick: Inventory_Base
     {
         scope=2;
         displayName="TP-200 TNT brick";
@@ -5527,7 +5527,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_T90MCommanderControlPanel: Inventory_Base
+    class IFT_Quest_T90MControlPanel: Inventory_Base
     {
         scope=2;
         displayName="T-90M Commander Control Panel";
@@ -5558,7 +5558,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LVNDMARKSRatPoison: Inventory_Base
+    class IFT_Household_RatPoison: Inventory_Base
     {
         scope=2;
         displayName="LVNDMARK's rat poison";
@@ -5588,7 +5588,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MBTIntegratedNavigationSystem: Inventory_Base
+    class IFT_Quest_MBTNavigation: Inventory_Base
     {
         scope=2;
         displayName="MBT Integrated Navigation System";
@@ -5619,7 +5619,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MilitaryCorrugatedTube: Inventory_Base
+    class IFT_Build_MilitaryCorrugatedTube: Inventory_Base
     {
         scope=2;
         displayName="Military corrugated tube";
@@ -5649,7 +5649,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PipeGripWrench: PipeWrench
+    class IFT_Tool_PipeGripWrench: PipeWrench
     {
         scope=2;
         displayName="Pipe grip wrench";
@@ -5680,7 +5680,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BulbexCableCutter: Inventory_Base
+    class IFT_Tool_CableCutter: Inventory_Base
     {
         scope=2;
         displayName="Bulbex cable cutter";
@@ -5710,7 +5710,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MetalSpareParts: Inventory_Base
+    class IFT_Build_MetalSpareParts: Inventory_Base
     {
         scope=2;
         displayName="Metal spare parts";
@@ -5740,7 +5740,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SewingKit: SewingKit
+    class IFT_Tool_SewingKit: SewingKit
     {
         scope=2;
         displayName="Sewing kit";
@@ -5770,7 +5770,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BEARBuddyPlushToy: Inventory_Base
+    class IFT_Valuable_BEARBuddy: Inventory_Base
     {
         scope=2;
         displayName="BEAR Buddy plush toy";
@@ -5800,7 +5800,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_AxelParrotFigurine: Inventory_Base
+    class IFT_Figurine_AxelParrot: Inventory_Base
     {
         scope=2;
         displayName="Axel parrot figurine";
@@ -5830,7 +5830,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PressPassIssuedForNoiceGuy: Inventory_Base
+    class IFT_Valuable_PressPass: Inventory_Base
     {
         scope=2;
         displayName="Press pass (issued for NoiceGuy)";
@@ -5860,7 +5860,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GoldenEgg: Inventory_Base
+    class IFT_Valuable_GoldenEgg: Inventory_Base
     {
         scope=2;
         displayName="Golden egg";
@@ -5890,7 +5890,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_CanOfWhiteSalt: Inventory_Base
+    class IFT_Household_Salt: Inventory_Base
     {
         scope=2;
         displayName="Can of white salt";
@@ -5920,7 +5920,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BottleOfOLOLOMultivitamins: VitaminBottle
+    class IFT_MedSup_OLOLO: VitaminBottle
     {
         scope=2;
         displayName="Bottle of OLOLO Multivitamins";
@@ -5950,7 +5950,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Awl: Inventory_Base
+    class IFT_Tool_Awl: Inventory_Base
     {
         scope=2;
         displayName="Awl";
@@ -5980,7 +5980,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SetOfFilesMaster: Inventory_Base
+    class IFT_Tool_FilesMaster: Inventory_Base
     {
         scope=2;
         displayName="Set of files ""Master""";
@@ -6010,7 +6010,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PackOfArseniyBuckwheat: Inventory_Base
+    class IFT_Household_Buckwheat: Inventory_Base
     {
         scope=2;
         displayName="Pack of Arseniy buckwheat";
@@ -6040,7 +6040,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_AquapepsWaterPurificationTablets: PurificationTablets
+    class IFT_MedSup_Aquapeps: PurificationTablets
     {
         scope=2;
         displayName="Aquapeps water purification tablets";
@@ -6070,7 +6070,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_AGGuitarPick: Inventory_Base
+    class IFT_Quest_AGGuitarPick: Inventory_Base
     {
         scope=2;
         displayName="AG guitar pick";
@@ -6100,7 +6100,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_FierceBlowSledgehammer: SledgeHammer
+    class IFT_Tool_Sledgehammer: SledgeHammer
     {
         scope=2;
         displayName="Fierce Blow sledgehammer";
@@ -6131,7 +6131,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BEAROperativeFigurine: Inventory_Base
+    class IFT_Figurine_BEAROperative: Inventory_Base
     {
         scope=2;
         displayName="BEAR operative figurine";
@@ -6161,7 +6161,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_USECOperativeFigurine: Inventory_Base
+    class IFT_Figurine_USECOperative: Inventory_Base
     {
         scope=2;
         displayName="USEC operative figurine";
@@ -6191,7 +6191,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_CultistFigurine: Inventory_Base
+    class IFT_Figurine_Cultist: Inventory_Base
     {
         scope=2;
         displayName="Cultist figurine";
@@ -6221,7 +6221,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PoliticianMutkevichFigurine: Inventory_Base
+    class IFT_Figurine_PoliticianMutkevich: Inventory_Base
     {
         scope=2;
         displayName="Politician Mutkevich figurine";
@@ -6251,7 +6251,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ScavFigurine: Inventory_Base
+    class IFT_Figurine_Scav: Inventory_Base
     {
         scope=2;
         displayName="Scav figurine";
@@ -6281,7 +6281,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_RyzhyFigurine: Inventory_Base
+    class IFT_Figurine_Ryzhy: Inventory_Base
     {
         scope=2;
         displayName="Ryzhy figurine";
@@ -6311,7 +6311,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DedMorozFigurine: Inventory_Base
+    class IFT_Figurine_DedMoroz: Inventory_Base
     {
         scope=2;
         displayName="Ded Moroz figurine";
@@ -6341,7 +6341,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MrKermanSCatHologram: Inventory_Base
+    class IFT_Valuable_CatHologram: Inventory_Base
     {
         scope=2;
         displayName="Mr Kerman's cat hologram";
@@ -6371,7 +6371,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LegaMedal: Inventory_Base
+    class IFT_Valuable_LegaMedal: Inventory_Base
     {
         scope=2;
         displayName="Lega Medal";
@@ -6401,7 +6401,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LockedEquipmentCrateRare: Inventory_Base
+    class IFT_Crate_EquipmentRare: Inventory_Base
     {
         scope=2;
         displayName="Locked equipment crate (Rare)";
@@ -6431,7 +6431,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DenFigurine: Inventory_Base
+    class IFT_Figurine_Den: Inventory_Base
     {
         scope=2;
         displayName="Den figurine";
@@ -6461,7 +6461,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LockedValuablesCrateRare: Inventory_Base
+    class IFT_Crate_ValuablesRare: Inventory_Base
     {
         scope=2;
         displayName="Locked valuables crate (Rare)";
@@ -6491,7 +6491,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ReshalaFigurine: Inventory_Base
+    class IFT_Figurine_Reshala: Inventory_Base
     {
         scope=2;
         displayName="Reshala figurine";
@@ -6521,7 +6521,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_KillaFigurine: Inventory_Base
+    class IFT_Figurine_Killa: Inventory_Base
     {
         scope=2;
         displayName="Killa figurine";
@@ -6551,7 +6551,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TagillaFigurine: Inventory_Base
+    class IFT_Figurine_Tagilla: Inventory_Base
     {
         scope=2;
         displayName="Tagilla figurine";
@@ -6581,7 +6581,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LockedEquipmentCrateEpic: Inventory_Base
+    class IFT_Crate_EquipmentEpic: Inventory_Base
     {
         scope=2;
         displayName="Locked equipment crate (Epic)";
@@ -6611,7 +6611,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LockedWeaponCrateEpic: Inventory_Base
+    class IFT_Crate_WeaponEpic: Inventory_Base
     {
         scope=2;
         displayName="Locked weapon crate (Epic)";
@@ -6641,7 +6641,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LockedSupplyCrateEpic: Inventory_Base
+    class IFT_Crate_SupplyEpic: Inventory_Base
     {
         scope=2;
         displayName="Locked supply crate (Epic)";
@@ -6671,7 +6671,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LockedValuablesCrateEpic: Inventory_Base
+    class IFT_Crate_ValuablesEpic: Inventory_Base
     {
         scope=2;
         displayName="Locked valuables crate (Epic)";
@@ -6701,7 +6701,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LockedEquipmentCrateCommon: Inventory_Base
+    class IFT_Crate_EquipmentCommon: Inventory_Base
     {
         scope=2;
         displayName="Locked equipment crate (Common)";
@@ -6731,7 +6731,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LockedWeaponCrateCommon: Inventory_Base
+    class IFT_Crate_WeaponCommon: Inventory_Base
     {
         scope=2;
         displayName="Locked weapon crate (Common)";
@@ -6761,7 +6761,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LockedSupplyCrateCommon: Inventory_Base
+    class IFT_Crate_SupplyCommon: Inventory_Base
     {
         scope=2;
         displayName="Locked supply crate (Common)";
@@ -6791,7 +6791,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LockedValuablesCrateCommon: Inventory_Base
+    class IFT_Crate_ValuablesCommon: Inventory_Base
     {
         scope=2;
         displayName="Locked valuables crate (Common)";
@@ -6821,7 +6821,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR_DogtagsBearEod: Inventory_Base
+    class IFT_Dogtag_BEAR2: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -6851,7 +6851,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR_DogtagsBearTue: Inventory_Base
+    class IFT_Dogtag_BEAR3: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -6881,7 +6881,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagUSEC_DogtagsUsecEod: Inventory_Base
+    class IFT_Dogtag_USEC2: Inventory_Base
     {
         scope=2;
         displayName="Dogtag USEC";
@@ -6911,7 +6911,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagUSEC_DogtagsUsecTue: Inventory_Base
+    class IFT_Dogtag_USEC3: Inventory_Base
     {
         scope=2;
         displayName="Dogtag USEC";
@@ -6941,7 +6941,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ChemicalSample: Inventory_Base
+    class IFT_Quest_ChemicalSample: Inventory_Base
     {
         scope=2;
         displayName="Chemical sample";
@@ -6971,7 +6971,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TamatthiKunaiKnifeReplica: Inventory_Base
+    class IFT_Valuable_KunaiReplica: Inventory_Base
     {
         scope=2;
         displayName="Tamatthi kunai knife replica";
@@ -7001,7 +7001,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ViibiinSneaker: Inventory_Base
+    class IFT_Valuable_Sneaker: Inventory_Base
     {
         scope=2;
         displayName="Viibiin sneaker";
@@ -7031,7 +7031,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_InseqGasPipeWrench: PipeWrench
+    class IFT_Tool_GasPipeWrench: PipeWrench
     {
         scope=2;
         displayName="Inseq gas pipe wrench";
@@ -7062,7 +7062,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_RadarStationSpareParts: Inventory_Base
+    class IFT_Elec_RadarParts: Inventory_Base
     {
         scope=2;
         displayName="Radar station spare parts";
@@ -7093,7 +7093,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_KOSAUAVElectronicJammingDevice: Inventory_Base
+    class IFT_Elec_KOSAJammer: Inventory_Base
     {
         scope=2;
         displayName="KOSA UAV electronic jamming device";
@@ -7123,7 +7123,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_GARYZONTPortableElectronicWarfareDevice: Inventory_Base
+    class IFT_Elec_Garyzont: Inventory_Base
     {
         scope=2;
         displayName="GARY ZONT portable electronic warfare device";
@@ -7153,7 +7153,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_JarOfPickles: Inventory_Base
+    class IFT_Food_Pickles: Inventory_Base
     {
         scope=2;
         displayName="Jar of pickles";
@@ -7183,7 +7183,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_OlivierSaladBox: Inventory_Base
+    class IFT_Food_OlivierSalad: Inventory_Base
     {
         scope=2;
         displayName="Olivier salad box";
@@ -7213,7 +7213,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Special40DegreeFuel: Inventory_Base
+    class IFT_Fuel_40DegreeFuel: Inventory_Base
     {
         scope=2;
         displayName="Special 40-degree fuel";
@@ -7244,7 +7244,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SHYSHKAChristmasTreeLifeExtender: Inventory_Base
+    class IFT_Household_Shyshka: Inventory_Base
     {
         scope=2;
         displayName="SHYSHKA Christmas tree life extender";
@@ -7274,7 +7274,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR_DogtagsPrestige01: Inventory_Base
+    class IFT_Dogtag_BEAR4: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -7304,7 +7304,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR_DogtagsPrestige02: Inventory_Base
+    class IFT_Dogtag_BEAR5: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -7334,7 +7334,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ContainerWithSuspiciousSubstance: Inventory_Base
+    class IFT_Quest_SuspiciousContainer: Inventory_Base
     {
         scope=2;
         displayName="Container with suspicious substance";
@@ -7364,7 +7364,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_NailheadFigurine: Inventory_Base
+    class IFT_Figurine_Nailhead: Inventory_Base
     {
         scope=2;
         displayName="Nailhead figurine";
@@ -7394,7 +7394,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PetyaCrookerFigurine: Inventory_Base
+    class IFT_Figurine_PetyaCrooker: Inventory_Base
     {
         scope=2;
         displayName="Petya Crooker figurine";
@@ -7424,7 +7424,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_CountBloodsuckerFigurine: Inventory_Base
+    class IFT_Figurine_CountBloodsucker: Inventory_Base
     {
         scope=2;
         displayName="Count Bloodsucker figurine";
@@ -7454,7 +7454,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_XenoalienFigurine: Inventory_Base
+    class IFT_Figurine_Xenoalien: Inventory_Base
     {
         scope=2;
         displayName="Xenoalien figurine";
@@ -7484,7 +7484,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PointyGuyFigurine: Inventory_Base
+    class IFT_Figurine_PointyGuy: Inventory_Base
     {
         scope=2;
         displayName="Pointy guy figurine";
@@ -7514,7 +7514,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TagillaSWeldingMaskZABEYReplica: Inventory_Base
+    class IFT_Valuable_TagillaMask: Inventory_Base
     {
         scope=2;
         displayName="Tagilla's welding mask ""ZABEY"" (Replica)";
@@ -7544,7 +7544,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagUSEC_DogtagsPrestige03: Inventory_Base
+    class IFT_Dogtag_USEC4: Inventory_Base
     {
         scope=2;
         displayName="Dogtag USEC";
@@ -7574,7 +7574,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagUSEC_DogtagsPrestige04: Inventory_Base
+    class IFT_Dogtag_USEC5: Inventory_Base
     {
         scope=2;
         displayName="Dogtag USEC";
@@ -7604,7 +7604,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PMCOriginsFigurine: Inventory_Base
+    class IFT_Figurine_PMCOrigins: Inventory_Base
     {
         scope=2;
         displayName="PMC Origins figurine";
@@ -7634,7 +7634,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BDDogtagFerrum: Inventory_Base
+    class IFT_Dogtag_BDFerrum: Inventory_Base
     {
         scope=2;
         displayName="BD dogtag •| Ferrum";
@@ -7664,7 +7664,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BDDogtagGreen: Inventory_Base
+    class IFT_Dogtag_BDGreen: Inventory_Base
     {
         scope=2;
         displayName="BD dogtag •|| Green";
@@ -7694,7 +7694,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MarkedDogtagBEAR: Inventory_Base
+    class IFT_Dogtag_MarkedBEAR: Inventory_Base
     {
         scope=2;
         displayName="Marked dogtag BEAR";
@@ -7724,7 +7724,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BDDogtagRed: Inventory_Base
+    class IFT_Dogtag_BDRed: Inventory_Base
     {
         scope=2;
         displayName="BD dogtag •||| Red";
@@ -7754,7 +7754,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DoubleDogtagBEAR: Inventory_Base
+    class IFT_Dogtag_DoubleBEAR: Inventory_Base
     {
         scope=2;
         displayName="Double dogtag BEAR";
@@ -7784,7 +7784,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR2: Inventory_Base
+    class IFT_Dogtag_BEAR6: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -7814,7 +7814,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR3: Inventory_Base
+    class IFT_Dogtag_BEAR7: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -7844,7 +7844,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR4: Inventory_Base
+    class IFT_Dogtag_BEAR8: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -7874,7 +7874,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR5: Inventory_Base
+    class IFT_Dogtag_BEAR9: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -7904,7 +7904,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR6: Inventory_Base
+    class IFT_Dogtag_BEAR10: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -7934,7 +7934,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR7: Inventory_Base
+    class IFT_Dogtag_BEAR11: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -7964,7 +7964,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR8: Inventory_Base
+    class IFT_Dogtag_BEAR12: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -7994,7 +7994,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR9: Inventory_Base
+    class IFT_Dogtag_BEAR13: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -8024,7 +8024,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR10: Inventory_Base
+    class IFT_Dogtag_BEAR14: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -8054,7 +8054,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR11: Inventory_Base
+    class IFT_Dogtag_BEAR15: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -8084,7 +8084,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR12: Inventory_Base
+    class IFT_Dogtag_BEAR16: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -8114,7 +8114,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR13: Inventory_Base
+    class IFT_Dogtag_BEAR17: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -8144,7 +8144,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR14: Inventory_Base
+    class IFT_Dogtag_BEAR18: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -8174,7 +8174,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR15: Inventory_Base
+    class IFT_Dogtag_BEAR19: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -8204,7 +8204,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR16: Inventory_Base
+    class IFT_Dogtag_BEAR20: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -8234,7 +8234,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DogtagBEAR17: Inventory_Base
+    class IFT_Dogtag_BEAR21: Inventory_Base
     {
         scope=2;
         displayName="Dogtag BEAR";
@@ -8264,7 +8264,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MazoniGoldenDumbbell: Inventory_Base
+    class IFT_Valuable_GoldenDumbbell: Inventory_Base
     {
         scope=2;
         displayName="Mazoni golden dumbbell";
@@ -8294,7 +8294,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_AcesoXpressSemiAutomaticBiochemicalAnaly: Inventory_Base
+    class IFT_MedSup_AcesoXpress: Inventory_Base
     {
         scope=2;
         displayName="Aceso Xpress semi-automatic biochemical analyzer";
@@ -8324,7 +8324,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_IBXGigachadCryptographicProcessor: Inventory_Base
+    class IFT_Elec_GigachadProcessor: Inventory_Base
     {
         scope=2;
         displayName="IBX Gigachad cryptographic processor";
@@ -8354,7 +8354,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MementoServerRAMModule: Inventory_Base
+    class IFT_Elec_MementoRAM: Inventory_Base
     {
         scope=2;
         displayName="Memento Server RAM Module";
@@ -8384,7 +8384,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_AMG10HydraulicFluid: Inventory_Base
+    class IFT_Fuel_AMG10: Inventory_Base
     {
         scope=2;
         displayName="AMG-10 hydraulic fluid";
@@ -8414,7 +8414,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_IcebreakerModelKit: Inventory_Base
+    class IFT_Valuable_IcebreakerModelKit: Inventory_Base
     {
         scope=2;
         displayName="Icebreaker model kit";
@@ -8444,7 +8444,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_IcebreakerModel: Inventory_Base
+    class IFT_Valuable_IcebreakerModel: Inventory_Base
     {
         scope=2;
         displayName="Icebreaker model";
@@ -8474,7 +8474,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_144KORDSSD: Inventory_Base
+    class IFT_Intel_144KORDSSD: Inventory_Base
     {
         scope=2;
         displayName="14-4 KORD SSD";
@@ -8504,7 +8504,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DiaryOfMechanicSFriend: Inventory_Base
+    class IFT_Intel_MechanicFriendDiary: Inventory_Base
     {
         scope=2;
         displayName="Diary of Mechanic's friend";
@@ -8534,7 +8534,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DundukFloppyDisk: Inventory_Base
+    class IFT_Intel_DundukFloppyDisk: Inventory_Base
     {
         scope=2;
         displayName="Dunduk floppy disk";
@@ -8564,7 +8564,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_FinancialDocuments: Inventory_Base
+    class IFT_Intel_FinancialDocuments: Inventory_Base
     {
         scope=2;
         displayName="Financial documents";
@@ -8594,7 +8594,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_IcebreakerReactorComponent: Inventory_Base
+    class IFT_Other_IcebreakerReactorPart: Inventory_Base
     {
         scope=2;
         displayName="Icebreaker reactor component";
@@ -8624,7 +8624,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MedicalDocuments: Inventory_Base
+    class IFT_Intel_MedicalDocuments: Inventory_Base
     {
         scope=2;
         displayName="Medical documents";
@@ -8654,7 +8654,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TechnicalDocumentation: Inventory_Base
+    class IFT_Intel_TechnicalDocumentation: Inventory_Base
     {
         scope=2;
         displayName="Technical documentation";
@@ -8684,7 +8684,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PMCPersonnelFiles: Inventory_Base
+    class IFT_Intel_PMCPersonnelFiles: Inventory_Base
     {
         scope=2;
         displayName="PMC personnel files";
@@ -8714,7 +8714,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ProjectDocumentation: Inventory_Base
+    class IFT_Intel_ProjectDocumentation: Inventory_Base
     {
         scope=2;
         displayName="Project documentation";
@@ -8744,7 +8744,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BlueprintsAndTechnicalDocumentation: Inventory_Base
+    class IFT_Intel_Blueprints: Inventory_Base
     {
         scope=2;
         displayName="Blueprints and technical documentation";
@@ -8774,7 +8774,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ClassifiedDocuments: Inventory_Base
+    class IFT_Intel_ClassifiedDocuments: Inventory_Base
     {
         scope=2;
         displayName="Classified documents";
@@ -8804,7 +8804,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TestDocumentation: Inventory_Base
+    class IFT_Intel_TestDocumentation: Inventory_Base
     {
         scope=2;
         displayName="Test documentation";
@@ -8834,7 +8834,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_UserDocumentation: Inventory_Base
+    class IFT_Intel_UserDocumentation: Inventory_Base
     {
         scope=2;
         displayName="User documentation";
@@ -8864,7 +8864,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SudakTudakMarineRepairKit: Inventory_Base
+    class IFT_Gear_MarineRepairKit: Inventory_Base
     {
         scope=2;
         displayName="Sudak-Tudak marine repair kit";
@@ -8894,7 +8894,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_Tangerine: Inventory_Base
+    class IFT_Valuable_Tangerine: Inventory_Base
     {
         scope=2;
         displayName="Tangerine";
@@ -8924,7 +8924,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_EverclearTwoStageWaterFilter: Inventory_Base
+    class IFT_Household_EverclearFilter: Inventory_Base
     {
         scope=2;
         displayName="Everclear two-stage water filter";
@@ -8954,7 +8954,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TwitchDropsPlaque: Inventory_Base
+    class IFT_Other_TwitchDropsPlaque: Inventory_Base
     {
         scope=2;
         displayName="Twitch Drops plaque (Summer 2024)";
@@ -8984,7 +8984,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BlackDivisionOperatorFigurine: Inventory_Base
+    class IFT_Figurine_BlackDivisionOperator: Inventory_Base
     {
         scope=2;
         displayName="Black Division Operator figurine";
@@ -9014,7 +9014,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BlackDivisionTeamLeaderFigurine: Inventory_Base
+    class IFT_Figurine_BlackDivisionTeamLeader: Inventory_Base
     {
         scope=2;
         displayName="Black Division Team Leader figurine";
@@ -9044,7 +9044,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_BTRFigurine: Inventory_Base
+    class IFT_Figurine_BTR: Inventory_Base
     {
         scope=2;
         displayName="BTR figurine";
@@ -9074,7 +9074,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_HideoutCatFigurine: Inventory_Base
+    class IFT_Figurine_HideoutCat: Inventory_Base
     {
         scope=2;
         displayName="Hideout Cat figurine";
@@ -9104,7 +9104,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DuckFigurine: Inventory_Base
+    class IFT_Figurine_Duck: Inventory_Base
     {
         scope=2;
         displayName="Duck figurine";
@@ -9134,7 +9134,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_ElvisvistaFigurine: Inventory_Base
+    class IFT_Figurine_Elvisvista: Inventory_Base
     {
         scope=2;
         displayName="Elvisvista figurine";
@@ -9164,7 +9164,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_FenceFigurine: Inventory_Base
+    class IFT_Figurine_Fence: Inventory_Base
     {
         scope=2;
         displayName="Fence figurine";
@@ -9194,7 +9194,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_JaegerFigurine: Inventory_Base
+    class IFT_Figurine_Jaeger: Inventory_Base
     {
         scope=2;
         displayName="Jaeger figurine";
@@ -9224,7 +9224,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LightkeeperFigurine: Inventory_Base
+    class IFT_Figurine_Lightkeeper: Inventory_Base
     {
         scope=2;
         displayName="Lightkeeper figurine";
@@ -9254,7 +9254,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MechanicFigurine: Inventory_Base
+    class IFT_Figurine_Mechanic: Inventory_Base
     {
         scope=2;
         displayName="Mechanic figurine";
@@ -9284,7 +9284,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PeacekeeperFigurine: Inventory_Base
+    class IFT_Figurine_Peacekeeper: Inventory_Base
     {
         scope=2;
         displayName="Peacekeeper figurine";
@@ -9314,7 +9314,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PraporFigurine: Inventory_Base
+    class IFT_Figurine_Prapor: Inventory_Base
     {
         scope=2;
         displayName="Prapor figurine";
@@ -9344,7 +9344,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_HardenedPMCFigurine: Inventory_Base
+    class IFT_Figurine_HardenedPMC: Inventory_Base
     {
         scope=2;
         displayName="Hardened PMC figurine";
@@ -9374,7 +9374,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_EscapeFigurine: Inventory_Base
+    class IFT_Figurine_Escape: Inventory_Base
     {
         scope=2;
         displayName="Escape figurine";
@@ -9404,7 +9404,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PMCOriginsFigurine2: Inventory_Base
+    class IFT_Figurine_PMCOrigins2: Inventory_Base
     {
         scope=2;
         displayName="PMC Origins figurine";
@@ -9434,7 +9434,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PMCHardenedFigurine: Inventory_Base
+    class IFT_Figurine_PMCHardened: Inventory_Base
     {
         scope=2;
         displayName="PMC Hardened figurine";
@@ -9464,7 +9464,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_PMCEscapeFigurine: Inventory_Base
+    class IFT_Figurine_PMCEscape: Inventory_Base
     {
         scope=2;
         displayName="PMC Escape figurine";
@@ -9494,7 +9494,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_RagmanFigurine: Inventory_Base
+    class IFT_Figurine_Ragman: Inventory_Base
     {
         scope=2;
         displayName="Ragman figurine";
@@ -9524,7 +9524,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_RefFigurine: Inventory_Base
+    class IFT_Figurine_Ref: Inventory_Base
     {
         scope=2;
         displayName="Ref figurine";
@@ -9554,7 +9554,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_MastichinFigurine: Inventory_Base
+    class IFT_Figurine_Mastichin: Inventory_Base
     {
         scope=2;
         displayName="Mastichin figurine";
@@ -9584,7 +9584,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_SkierFigurine: Inventory_Base
+    class IFT_Figurine_Skier: Inventory_Base
     {
         scope=2;
         displayName="Skier figurine";
@@ -9614,7 +9614,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_FigurineStand: Inventory_Base
+    class IFT_Figurine_Stand: Inventory_Base
     {
         scope=2;
         displayName="Figurine stand";
@@ -9644,7 +9644,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_WalkingTankFigurine: Inventory_Base
+    class IFT_Figurine_WalkingTank: Inventory_Base
     {
         scope=2;
         displayName="Walking Tank figurine";
@@ -9674,7 +9674,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TherapistFigurine: Inventory_Base
+    class IFT_Figurine_Therapist: Inventory_Base
     {
         scope=2;
         displayName="Therapist figurine";
@@ -9704,7 +9704,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_WedgeFigurine: Inventory_Base
+    class IFT_Figurine_Wedge: Inventory_Base
     {
         scope=2;
         displayName="Wedge figurine";
@@ -9734,7 +9734,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LeftHalfOfAPhysicalBitcoin: Inventory_Base
+    class IFT_Valuable_BitcoinLeftHalf: Inventory_Base
     {
         scope=2;
         displayName="Left half of a Physical Bitcoin";
@@ -9764,7 +9764,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_RightHalfOfAPhysicalBitcoin: Inventory_Base
+    class IFT_Valuable_BitcoinRightHalf: Inventory_Base
     {
         scope=2;
         displayName="Right half of a Physical Bitcoin";
@@ -9794,7 +9794,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_DesmondPilakCD: Inventory_Base
+    class IFT_Valuable_DesmondPilakCD: Inventory_Base
     {
         scope=2;
         displayName="DesmondPilak CD";
@@ -9824,7 +9824,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_LMKC130ModelAircraft: Inventory_Base
+    class IFT_Valuable_KC130Model: Inventory_Base
     {
         scope=2;
         displayName="LM KC-130 model aircraft";
@@ -9854,7 +9854,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_TarCoin: Inventory_Base
+    class IFT_Money_TarCoin: Inventory_Base
     {
         scope=2;
         displayName="TarCoin";
@@ -9884,7 +9884,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Barter_WYCCAxe: Inventory_Base
+    class IFT_Other_WYCCAxe: Inventory_Base
     {
         scope=2;
         displayName="WYCC axe";

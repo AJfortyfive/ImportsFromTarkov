@@ -60,7 +60,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_SlickersChocolateBar: Zagorky_ColorBase
+    class IFT_Food_Slickers: Zagorky_ColorBase
     {
         scope=2;
         displayName="Slickers chocolate bar";
@@ -90,7 +90,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfPacificSaury: IFT_FoodCan_Base
+    class IFT_Food_PacificSaury: IFT_FoodCan_Base
     {
         scope=2;
         displayName="Can of pacific saury";
@@ -120,7 +120,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfPacificSaury_Opened: IFT_FoodCan_Opened_Base
+    class IFT_Food_PacificSaury_Opened: IFT_FoodCan_Opened_Base
     {
         scope=2;
         displayName="Can of pacific saury";
@@ -150,7 +150,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfCondensedMilk: IFT_FoodCan_Base
+    class IFT_Food_CondensedMilk: IFT_FoodCan_Base
     {
         scope=2;
         displayName="Can of condensed milk";
@@ -180,7 +180,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfCondensedMilk_Opened: IFT_FoodCan_Opened_Base
+    class IFT_Food_CondensedMilk_Opened: IFT_FoodCan_Opened_Base
     {
         scope=2;
         displayName="Can of condensed milk";
@@ -240,7 +240,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfHumpbackSalmon: IFT_FoodCan_Base
+    class IFT_Food_HumpbackSalmon: IFT_FoodCan_Base
     {
         scope=2;
         displayName="Can of humpback salmon";
@@ -270,7 +270,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfHumpbackSalmon_Opened: IFT_FoodCan_Opened_Base
+    class IFT_Food_HumpbackSalmon_Opened: IFT_FoodCan_Opened_Base
     {
         scope=2;
         displayName="Can of humpback salmon";
@@ -300,7 +300,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfGreenPeas: IFT_FoodCan_Base
+    class IFT_Food_GreenPeas: IFT_FoodCan_Base
     {
         scope=2;
         displayName="Can of green peas";
@@ -330,7 +330,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfGreenPeas_Opened: IFT_FoodCan_Opened_Base
+    class IFT_Food_GreenPeas_Opened: IFT_FoodCan_Opened_Base
     {
         scope=2;
         displayName="Can of green peas";
@@ -360,7 +360,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfBeefStewSmall: IFT_FoodCan_Base
+    class IFT_Food_BeefStewSmall: IFT_FoodCan_Base
     {
         scope=2;
         displayName="Can of beef stew (Small)";
@@ -390,7 +390,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfBeefStewSmall_Opened: IFT_FoodCan_Opened_Base
+    class IFT_Food_BeefStewSmall_Opened: IFT_FoodCan_Opened_Base
     {
         scope=2;
         displayName="Can of beef stew (Small)";
@@ -420,7 +420,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfSquashSpread: IFT_FoodCan_Base
+    class IFT_Food_SquashSpread: IFT_FoodCan_Base
     {
         scope=2;
         displayName="Can of squash spread";
@@ -450,7 +450,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfSquashSpread_Opened: IFT_FoodCan_Opened_Base
+    class IFT_Food_SquashSpread_Opened: IFT_FoodCan_Opened_Base
     {
         scope=2;
         displayName="Can of squash spread";
@@ -480,7 +480,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_PackOfOatFlakes: BoxCerealCrunchin
+    class IFT_Food_OatFlakes: BoxCerealCrunchin
     {
         scope=2;
         displayName="Pack of oat flakes";
@@ -510,7 +510,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfHerring: IFT_FoodCan_Base
+    class IFT_Food_Herring: IFT_FoodCan_Base
     {
         scope=2;
         displayName="Can of herring";
@@ -540,7 +540,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfHerring_Opened: IFT_FoodCan_Opened_Base
+    class IFT_Food_Herring_Opened: IFT_FoodCan_Opened_Base
     {
         scope=2;
         displayName="Can of herring";
@@ -570,7 +570,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfBeefStewLarge: IFT_FoodCan_Base
+    class IFT_Food_BeefStewLarge: IFT_FoodCan_Base
     {
         scope=2;
         displayName="Can of beef stew (Large)";
@@ -600,7 +600,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfBeefStewLarge_Opened: IFT_FoodCan_Opened_Base
+    class IFT_Food_BeefStewLarge_Opened: IFT_FoodCan_Opened_Base
     {
         scope=2;
         displayName="Can of beef stew (Large)";
@@ -630,7 +630,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_AlyonkaChocolateBar: Zagorky_ColorBase
+    class IFT_Food_Alyonka: Zagorky_ColorBase
     {
         scope=2;
         displayName="Alyonka chocolate bar";
@@ -660,7 +660,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_EmelyaRyeCroutons: Crackers
+    class IFT_Food_EmelyaCroutons: Crackers
     {
         scope=2;
         displayName="Emelya rye croutons";
@@ -690,7 +690,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_IskraRationPack: BoxCerealCrunchin
+    class IFT_Food_IskraRation: BoxCerealCrunchin
     {
         scope=2;
         displayName="Iskra ration pack";
@@ -720,7 +720,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_MRERationPack: BoxCerealCrunchin
+    class IFT_Food_MRERation: BoxCerealCrunchin
     {
         scope=2;
         displayName="MRE ration pack";
@@ -750,7 +750,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_PackOfSugar: PowderedMilk
+    class IFT_Food_Sugar: PowderedMilk
     {
         scope=2;
         displayName="Pack of sugar";
@@ -780,7 +780,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_JarOfDevilDogMayo: Marmalade
+    class IFT_Food_DevilDogMayo: Marmalade
     {
         scope=2;
         displayName="Jar of DevilDog mayo";
@@ -810,7 +810,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfSprats: IFT_FoodCan_Base
+    class IFT_Food_Sprats: IFT_FoodCan_Base
     {
         scope=2;
         displayName="Can of sprats";
@@ -840,7 +840,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfSprats_Opened: IFT_FoodCan_Opened_Base
+    class IFT_Food_Sprats_Opened: IFT_FoodCan_Opened_Base
     {
         scope=2;
         displayName="Can of sprats";
@@ -870,7 +870,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_SaltyDogBeefSausage: Crackers
+    class IFT_Food_SaltyDogSausage: Crackers
     {
         scope=2;
         displayName="Salty Dog beef sausage";
@@ -900,7 +900,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_PackOfInstantNoodles: BoxCerealCrunchin
+    class IFT_Food_InstantNoodles: BoxCerealCrunchin
     {
         scope=2;
         displayName="Pack of instant noodles";
@@ -930,7 +930,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_PackOfTarkerDriedMeat: Crackers
+    class IFT_Food_TarkerDriedMeat: Crackers
     {
         scope=2;
         displayName="Pack of Tarker dried meat";
@@ -960,7 +960,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_BottleOfWater06L: WaterBottle
+    class IFT_Drink_Water: WaterBottle
     {
         scope=2;
         displayName="Bottle of water (0.6L)";
@@ -990,7 +990,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_PackOfRussianArmyPineappleJuice: SodaCan_ColorBase
+    class IFT_Drink_PineappleJuice: SodaCan_ColorBase
     {
         scope=2;
         displayName="Pack of Russian Army pineapple juice";
@@ -1020,7 +1020,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_CanOfIceGreenTea: SodaCan_ColorBase
+    class IFT_Drink_IceGreenTea: SodaCan_ColorBase
     {
         scope=2;
         displayName="Can of Ice Green tea";
@@ -1050,7 +1050,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_PackOfAppleJuice: SodaCan_ColorBase
+    class IFT_Drink_AppleJuice: SodaCan_ColorBase
     {
         scope=2;
         displayName="Pack of apple juice";
@@ -1080,7 +1080,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_PackOfGrandJuice: SodaCan_ColorBase
+    class IFT_Drink_GrandJuice: SodaCan_ColorBase
     {
         scope=2;
         displayName="Pack of Grand juice";
@@ -1110,7 +1110,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_PackOfVitaJuice: SodaCan_ColorBase
+    class IFT_Drink_VitaJuice: SodaCan_ColorBase
     {
         scope=2;
         displayName="Pack of Vita juice";
@@ -1140,7 +1140,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_CanOfMaxEnergyEnergyDrink: SodaCan_ColorBase
+    class IFT_Drink_MaxEnergy: SodaCan_ColorBase
     {
         scope=2;
         displayName="Can of Max Energy energy drink";
@@ -1170,7 +1170,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_CanOfTarColaSoda: SodaCan_ColorBase
+    class IFT_Drink_TarCola: SodaCan_ColorBase
     {
         scope=2;
         displayName="Can of TarCola soda";
@@ -1200,7 +1200,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_PackOfMilk: SodaCan_ColorBase
+    class IFT_Drink_Milk: SodaCan_ColorBase
     {
         scope=2;
         displayName="Pack of milk";
@@ -1230,7 +1230,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_CanOfHotRodEnergyDrink: SodaCan_ColorBase
+    class IFT_Drink_HotRod: SodaCan_ColorBase
     {
         scope=2;
         displayName="Can of Hot Rod energy drink";
@@ -1260,7 +1260,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_AquamariWaterBottleWithFilter: FilteringBottle
+    class IFT_Drink_Aquamari: FilteringBottle
     {
         scope=2;
         displayName="Aquamari water bottle with filter";
@@ -1290,7 +1290,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_CanisterWithPurifiedWater: WaterBottle
+    class IFT_Drink_PurifiedWater: WaterBottle
     {
         scope=2;
         displayName="Canister with purified water";
@@ -1322,7 +1322,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_BottleOfFierceHatchlingMoonshine: WaterBottle
+    class IFT_Drink_Moonshine: WaterBottle
     {
         scope=2;
         displayName="Bottle of Fierce Hatchling moonshine";
@@ -1353,7 +1353,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_BottleOfDanJackielWhiskey: WaterBottle
+    class IFT_Drink_DanJackielWhiskey: WaterBottle
     {
         scope=2;
         displayName="Bottle of Dan Jackiel whiskey";
@@ -1384,7 +1384,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_BottleOfTarkovskayaVodka: WaterBottle
+    class IFT_Drink_Vodka: WaterBottle
     {
         scope=2;
         displayName="Bottle of Tarkovskaya vodka";
@@ -1415,7 +1415,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_BottleOfNorvinskyYadreniyPremiumKvass06L: WaterBottle
+    class IFT_Drink_Kvass: WaterBottle
     {
         scope=2;
         displayName="Bottle of Norvinsky Yadreniy premium kvass (0.6L)";
@@ -1476,7 +1476,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_CanOfRatColaSoda: SodaCan_ColorBase
+    class IFT_Drink_RatCola: SodaCan_ColorBase
     {
         scope=2;
         displayName="Can of RatCola soda";
@@ -1506,7 +1506,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_BottleOfPevkoLightBeer: WaterBottle
+    class IFT_Drink_PevkoBeer: WaterBottle
     {
         scope=2;
         displayName="Bottle of Pevko Light beer";
@@ -1537,7 +1537,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_FrenchBakeryBaguette: Crackers
+    class IFT_Food_Baguette: Crackers
     {
         scope=2;
         displayName="French bakery baguette";
@@ -1567,7 +1567,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfGigaBeefMeat: IFT_FoodCan_Base
+    class IFT_Food_GigaBeef: IFT_FoodCan_Base
     {
         scope=2;
         displayName="Can of GigaBeef meat";
@@ -1597,7 +1597,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfGigaBeefMeat_Opened: IFT_FoodCan_Opened_Base
+    class IFT_Food_GigaBeef_Opened: IFT_FoodCan_Opened_Base
     {
         scope=2;
         displayName="Can of GigaBeef meat";
@@ -1627,7 +1627,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfDuckPate: IFT_FoodCan_Base
+    class IFT_Food_DuckPate: IFT_FoodCan_Base
     {
         scope=2;
         displayName="Can of duck pate";
@@ -1657,7 +1657,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Food_CanOfDuckPate_Opened: IFT_FoodCan_Opened_Base
+    class IFT_Food_DuckPate_Opened: IFT_FoodCan_Opened_Base
     {
         scope=2;
         displayName="Can of duck pate";
@@ -1687,7 +1687,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Drink_BottleOfYMXCWater: WaterBottle
+    class IFT_Drink_YMXCWater: WaterBottle
     {
         scope=2;
         displayName="Bottle of YMXC water";

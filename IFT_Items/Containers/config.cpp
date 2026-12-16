@@ -13,7 +13,7 @@ class CfgVehicles
     class Inventory_Base;
     class Container_Base;
     // ---- IFT loot port (generated) ----
-    class IFT_Case_PistolCase: Container_Base
+    class IFT_Case_Pistol: Container_Base
     {
         scope=2;
         displayName="Pistol case";
@@ -79,7 +79,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_DocumentsCase: Container_Base
+    class IFT_Case_Documents: Container_Base
     {
         scope=2;
         displayName="Documents case";
@@ -112,7 +112,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_BankCase: Container_Base
+    class IFT_Quest_BankCase: Container_Base
     {
         scope=2;
         displayName="Bank case";
@@ -145,7 +145,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_CaseFromSafetyDepositBox: Container_Base
+    class IFT_Quest_SafetyDepositCase: Container_Base
     {
         scope=2;
         displayName="Case from safety deposit box";
@@ -178,7 +178,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_CarbonCase: Container_Base
+    class IFT_Quest_CarbonCase: Container_Base
     {
         scope=2;
         displayName="Carbon case";
@@ -244,7 +244,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_MoneyCase: Container_Base
+    class IFT_Case_Money: Container_Base
     {
         scope=2;
         displayName="Money case";
@@ -277,7 +277,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_WeaponCase: Container_Base
+    class IFT_Case_Weapon: Container_Base
     {
         scope=2;
         displayName="Weapon case";
@@ -310,7 +310,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_ItemCase: Container_Base
+    class IFT_Case_Item: Container_Base
     {
         scope=2;
         displayName="Item case";
@@ -343,7 +343,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_MedicineCase: Container_Base
+    class IFT_Case_Medicine: Container_Base
     {
         scope=2;
         displayName="Medicine case";
@@ -376,7 +376,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_AmmunitionCase: Container_Base
+    class IFT_Case_Ammunition: Container_Base
     {
         scope=2;
         displayName="Ammunition case";
@@ -409,7 +409,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_THICCWeaponCase: Container_Base
+    class IFT_Case_THICCWeapon: Container_Base
     {
         scope=2;
         displayName="T H I C C Weapon case";
@@ -442,7 +442,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_LuckyScavJunkBox: Container_Base
+    class IFT_Case_ScavJunkbox: Container_Base
     {
         scope=2;
         displayName="Lucky Scav Junk box";
@@ -475,7 +475,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_MrHolodilnickThermalBag: Container_Base
+    class IFT_Case_MrHolodilnick: Container_Base
     {
         scope=2;
         displayName="Mr. Holodilnick thermal bag";
@@ -508,7 +508,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_DogtagCase: Container_Base
+    class IFT_Case_Dogtags: Container_Base
     {
         scope=2;
         displayName="Dogtag case";
@@ -541,7 +541,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_LuckyDEVELOPERJunkbox: Container_Base
+    class IFT_Case_DevJunkbox: Container_Base
     {
         scope=2;
         displayName="Lucky DEVELOPER junkbox";
@@ -574,7 +574,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_THICCItemCase: Container_Base
+    class IFT_Case_THICCItem: Container_Base
     {
         scope=2;
         displayName="T H I C C item case";
@@ -607,7 +607,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_MagazineCase: Container_Base
+    class IFT_Case_Magazine: Container_Base
     {
         scope=2;
         displayName="Magazine case";
@@ -640,7 +640,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_SICCOrganizationalPouch: Container_Base
+    class IFT_Case_SICC: Container_Base
     {
         scope=2;
         displayName="S I C C organizational pouch";
@@ -673,7 +673,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_GrenadeCase: Container_Base
+    class IFT_Case_Grenade: Container_Base
     {
         scope=2;
         displayName="Grenade case";
@@ -739,7 +739,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_InjectorCase: Container_Base
+    class IFT_Case_Injector: Container_Base
     {
         scope=2;
         displayName="Injector case";
@@ -772,7 +772,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_KeycardHolderCase: Container_Base
+    class IFT_Case_Keycards: Container_Base
     {
         scope=2;
         displayName="Keycard holder case";
@@ -838,7 +838,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_StreamerItemCase: Container_Base
+    class IFT_Case_StreamerItem: Container_Base
     {
         scope=2;
         displayName="Streamer item case";
@@ -871,7 +871,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_BallisticPlateCase: Container_Base
+    class IFT_Case_BallisticPlate: Container_Base
     {
         scope=2;
         displayName="Ballistic plate case";
@@ -905,7 +905,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_KeyCase: Container_Base
+    class IFT_Case_Keys: Container_Base
     {
         scope=2;
         displayName="Key case";
@@ -938,7 +938,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_LouiPeetonDeluxeWallet: Container_Base
+    class IFT_Case_LouiPeetonWallet: Container_Base
     {
         scope=2;
         displayName="Loui Peeton deluxe wallet";
@@ -971,7 +971,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_ArenaCrate: Container_Base
+    class IFT_Crate_ArenaSeason1: Container_Base
     {
         scope=2;
         displayName="Arena crate (Season 1)";
@@ -979,7 +979,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS101\IFT_ContainerArenaBattlepassS101.p3d";
         itemSize[]={3,2};
         weight=3000;
-        itemBehaviour=2;
+        itemBehaviour=0;
         itemsCargoSize[]={4,4};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
@@ -1005,7 +1005,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_ArenaCrate2: Container_Base
+    class IFT_Crate_ArenaSeason1Elite: Container_Base
     {
         scope=2;
         displayName="Arena crate (Season 1, Elite)";
@@ -1013,7 +1013,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS102\IFT_ContainerArenaBattlepassS102.p3d";
         itemSize[]={3,2};
         weight=3000;
-        itemBehaviour=2;
+        itemBehaviour=0;
         itemsCargoSize[]={4,4};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
@@ -1039,7 +1039,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_EchoBelliCrate: Inventory_Base
+    class IFT_Crate_EchoBelli: Inventory_Base
     {
         scope=2;
         displayName="Echo Belli crate";
@@ -1047,7 +1047,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS2\IFT_ContainerArenaBattlepassS2.p3d";
         itemSize[]={3,2};
         weight=10000;
-        itemBehaviour=2;
+        itemBehaviour=0;
         hiddenSelections[]={"camo"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS2\data\ift_item_container_arena_battlepass_s2_ceeeeee_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS2\data\ift_item_container_arena_battlepass_s2.rvmat"};
@@ -1070,7 +1070,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_PanaceaCrate: Inventory_Base
+    class IFT_Crate_Panacea: Inventory_Base
     {
         scope=2;
         displayName="Panacea crate";
@@ -1078,7 +1078,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Bear\IFT_ContainerArenaBattlepassS3Bear.p3d";
         itemSize[]={3,2};
         weight=10000;
-        itemBehaviour=2;
+        itemBehaviour=0;
         hiddenSelections[]={"camo"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Bear\data\ift_item_container_arena_battlepass_s3_bear_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Bear\data\ift_item_container_arena_battlepass_s3_bear.rvmat"};
@@ -1101,7 +1101,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_MorbusCrate: Inventory_Base
+    class IFT_Crate_Morbus: Inventory_Base
     {
         scope=2;
         displayName="Morbus crate";
@@ -1109,7 +1109,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Usec\IFT_ContainerArenaBattlepassS3Usec.p3d";
         itemSize[]={3,2};
         weight=10000;
-        itemBehaviour=2;
+        itemBehaviour=0;
         hiddenSelections[]={"camo"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Usec\data\ift_item_container_arena_battlepass_s3_usec_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerArenaBattlepassS3Usec\data\ift_item_container_arena_battlepass_s3_usec.rvmat"};
@@ -1132,7 +1132,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_BriefcaseWithDocuments: Inventory_Base
+    class IFT_Other_BriefcaseDocuments: Inventory_Base
     {
         scope=2;
         displayName="Briefcase with documents";
@@ -1162,7 +1162,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_CaseWithCompromisingMaterials: Container_Base
+    class IFT_Case_CompromisingMaterials: Container_Base
     {
         scope=2;
         displayName="Case with compromising materials";
@@ -1228,7 +1228,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_TwitchRareDogtagCase: Container_Base
+    class IFT_Case_TwitchDogtags: Container_Base
     {
         scope=2;
         displayName="Twitch rare dogtag case";
@@ -1261,7 +1261,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_HotRodBeverageCoolerBag: Container_Base
+    class IFT_Case_HotRodCooler: Container_Base
     {
         scope=2;
         displayName="Hot Rod beverage cooler bag";
@@ -1294,7 +1294,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_MedicineCase2: Container_Base
+    class IFT_Case_Medicine2: Container_Base
     {
         scope=2;
         displayName="Medicine case";
@@ -1360,7 +1360,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_SheefGGPiggyBank: Container_Base
+    class IFT_Case_PiggyBank: Container_Base
     {
         scope=2;
         displayName="SheefGG piggy bank";
@@ -1393,7 +1393,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_BlackDivisionGearCrate: Inventory_Base
+    class IFT_Crate_BlackDivisionGear: Inventory_Base
     {
         scope=2;
         displayName="Black Division gear crate";
@@ -1401,7 +1401,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerTarkovBattlepass\IFT_ContainerTarkovBattlepass.p3d";
         itemSize[]={4,2};
         weight=2000;
-        itemBehaviour=2;
+        itemBehaviour=0;
         hiddenSelections[]={"camo"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerTarkovBattlepass\data\ift_item_container_tarkov_battlepass_ccfcfcf_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerTarkovBattlepass\data\ift_item_container_tarkov_battlepass.rvmat"};
@@ -1424,7 +1424,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_ItemCase2: Container_Base
+    class IFT_Case_Item2: Container_Base
     {
         scope=2;
         displayName="Item case";
@@ -1490,7 +1490,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_WeaponCase2: Container_Base
+    class IFT_Case_Weapon2: Container_Base
     {
         scope=2;
         displayName="Weapon case";
@@ -1523,7 +1523,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_PlasticGearCrate: Inventory_Base
+    class IFT_Crate_PlasticGear: Inventory_Base
     {
         scope=2;
         displayName="Plastic gear crate";
@@ -1531,7 +1531,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\RandItemContainerPlasticSuitcase110\IFT_RandItemContainerPlasticSuitcase110.p3d";
         itemSize[]={5,4};
         weight=15000;
-        itemBehaviour=2;
+        itemBehaviour=0;
         hiddenSelections[]={"camo"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerPlasticSuitcase110\data\ift_plastic_suitcase_110_dif_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerPlasticSuitcase110\data\ift_plastic_suitcase_110_dif.rvmat"};
@@ -1554,7 +1554,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_WoodenGearCrate: Inventory_Base
+    class IFT_Crate_WoodenGear: Inventory_Base
     {
         scope=2;
         displayName="Wooden gear crate";
@@ -1562,7 +1562,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\RandItemContainerWoodenbox\IFT_RandItemContainerWoodenbox.p3d";
         itemSize[]={5,3};
         weight=15000;
-        itemBehaviour=2;
+        itemBehaviour=0;
         hiddenSelections[]={"camo"};
         hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerWoodenbox\data\ift_weapon_box_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\RandItemContainerWoodenbox\data\ift_weapon_box.rvmat"};
@@ -1585,7 +1585,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Case_DocumentsCase2: Container_Base
+    class IFT_Case_Documents2: Container_Base
     {
         scope=2;
         displayName="Documents case";

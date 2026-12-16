@@ -12,7 +12,7 @@ class CfgVehicles
 {
     class Inventory_Base;
     // ---- IFT loot port (generated) ----
-    class IFT_Key_FactoryEmergencyExitKey: Inventory_Base
+    class IFT_Key_FactoryExit: Inventory_Base
     {
         scope=2;
         displayName="Factory emergency exit key";
@@ -42,7 +42,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_DormRoom118Key: Inventory_Base
+    class IFT_Key_DormRoom118: Inventory_Base
     {
         scope=2;
         displayName="Dorm room 118 key";
@@ -72,7 +72,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_Key3: Inventory_Base
+    class IFT_Key_3: Inventory_Base
     {
         scope=2;
         displayName="Key 3";
@@ -102,7 +102,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_Key2: Inventory_Base
+    class IFT_Key_2: Inventory_Base
     {
         scope=2;
         displayName="Key 2";
@@ -132,7 +132,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_OffBlackKeycard: Inventory_Base
+    class IFT_Keycard_OffBlack: Inventory_Base
     {
         scope=2;
         displayName="(off)Black Keycard";
@@ -162,7 +162,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_DormRoom314MarkedKey: Inventory_Base
+    class IFT_Key_DormRoom314Marked: Inventory_Base
     {
         scope=2;
         displayName="Dorm room 314 marked key";
@@ -192,7 +192,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_FoldingCarKey: Inventory_Base
+    class IFT_Key_FoldingCar: Inventory_Base
     {
         scope=2;
         displayName="Folding car key";
@@ -222,7 +222,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_MachineryKey: Inventory_Base
+    class IFT_Key_Machinery: Inventory_Base
     {
         scope=2;
         displayName="Machinery key";
@@ -252,7 +252,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_ZB014Key: Inventory_Base
+    class IFT_Key_ZB014: Inventory_Base
     {
         scope=2;
         displayName="ZB-014 key";
@@ -282,7 +282,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_HealthResortWestWingRoom205Key: Inventory_Base
+    class IFT_Key_ResortWestWing205: Inventory_Base
     {
         scope=2;
         displayName="Health Resort west wing room 205 key";
@@ -312,7 +312,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_OLIAdministrationOfficeKey: Inventory_Base
+    class IFT_Key_OLIOffice: Inventory_Base
     {
         scope=2;
         displayName="OLI administration office key";
@@ -342,7 +342,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_KibaArmsOuterDoorKey: Inventory_Base
+    class IFT_Key_KibaArmsOuterDoor: Inventory_Base
     {
         scope=2;
         displayName="Kiba Arms outer door key";
@@ -372,7 +372,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_EMERCOMMedicalUnitKey: Inventory_Base
+    class IFT_Key_EMERCOMMedicalUnit: Inventory_Base
     {
         scope=2;
         displayName="EMERCOM medical unit key";
@@ -402,7 +402,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupLabsKeycardBlue: Inventory_Base
+    class IFT_Keycard_LabsBlue: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs keycard (Blue)";
@@ -432,7 +432,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupLabsKeycardYellow: Inventory_Base
+    class IFT_Keycard_LabsYellow: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs keycard (Yellow)";
@@ -462,7 +462,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupLabsKeycardGreen: Inventory_Base
+    class IFT_Keycard_LabsGreen: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs keycard (Green)";
@@ -492,7 +492,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupLabsKeycardRed: Inventory_Base
+    class IFT_Keycard_LabsRed: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs keycard (Red)";
@@ -522,7 +522,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupLabsKeycardBlack: Inventory_Base
+    class IFT_Keycard_LabsBlack: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs keycard (Black)";
@@ -552,7 +552,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupLabsManagerSOfficeRoomKey: Inventory_Base
+    class IFT_Key_LabsManagerOffice: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs manager's office room key";
@@ -582,7 +582,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupLabsKeycardViolet: Inventory_Base
+    class IFT_Keycard_LabsViolet: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs keycard (Violet)";
@@ -612,7 +612,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupLabsAccessKeycard: Inventory_Base
+    class IFT_Keycard_LabsAccess: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs access keycard";
@@ -642,7 +642,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_RBBKMarkedKey: Inventory_Base
+    class IFT_Key_RBBKMarked: Inventory_Base
     {
         scope=2;
         displayName="RB-BK marked key";
@@ -672,7 +672,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_RBVOMarkedKey: Inventory_Base
+    class IFT_Key_RBVOMarked: Inventory_Base
     {
         scope=2;
         displayName="RB-VO marked key";
@@ -702,7 +702,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_RBPSP1Key: Inventory_Base
+    class IFT_Key_RBPSP1: Inventory_Base
     {
         scope=2;
         displayName="RB-PSP1 key";
@@ -732,7 +732,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_Object11SRKeycard: Inventory_Base
+    class IFT_Keycard_Object11SR: Inventory_Base
     {
         scope=2;
         displayName="Object #11SR keycard";
@@ -762,7 +762,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_Object21WSKeycard: Inventory_Base
+    class IFT_Keycard_Object21WS: Inventory_Base
     {
         scope=2;
         displayName="Object #21WS keycard";
@@ -792,7 +792,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_KeycardWithABlueMarking: Inventory_Base
+    class IFT_Keycard_BlueMarking: Inventory_Base
     {
         scope=2;
         displayName="Keycard with a blue marking";
@@ -822,7 +822,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_HealthResortOfficeKeyWithABlueTape: Inventory_Base
+    class IFT_Key_ResortOfficeBlueTape: Inventory_Base
     {
         scope=2;
         displayName="Health Resort office key with a blue tape";
@@ -852,7 +852,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_MissamForkliftKey: Inventory_Base
+    class IFT_Valuable_ForkliftKey: Inventory_Base
     {
         scope=2;
         displayName="Missam forklift key";
@@ -882,7 +882,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TarkovCitySouvenirKey: Inventory_Base
+    class IFT_Quest_TarkovSouvenirKey: Inventory_Base
     {
         scope=2;
         displayName="Tarkov City souvenir key";
@@ -912,7 +912,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupStorageRoomKeycard: Inventory_Base
+    class IFT_Keycard_TGStorageRoom: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup storage room keycard";
@@ -942,7 +942,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupLabsResidentialUnitKeycard: Inventory_Base
+    class IFT_Keycard_LabsResidential: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs residential unit keycard";
@@ -972,7 +972,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_ValveHandwheel: Inventory_Base
+    class IFT_Gear_ValveHandwheel: Inventory_Base
     {
         scope=2;
         displayName="Valve handwheel";
@@ -1002,7 +1002,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_LabrysAccessKeycard: Inventory_Base
+    class IFT_Keycard_LabrysAccess: Inventory_Base
     {
         scope=2;
         displayName="Labrys access keycard";
@@ -1032,7 +1032,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_BBQS43GasTorch: Inventory_Base
+    class IFT_Gear_GasTorch: Inventory_Base
     {
         scope=2;
         displayName="BBQ-S43 gas torch";
@@ -1062,7 +1062,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_AriadneSymbolKey: Inventory_Base
+    class IFT_Key_AriadneSymbol: Inventory_Base
     {
         scope=2;
         displayName="Ariadne symbol key";
@@ -1092,7 +1092,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_RusPostCarKey: Inventory_Base
+    class IFT_Key_RusPostCar: Inventory_Base
     {
         scope=2;
         displayName="Rus Post car key";
@@ -1122,7 +1122,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_ElektronikSKey: Inventory_Base
+    class IFT_Key_Elektronik: Inventory_Base
     {
         scope=2;
         displayName="Elektronik's key";
@@ -1152,7 +1152,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_SkierSFriendSKey: Inventory_Base
+    class IFT_Key_SkierFriend: Inventory_Base
     {
         scope=2;
         displayName="Skier's friend's key";
@@ -1182,7 +1182,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_ReshalaSBunkhouseKey: Inventory_Base
+    class IFT_Key_ReshalaBunkhouse: Inventory_Base
     {
         scope=2;
         displayName="Reshala's bunkhouse key";
@@ -1212,7 +1212,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_CompartmentC1Keycard: Inventory_Base
+    class IFT_Keycard_CompartmentC1: Inventory_Base
     {
         scope=2;
         displayName="Compartment C-1 keycard";
@@ -1242,7 +1242,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_BoreasCrewQuartersKeycard: Inventory_Base
+    class IFT_Keycard_BoreasCrewQuarters: Inventory_Base
     {
         scope=2;
         displayName="Boreas crew quarters keycard";
@@ -1272,7 +1272,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_CompartmentC3Keycard: Inventory_Base
+    class IFT_Keycard_CompartmentC3: Inventory_Base
     {
         scope=2;
         displayName="Compartment C-3 keycard";
@@ -1302,7 +1302,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_BoreasEngineRoomKeycard: Inventory_Base
+    class IFT_Keycard_BoreasEngineRoom: Inventory_Base
     {
         scope=2;
         displayName="Boreas engine room keycard";
@@ -1332,7 +1332,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupLabsPriorityKeycard: Inventory_Base
+    class IFT_Keycard_LabsPriorityMed: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs priority keycard (Med)";
@@ -1362,7 +1362,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupLabsPriorityKeycard2: Inventory_Base
+    class IFT_Keycard_LabsPriorityService: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup Labs priority keycard (Service)";
@@ -1392,7 +1392,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_Station144KORDArshavinKPass: Inventory_Base
+    class IFT_Keycard_KORDArshavin: Inventory_Base
     {
         scope=2;
         displayName="Station 14-4 KORD Arshavin K. pass (Restored)";
@@ -1422,7 +1422,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_TerraGroupMasterKeycard: Inventory_Base
+    class IFT_Keycard_TGMaster: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup master keycard";
@@ -1452,7 +1452,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_KeycardFromKruglovSSafe: Inventory_Base
+    class IFT_Keycard_KruglovSafe: Inventory_Base
     {
         scope=2;
         displayName="Keycard from Kruglov's safe";
@@ -1482,7 +1482,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_ReprogrammedRFIDKeycardWithMrKermanSHash: Inventory_Base
+    class IFT_Quest_ReprogrammedRFID: Inventory_Base
     {
         scope=2;
         displayName="Reprogrammed RFID keycard with Mr. Kerman's hash codes";
@@ -1512,7 +1512,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_BlankRFIDKeycard: Inventory_Base
+    class IFT_Keycard_BlankRFID: Inventory_Base
     {
         scope=2;
         displayName="Blank RFID keycard";
@@ -1542,7 +1542,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Key_BlackDivisionKeycard: Inventory_Base
+    class IFT_Keycard_BlackDivision: Inventory_Base
     {
         scope=2;
         displayName="Black Division keycard";

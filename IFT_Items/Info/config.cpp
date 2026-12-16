@@ -12,7 +12,7 @@ class CfgVehicles
 {
     class Inventory_Base;
     // ---- IFT loot port (generated) ----
-    class IFT_Info_SecureFlashDrive: Inventory_Base
+    class IFT_Intel_SecureFlashDrive: Inventory_Base
     {
         scope=2;
         displayName="Secure Flash drive";
@@ -42,7 +42,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SliderkeySecureFlashDrive: Inventory_Base
+    class IFT_Quest_SliderkeyFlashDrive: Inventory_Base
     {
         scope=2;
         displayName="Sliderkey Secure Flash drive";
@@ -72,7 +72,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TechManual: Inventory_Base
+    class IFT_Intel_TechManual: Inventory_Base
     {
         scope=2;
         displayName="Tech manual";
@@ -102,7 +102,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SecureFolder0022: Inventory_Base
+    class IFT_Quest_SecureFolder0022: Inventory_Base
     {
         scope=2;
         displayName="Secure Folder 0022";
@@ -132,7 +132,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SealedLetter: Inventory_Base
+    class IFT_Quest_SealedLetter: Inventory_Base
     {
         scope=2;
         displayName="Sealed letter";
@@ -162,7 +162,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SecureFolder0031: Inventory_Base
+    class IFT_Quest_SecureFolder0031: Inventory_Base
     {
         scope=2;
         displayName="Secure Folder 0031";
@@ -192,7 +192,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SecureFolder0052: Inventory_Base
+    class IFT_Quest_SecureFolder0052: Inventory_Base
     {
         scope=2;
         displayName="Secure Folder 0052";
@@ -222,7 +222,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SecureFolder0048: Inventory_Base
+    class IFT_Quest_SecureFolder0048: Inventory_Base
     {
         scope=2;
         displayName="Secure Folder 0048";
@@ -252,7 +252,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SecureFolder0013: Inventory_Base
+    class IFT_Quest_SecureFolder0013: Inventory_Base
     {
         scope=2;
         displayName="Secure Folder 0013";
@@ -282,7 +282,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SealedLetterWithATGLogo: Inventory_Base
+    class IFT_Quest_SealedLetterTGLogo: Inventory_Base
     {
         scope=2;
         displayName="Sealed letter with a TG logo";
@@ -312,7 +312,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_PackageOfGraphicsCards: Inventory_Base
+    class IFT_Quest_GraphicsCards: Inventory_Base
     {
         scope=2;
         displayName="Package of graphics cards";
@@ -342,7 +342,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_GoshanCargoManifests: Inventory_Base
+    class IFT_Quest_GoshanCargoManifests: Inventory_Base
     {
         scope=2;
         displayName="Goshan cargo manifests";
@@ -372,7 +372,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_OLICargoManifests: Inventory_Base
+    class IFT_Quest_OLICargoManifests: Inventory_Base
     {
         scope=2;
         displayName="OLI cargo manifests";
@@ -402,7 +402,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_IDEACargoManifests: Inventory_Base
+    class IFT_Quest_IDEACargoManifests: Inventory_Base
     {
         scope=2;
         displayName="IDEA cargo manifests";
@@ -432,7 +432,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_OLICargoRouteDocuments: Inventory_Base
+    class IFT_Quest_OLICargoRouteDocuments: Inventory_Base
     {
         scope=2;
         displayName="OLI cargo route documents";
@@ -462,7 +462,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteForTherapist: Inventory_Base
+    class IFT_Quest_NoteTherapist: Inventory_Base
     {
         scope=2;
         displayName="Note for Therapist";
@@ -492,7 +492,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_ClothesDesignHandbookPart1: Inventory_Base
+    class IFT_Quest_ClothesDesignHandbookPart1: Inventory_Base
     {
         scope=2;
         displayName="Clothes design handbook - Part 1";
@@ -522,7 +522,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_ClothesDesignHandbookPart2: Inventory_Base
+    class IFT_Quest_ClothesDesignHandbookPart2: Inventory_Base
     {
         scope=2;
         displayName="Clothes design handbook - Part 2";
@@ -552,7 +552,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_PhotoAlbum: Inventory_Base
+    class IFT_Quest_PhotoAlbum: Inventory_Base
     {
         scope=2;
         displayName="Photo album";
@@ -582,7 +582,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MarkedOphthalmoscope: Inventory_Base
+    class IFT_Quest_MarkedOphthalmoscope: Inventory_Base
     {
         scope=2;
         displayName="Marked Ophthalmoscope";
@@ -612,7 +612,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SurgeryKitMarkedWithABlueSymbol: Inventory_Base
+    class IFT_Quest_BlueSurgeryKit: Inventory_Base
     {
         scope=2;
         displayName="Surgery kit marked with a blue symbol";
@@ -642,7 +642,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_FlashDriveMarkedWithBlueTape: Inventory_Base
+    class IFT_Intel_BlueTapeFlashDrive: Inventory_Base
     {
         scope=2;
         displayName="Flash drive marked with blue tape";
@@ -672,7 +672,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MedicalRecord1: Inventory_Base
+    class IFT_Quest_MedicalRecord1: Inventory_Base
     {
         scope=2;
         displayName="Medical record #1";
@@ -702,7 +702,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MilitaryDocuments1: Inventory_Base
+    class IFT_Quest_MilitaryDocuments1: Inventory_Base
     {
         scope=2;
         displayName="Military documents #1";
@@ -732,7 +732,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MedicalRecord2: Inventory_Base
+    class IFT_Quest_MedicalRecord2: Inventory_Base
     {
         scope=2;
         displayName="Medical record #2";
@@ -762,7 +762,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MilitaryDocuments2: Inventory_Base
+    class IFT_Quest_MilitaryDocuments2: Inventory_Base
     {
         scope=2;
         displayName="Military documents #2";
@@ -792,7 +792,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MilitaryDocuments3: Inventory_Base
+    class IFT_Quest_MilitaryDocuments3: Inventory_Base
     {
         scope=2;
         displayName="Military documents #3";
@@ -822,7 +822,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SecureMagneticTapeCassette: Inventory_Base
+    class IFT_Intel_SecureTapeCassette: Inventory_Base
     {
         scope=2;
         displayName="Secure magnetic tape cassette";
@@ -852,7 +852,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_BakeEzyCookBook: Inventory_Base
+    class IFT_Intel_BakeEzyCookBook: Inventory_Base
     {
         scope=2;
         displayName="BakeEzy cook book";
@@ -882,7 +882,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_VideoCassetteWithTheCyborgKillerMovie: Inventory_Base
+    class IFT_Intel_CyborgCassette: Inventory_Base
     {
         scope=2;
         displayName="Video cassette with the Cyborg Killer movie";
@@ -912,7 +912,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TopographicSurveyMaps: Inventory_Base
+    class IFT_Intel_TopographicSurveyMaps: Inventory_Base
     {
         scope=2;
         displayName="Topographic survey maps";
@@ -942,7 +942,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MilitaryFlashDrive: Inventory_Base
+    class IFT_Intel_MilitaryFlashDrive: Inventory_Base
     {
         scope=2;
         displayName="Military flash drive";
@@ -972,7 +972,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TerraGroupBlueFoldersMaterials: Inventory_Base
+    class IFT_Intel_BlueFolders: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup ""Blue Folders"" materials";
@@ -1002,7 +1002,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SiliconOptoelectronicIntegratedCircuitsTextbook: Inventory_Base
+    class IFT_Intel_SiliconOptoTextbook: Inventory_Base
     {
         scope=2;
         displayName="Silicon Optoelectronic Integrated Circuits textbook";
@@ -1032,7 +1032,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_AdvancedElectronicMaterialsTextbook: Inventory_Base
+    class IFT_Intel_ElectronicMaterialsBook: Inventory_Base
     {
         scope=2;
         displayName="Advanced Electronic Materials textbook";
@@ -1062,7 +1062,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture1: Inventory_Base
+    class IFT_Quest_Picture1: Inventory_Base
     {
         scope=2;
         displayName="Picture 1";
@@ -1092,7 +1092,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture2: Inventory_Base
+    class IFT_Quest_Picture2: Inventory_Base
     {
         scope=2;
         displayName="Picture 2";
@@ -1122,7 +1122,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture3: Inventory_Base
+    class IFT_Quest_Picture3: Inventory_Base
     {
         scope=2;
         displayName="Picture 3";
@@ -1152,7 +1152,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture4: Inventory_Base
+    class IFT_Quest_Picture4: Inventory_Base
     {
         scope=2;
         displayName="Picture 4";
@@ -1182,7 +1182,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture5: Inventory_Base
+    class IFT_Quest_Picture5: Inventory_Base
     {
         scope=2;
         displayName="Picture 5";
@@ -1212,7 +1212,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture6: Inventory_Base
+    class IFT_Quest_Picture6: Inventory_Base
     {
         scope=2;
         displayName="Picture 6";
@@ -1242,7 +1242,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture7: Inventory_Base
+    class IFT_Quest_Picture7: Inventory_Base
     {
         scope=2;
         displayName="Picture 7";
@@ -1272,7 +1272,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture8: Inventory_Base
+    class IFT_Quest_Picture8: Inventory_Base
     {
         scope=2;
         displayName="Picture 8";
@@ -1302,7 +1302,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture9: Inventory_Base
+    class IFT_Quest_Picture9: Inventory_Base
     {
         scope=2;
         displayName="Picture 9";
@@ -1332,7 +1332,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture10: Inventory_Base
+    class IFT_Quest_Picture10: Inventory_Base
     {
         scope=2;
         displayName="Picture 10";
@@ -1362,7 +1362,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture11: Inventory_Base
+    class IFT_Quest_Picture11: Inventory_Base
     {
         scope=2;
         displayName="Picture 11";
@@ -1392,7 +1392,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Picture12: Inventory_Base
+    class IFT_Quest_Picture12: Inventory_Base
     {
         scope=2;
         displayName="Picture 12";
@@ -1422,7 +1422,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_BottleOfLeJeanWine: Inventory_Base
+    class IFT_Quest_LeJeanWine: Inventory_Base
     {
         scope=2;
         displayName="Bottle of Le Jean wine";
@@ -1452,7 +1452,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_BisonVSUndertakerPosterPack: Inventory_Base
+    class IFT_Poster_BisonVSUndertakerPack: Inventory_Base
     {
         scope=2;
         displayName="Bison VS Undertaker poster pack";
@@ -1482,7 +1482,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_KillaAndTagillaPosterPack: Inventory_Base
+    class IFT_Poster_KillaAndTagillaPack: Inventory_Base
     {
         scope=2;
         displayName="Killa and Tagilla poster pack";
@@ -1512,7 +1512,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_EasyMoneyPosterPack: Inventory_Base
+    class IFT_Poster_EasyMoneyPack: Inventory_Base
     {
         scope=2;
         displayName="Easy Money poster pack";
@@ -1542,7 +1542,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_EasyMoneyPosterPack_Flyers: Inventory_Base
+    class IFT_Poster_EasyMoneyPack2: Inventory_Base
     {
         scope=2;
         displayName="Easy Money poster pack";
@@ -1572,7 +1572,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_RefDirt: Inventory_Base
+    class IFT_Quest_RefDirt: Inventory_Base
     {
         scope=2;
         displayName="Ref dirt";
@@ -1602,7 +1602,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_GamingMagazine: Inventory_Base
+    class IFT_Quest_GamingMagazine: Inventory_Base
     {
         scope=2;
         displayName="Gaming magazine";
@@ -1632,7 +1632,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_LabJournal: Inventory_Base
+    class IFT_Quest_LabJournal: Inventory_Base
     {
         scope=2;
         displayName="Lab journal";
@@ -1662,7 +1662,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_PilotLogbook: Inventory_Base
+    class IFT_Quest_PilotLogbook: Inventory_Base
     {
         scope=2;
         displayName="Pilot logbook";
@@ -1692,7 +1692,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TGVi24Sample: Inventory_Base
+    class IFT_Quest_TGVi24Sample: Inventory_Base
     {
         scope=2;
         displayName="TG-Vi-24 sample";
@@ -1722,7 +1722,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_VOSignedDiary: Inventory_Base
+    class IFT_Quest_VOSignedDiary: Inventory_Base
     {
         scope=2;
         displayName="V.O. signed diary";
@@ -1752,7 +1752,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_VaccineSampleIV: Inventory_Base
+    class IFT_Quest_VaccineSampleIV: Inventory_Base
     {
         scope=2;
         displayName="Vaccine sample IV";
@@ -1782,7 +1782,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MinefieldMapReserve: Inventory_Base
+    class IFT_Intel_MinefieldMapReserve: Inventory_Base
     {
         scope=2;
         displayName="Minefield map (Reserve)";
@@ -1812,7 +1812,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MinefieldMapLighthouse: Inventory_Base
+    class IFT_Intel_MinefieldMapLighthouse: Inventory_Base
     {
         scope=2;
         displayName="Minefield map (Lighthouse)";
@@ -1842,7 +1842,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MinefieldMapWoods: Inventory_Base
+    class IFT_Intel_MinefieldMapWoods: Inventory_Base
     {
         scope=2;
         displayName="Minefield map (Woods)";
@@ -1872,7 +1872,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteWithCodeWordVoron: Inventory_Base
+    class IFT_Intel_CodeWordVoron: Inventory_Base
     {
         scope=2;
         displayName="Note with code word Voron";
@@ -1902,7 +1902,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteWithCodeWordOnyx: Inventory_Base
+    class IFT_Intel_CodeWordOnyx: Inventory_Base
     {
         scope=2;
         displayName="Note with code word Onyx";
@@ -1932,7 +1932,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteWithCodeWordAdaptation: Inventory_Base
+    class IFT_Intel_CodeWordAdaptation: Inventory_Base
     {
         scope=2;
         displayName="Note with code word Adaptation";
@@ -1962,7 +1962,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteWithCodeWordArk: Inventory_Base
+    class IFT_Intel_CodeWordArk: Inventory_Base
     {
         scope=2;
         displayName="Note with code word Ark";
@@ -1992,7 +1992,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteWithCodeWordHeartbeat: Inventory_Base
+    class IFT_Intel_CodeWordHeartbeat: Inventory_Base
     {
         scope=2;
         displayName="Note with code word Heartbeat";
@@ -2022,7 +2022,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_LabrysResearchNotes: Inventory_Base
+    class IFT_Intel_LabrysResearchNotes: Inventory_Base
     {
         scope=2;
         displayName="Labrys research notes";
@@ -2052,7 +2052,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SlaughterVideotape: Inventory_Base
+    class IFT_Quest_SlaughterVideotape: Inventory_Base
     {
         scope=2;
         displayName="Slaughter videotape";
@@ -2082,7 +2082,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MapPiece: Inventory_Base
+    class IFT_Quest_MapPiece: Inventory_Base
     {
         scope=2;
         displayName="Map piece";
@@ -2112,7 +2112,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_ProgrammerSDiary: Inventory_Base
+    class IFT_Quest_ProgrammerDiary: Inventory_Base
     {
         scope=2;
         displayName="Programmer's diary";
@@ -2142,7 +2142,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SealedEnvelope: Inventory_Base
+    class IFT_Quest_SealedEnvelope: Inventory_Base
     {
         scope=2;
         displayName="Sealed envelope";
@@ -2172,7 +2172,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_LetterFromKozlovSRoom: Inventory_Base
+    class IFT_Intel_LetterFromKozlovRoom: Inventory_Base
     {
         scope=2;
         displayName="Letter from Kozlov's room";
@@ -2202,7 +2202,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteForKozlov: Inventory_Base
+    class IFT_Intel_NoteForKozlov: Inventory_Base
     {
         scope=2;
         displayName="Note for Kozlov";
@@ -2232,7 +2232,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_FlashDriveWithAPSticker: Inventory_Base
+    class IFT_Intel_APFlashDrive: Inventory_Base
     {
         scope=2;
         displayName="Flash drive with A.P. sticker";
@@ -2262,7 +2262,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_FlashDriveWithMrKermanSHashCodes: Inventory_Base
+    class IFT_Quest_KermanFlashDrive: Inventory_Base
     {
         scope=2;
         displayName="Flash drive with Mr. Kerman's hash codes";
@@ -2292,7 +2292,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_FlashDriveWithPraporSHashCodes: Inventory_Base
+    class IFT_Intel_PraporFlashDrive: Inventory_Base
     {
         scope=2;
         displayName="Flash drive with Prapor's hash codes";
@@ -2322,7 +2322,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_EMERCOMLeaflet: Inventory_Base
+    class IFT_Intel_EMERCOMLeaflet: Inventory_Base
     {
         scope=2;
         displayName="EMERCOM leaflet";
@@ -2352,7 +2352,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_BlueFireWitnessNote: Inventory_Base
+    class IFT_Intel_BlueFireWitnessNote: Inventory_Base
     {
         scope=2;
         displayName="Blue Fire witness note";
@@ -2382,7 +2382,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_BogatyrSquadOperationsReport: Inventory_Base
+    class IFT_Intel_BogatyrReport: Inventory_Base
     {
         scope=2;
         displayName="Bogatyr squad operations report";
@@ -2412,7 +2412,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteMentioningGeneral: Inventory_Base
+    class IFT_Intel_NoteMentioningGeneral: Inventory_Base
     {
         scope=2;
         displayName="Note mentioning General";
@@ -2442,7 +2442,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteMentioningPrapor: Inventory_Base
+    class IFT_Intel_NoteMentioningPrapor: Inventory_Base
     {
         scope=2;
         displayName="Note mentioning Prapor";
@@ -2472,7 +2472,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_BookOfTheArrival: Inventory_Base
+    class IFT_Intel_BookOfTheArrival: Inventory_Base
     {
         scope=2;
         displayName="Book of the Arrival";
@@ -2502,7 +2502,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TransportLogWithNotes: Inventory_Base
+    class IFT_Intel_TransportLogWithNotes: Inventory_Base
     {
         scope=2;
         displayName="Transport log with notes";
@@ -2532,7 +2532,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_LeshySOrders: Inventory_Base
+    class IFT_Intel_LeshyOrders: Inventory_Base
     {
         scope=2;
         displayName="Leshy's orders";
@@ -2562,7 +2562,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_CopyOfReportForTGWorldwide: Inventory_Base
+    class IFT_Intel_TGWorldwideReportCopy: Inventory_Base
     {
         scope=2;
         displayName="Copy of report for TG Worldwide";
@@ -2592,7 +2592,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_DocumentOnChangesInEnterpriseInteraction: Inventory_Base
+    class IFT_Intel_EnterpriseChanges: Inventory_Base
     {
         scope=2;
         displayName="Document on changes in enterprise interactions";
@@ -2622,7 +2622,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Note: Inventory_Base
+    class IFT_Quest_Note: Inventory_Base
     {
         scope=2;
         displayName="Note";
@@ -2652,7 +2652,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_DocumentMentioningAProtocol: Inventory_Base
+    class IFT_Intel_ProtocolDocument: Inventory_Base
     {
         scope=2;
         displayName="Document mentioning a protocol";
@@ -2682,7 +2682,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_UnsealedEnvelope: Inventory_Base
+    class IFT_Intel_UnsealedEnvelope: Inventory_Base
     {
         scope=2;
         displayName="Unsealed envelope";
@@ -2712,7 +2712,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_CargoTransportFax: Inventory_Base
+    class IFT_Intel_CargoTransportFax: Inventory_Base
     {
         scope=2;
         displayName="Cargo transport fax";
@@ -2742,7 +2742,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_FolderWithIntelligenceOnNorvinskRegionFa: Inventory_Base
+    class IFT_Intel_NorvinskIntelFolder: Inventory_Base
     {
         scope=2;
         displayName="Folder with intelligence on Norvinsk region facilities";
@@ -2772,7 +2772,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_VoevodaSPersonnelFile: Inventory_Base
+    class IFT_Intel_VoevodaPersonnelFile: Inventory_Base
     {
         scope=2;
         displayName="Voevoda's personnel file";
@@ -2802,7 +2802,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_FSBReport: Inventory_Base
+    class IFT_Intel_FSBReport: Inventory_Base
     {
         scope=2;
         displayName="FSB report";
@@ -2832,7 +2832,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_ParadigmShippingDirective: Inventory_Base
+    class IFT_Intel_ParadigmShippingDirective: Inventory_Base
     {
         scope=2;
         displayName="Paradigm Shipping directive";
@@ -2862,7 +2862,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TerraGroupFolder: Inventory_Base
+    class IFT_Quest_TGFolder: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup folder";
@@ -2892,7 +2892,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_LabyrinthFacilityResearchReport: Inventory_Base
+    class IFT_Intel_LabyrinthResearch: Inventory_Base
     {
         scope=2;
         displayName="Labyrinth facility research report";
@@ -2922,7 +2922,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteWithAnAddress: Inventory_Base
+    class IFT_Intel_NoteWithAnAddress: Inventory_Base
     {
         scope=2;
         displayName="Note with an address";
@@ -2952,7 +2952,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteFromIgor: Inventory_Base
+    class IFT_Quest_NoteIgor: Inventory_Base
     {
         scope=2;
         displayName="Note from Igor";
@@ -2982,7 +2982,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_CompartmentC1AccessLog: Inventory_Base
+    class IFT_Intel_CompartmentC1AccessLog: Inventory_Base
     {
         scope=2;
         displayName="Compartment C-1 access log";
@@ -3012,7 +3012,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SailorSDiary: Inventory_Base
+    class IFT_Intel_SailorDiary: Inventory_Base
     {
         scope=2;
         displayName="Sailor's diary";
@@ -3042,7 +3042,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteAboutKozlovSCapture: Inventory_Base
+    class IFT_Quest_NoteAboutKozlovCapture: Inventory_Base
     {
         scope=2;
         displayName="Note about Kozlov's capture";
@@ -3072,7 +3072,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_KozlovSDebtNote: Inventory_Base
+    class IFT_Quest_KozlovDebtNote: Inventory_Base
     {
         scope=2;
         displayName="Kozlov's debt note";
@@ -3102,7 +3102,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteFromTheRepairShop: Inventory_Base
+    class IFT_Intel_RepairShopNote: Inventory_Base
     {
         scope=2;
         displayName="Note from the repair shop";
@@ -3132,7 +3132,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_AssistantSNotesOnGroup3: Inventory_Base
+    class IFT_Intel_AssistantNotes3: Inventory_Base
     {
         scope=2;
         displayName="Assistant's notes on Group #3";
@@ -3162,7 +3162,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_AssistantSNotesOnGroup3AndGroup10: Inventory_Base
+    class IFT_Intel_AssistantNotes3And10: Inventory_Base
     {
         scope=2;
         displayName="Assistant's notes on Group #3 and Group #10";
@@ -3192,7 +3192,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_AssistantSNotesOnGroup8: Inventory_Base
+    class IFT_Intel_AssistantNotes8: Inventory_Base
     {
         scope=2;
         displayName="Assistant's notes on Group #8";
@@ -3222,7 +3222,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_AssistantSNotesOnGroup12: Inventory_Base
+    class IFT_Intel_AssistantNotes12: Inventory_Base
     {
         scope=2;
         displayName="Assistant's notes on Group #12";
@@ -3252,7 +3252,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_AssistantSNotesOnTGVi24TestSubjects: Inventory_Base
+    class IFT_Intel_AssistantNotesTGVi24: Inventory_Base
     {
         scope=2;
         displayName="Assistant's notes on TG-Vi-24 test subjects";
@@ -3282,7 +3282,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_LetterFromKozlov: Inventory_Base
+    class IFT_Quest_LetterKozlov: Inventory_Base
     {
         scope=2;
         displayName="Letter from Kozlov";
@@ -3312,7 +3312,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MapWithTriangulatedSignal: Inventory_Base
+    class IFT_Intel_TriangulatedSignalMap: Inventory_Base
     {
         scope=2;
         displayName="Map with triangulated signal";
@@ -3342,7 +3342,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_DocumentMentioningTheWarden: Inventory_Base
+    class IFT_Intel_WardenDocument: Inventory_Base
     {
         scope=2;
         displayName="Document mentioning the Warden";
@@ -3372,7 +3372,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteOnPreparationsForTheArrival: Inventory_Base
+    class IFT_Intel_ArrivalPrepNote: Inventory_Base
     {
         scope=2;
         displayName="Note on preparations for the Arrival";
@@ -3402,7 +3402,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_FragmentOfAnUnknownDocument: Inventory_Base
+    class IFT_Intel_UnknownDocFragment: Inventory_Base
     {
         scope=2;
         displayName="Fragment of an unknown document";
@@ -3432,7 +3432,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TranscriptOfConversationWithMsA: Inventory_Base
+    class IFT_Intel_ConversationTranscript: Inventory_Base
     {
         scope=2;
         displayName="Transcript of conversation with Ms. A.";
@@ -3462,7 +3462,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TheNinthCircleIssue14: Inventory_Base
+    class IFT_Intel_TheNinthCircleIssue14: Inventory_Base
     {
         scope=2;
         displayName="The Ninth Circle Issue #14";
@@ -3492,7 +3492,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TheNinthCircleIssue19: Inventory_Base
+    class IFT_Intel_TheNinthCircleIssue19: Inventory_Base
     {
         scope=2;
         displayName="The Ninth Circle Issue #19";
@@ -3522,7 +3522,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TarkovNewsIssue142: Inventory_Base
+    class IFT_Intel_TarkovNewsIssue142: Inventory_Base
     {
         scope=2;
         displayName="Tarkov News Issue #142";
@@ -3552,7 +3552,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TarkovHeraldSummary: Inventory_Base
+    class IFT_Intel_TarkovHeraldSummary: Inventory_Base
     {
         scope=2;
         displayName="Tarkov Herald summary";
@@ -3582,7 +3582,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NewspaperClippingFromTheCultistsHouse: Inventory_Base
+    class IFT_Intel_CultistNewsClipping: Inventory_Base
     {
         scope=2;
         displayName="Newspaper clipping from the cultists' house";
@@ -3612,7 +3612,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TarkovHeraldNewspaperWithArticleByAMikha: Inventory_Base
+    class IFT_Intel_TarkovHeraldMikhailova: Inventory_Base
     {
         scope=2;
         displayName="Tarkov Herald newspaper with article by A. Mikhailova";
@@ -3642,7 +3642,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NewspaperClippingWithAPhotoOfAnastasia: Inventory_Base
+    class IFT_Intel_PhotoNewsClipping: Inventory_Base
     {
         scope=2;
         displayName="Newspaper clipping with a photo of Anastasia";
@@ -3672,7 +3672,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_OrderFromTerraGroupWorldwideHeadquarters: Inventory_Base
+    class IFT_Intel_TGWorldwideOrder: Inventory_Base
     {
         scope=2;
         displayName="Order from TerraGroup Worldwide headquarters";
@@ -3702,7 +3702,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_VoevodaSPhotoWithACultistMark: Inventory_Base
+    class IFT_Intel_VoevodaCultistPhoto: Inventory_Base
     {
         scope=2;
         displayName="Voevoda's photo with a cultist mark";
@@ -3732,7 +3732,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Item1156Specification: Inventory_Base
+    class IFT_Intel_Item1156Specification: Inventory_Base
     {
         scope=2;
         displayName="Item #1156 specification";
@@ -3762,7 +3762,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_HardDrivePrintout: Inventory_Base
+    class IFT_Intel_HardDrivePrintout: Inventory_Base
     {
         scope=2;
         displayName="Hard drive printout";
@@ -3792,7 +3792,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteFromPraporSMen: Inventory_Base
+    class IFT_Intel_NoteFromPraporMen: Inventory_Base
     {
         scope=2;
         displayName="Note from Prapor's men";
@@ -3822,7 +3822,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteMentioningItem1156: Inventory_Base
+    class IFT_Intel_NoteMentioningItem1156: Inventory_Base
     {
         scope=2;
         displayName="Note mentioning Item #1156";
@@ -3852,7 +3852,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_VictimSNote: Inventory_Base
+    class IFT_Intel_VictimNote: Inventory_Base
     {
         scope=2;
         displayName="Victim's note";
@@ -3882,7 +3882,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_FirstPieceOfCodeNote: Inventory_Base
+    class IFT_Intel_CodeNote1: Inventory_Base
     {
         scope=2;
         displayName="First piece of code note";
@@ -3912,7 +3912,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SecondPieceOfCodeNote: Inventory_Base
+    class IFT_Intel_CodeNote2: Inventory_Base
     {
         scope=2;
         displayName="Second piece of code note";
@@ -3942,7 +3942,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_RFIDCardManual: Inventory_Base
+    class IFT_Intel_RFIDCardManual: Inventory_Base
     {
         scope=2;
         displayName="RFID card manual";
@@ -3972,7 +3972,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_EscapeRouteMapFromTheTerraGroupOfficeAre: Inventory_Base
+    class IFT_Intel_TGOfficeEscapeMap: Inventory_Base
     {
         scope=2;
         displayName="Escape route map from the TerraGroup office area";
@@ -4002,7 +4002,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteWithRamblingsAboutThePurification: Inventory_Base
+    class IFT_Intel_PurificationNote: Inventory_Base
     {
         scope=2;
         displayName="Note with ramblings about the Purification";
@@ -4032,7 +4032,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteAboutTheEyeOfTheWorld: Inventory_Base
+    class IFT_Intel_EyeOfTheWorldNote: Inventory_Base
     {
         scope=2;
         displayName="Note about the Eye of the World";
@@ -4062,7 +4062,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_GuardPostNote: Inventory_Base
+    class IFT_Intel_GuardPostNote: Inventory_Base
     {
         scope=2;
         displayName="Guard post note";
@@ -4092,7 +4092,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteAtTheSeaportDoor: Inventory_Base
+    class IFT_Intel_SeaportDoorNote: Inventory_Base
     {
         scope=2;
         displayName="Note at the seaport door";
@@ -4122,7 +4122,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_PumpingStationTerminalNote: Inventory_Base
+    class IFT_Quest_PumpingStationNote: Inventory_Base
     {
         scope=2;
         displayName="Pumping station terminal note";
@@ -4152,7 +4152,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_PumpingStationScheme: Inventory_Base
+    class IFT_Quest_PumpingStationScheme: Inventory_Base
     {
         scope=2;
         displayName="Pumping station scheme";
@@ -4182,7 +4182,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_StreletsNote: Inventory_Base
+    class IFT_Intel_StreletsNote: Inventory_Base
     {
         scope=2;
         displayName="Strelets' note";
@@ -4212,7 +4212,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteWithAWarning: Inventory_Base
+    class IFT_Intel_NoteWithAWarning: Inventory_Base
     {
         scope=2;
         displayName="Note with a warning";
@@ -4242,7 +4242,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteFromTheUnheard: Inventory_Base
+    class IFT_Quest_NoteUnheard: Inventory_Base
     {
         scope=2;
         displayName="Note from the Unheard";
@@ -4272,7 +4272,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_NoteFromUSECSCorpse: Inventory_Base
+    class IFT_Intel_NoteFromUSECCorpse: Inventory_Base
     {
         scope=2;
         displayName="Note from USEC's corpse";
@@ -4302,7 +4302,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_Notepad: Inventory_Base
+    class IFT_Quest_Notepad: Inventory_Base
     {
         scope=2;
         displayName="Notepad";
@@ -4332,7 +4332,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_LabyrinthEvidenceBag: Inventory_Base
+    class IFT_Quest_LabyrinthEvidenceBag: Inventory_Base
     {
         scope=2;
         displayName="Labyrinth evidence bag";
@@ -4362,7 +4362,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_BlackDivisionRuggedLaptop: Inventory_Base
+    class IFT_Intel_BlackDivisionRuggedLaptop: Inventory_Base
     {
         scope=2;
         displayName="Black Division rugged laptop";
@@ -4392,7 +4392,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_BiohazardCase: Inventory_Base
+    class IFT_Quest_BiohazardCase: Inventory_Base
     {
         scope=2;
         displayName="Biohazard case";
@@ -4422,7 +4422,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TerraGroupEmployeeSSuitcase: Inventory_Base
+    class IFT_Crate_TGSuitcase: Inventory_Base
     {
         scope=2;
         displayName="TerraGroup employee's suitcase";
@@ -4452,7 +4452,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_FlightRecorder: Inventory_Base
+    class IFT_Quest_FlightRecorder: Inventory_Base
     {
         scope=2;
         displayName="Flight recorder";
@@ -4482,7 +4482,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_RusPostAudioTape1105001: Inventory_Base
+    class IFT_Intel_RusPostTape1: Inventory_Base
     {
         scope=2;
         displayName="Rus Post audio tape 11.05 / 001";
@@ -4512,7 +4512,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_RusPostAudioTape1105002: Inventory_Base
+    class IFT_Intel_RusPostTape2: Inventory_Base
     {
         scope=2;
         displayName="Rus Post audio tape 11.05 / 002";
@@ -4542,7 +4542,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_RusPostAudioTape1105003: Inventory_Base
+    class IFT_Intel_RusPostTape3: Inventory_Base
     {
         scope=2;
         displayName="Rus Post audio tape 11.05 / 003";
@@ -4572,7 +4572,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_CultVictimAudioTape1: Inventory_Base
+    class IFT_Intel_CultVictimTape: Inventory_Base
     {
         scope=2;
         displayName="Cult victim audio tape #1";
@@ -4602,7 +4602,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_AudioTapeWithReport: Inventory_Base
+    class IFT_Intel_ReportTape: Inventory_Base
     {
         scope=2;
         displayName="Audio tape with report";
@@ -4632,7 +4632,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MysteriousAudioTape: Inventory_Base
+    class IFT_Intel_MysteriousAudioTape: Inventory_Base
     {
         scope=2;
         displayName="Mysterious audio tape";
@@ -4662,7 +4662,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_DeceasedScientistSAudioTape: Inventory_Base
+    class IFT_Intel_DeceasedScientistTape: Inventory_Base
     {
         scope=2;
         displayName="Deceased scientist's audio tape";
@@ -4692,7 +4692,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MoremanSAudioTape1: Inventory_Base
+    class IFT_Intel_MoremanTape1: Inventory_Base
     {
         scope=2;
         displayName="Moreman's audio tape #1";
@@ -4722,7 +4722,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MoremanSAudioTape2: Inventory_Base
+    class IFT_Intel_MoremanTape2: Inventory_Base
     {
         scope=2;
         displayName="Moreman's audio tape #2";
@@ -4752,7 +4752,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_BoreasScientistAudioTape: Inventory_Base
+    class IFT_Intel_BoreasScientistTape: Inventory_Base
     {
         scope=2;
         displayName="Boreas scientist audio tape";
@@ -4782,7 +4782,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_USECOperativeSAudioTapeLabeledDay35: Inventory_Base
+    class IFT_Intel_USECOperativeTape: Inventory_Base
     {
         scope=2;
         displayName="USEC operative's audio tape labeled ""Day 35""";
@@ -4812,7 +4812,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_BEARCommanderSAudioTapeLabeledForTheBEAR: Inventory_Base
+    class IFT_Intel_BEARCommanderTape: Inventory_Base
     {
         scope=2;
         displayName="BEAR commander's audio tape labeled ""For the BEARs""";
@@ -4842,7 +4842,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_USECCommanderSAudioTapeLabeledForTheUSEC: Inventory_Base
+    class IFT_Intel_USECCommanderTape: Inventory_Base
     {
         scope=2;
         displayName="USEC commander's audio tape labeled ""For the USEC""";
@@ -4872,7 +4872,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_APMeetingAudioTapePart1: Inventory_Base
+    class IFT_Intel_APMeetingTape1: Inventory_Base
     {
         scope=2;
         displayName="A.P. meeting audio tape Part 1";
@@ -4902,7 +4902,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_APMeetingAudioTapePart2: Inventory_Base
+    class IFT_Intel_APMeetingTape2: Inventory_Base
     {
         scope=2;
         displayName="A.P. meeting audio tape Part 2";
@@ -4932,7 +4932,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_VoevodaSThoughtsAudioTape: Inventory_Base
+    class IFT_Intel_VoevodaThoughtsTape: Inventory_Base
     {
         scope=2;
         displayName="Voevoda's thoughts audio tape";
@@ -4962,7 +4962,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_VoevodaSAudioTape2: Inventory_Base
+    class IFT_Quest_VoevodaAudioTape2: Inventory_Base
     {
         scope=2;
         displayName="Voevoda's audio tape #2";
@@ -4992,7 +4992,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_AudioTapeWithIncriminatingEvidence: Inventory_Base
+    class IFT_Intel_IncriminatingTape: Inventory_Base
     {
         scope=2;
         displayName="Audio tape with incriminating evidence";
@@ -5022,7 +5022,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_InterchangeUndergroundUtilityPlan: Inventory_Base
+    class IFT_Intel_InterchangeUtilityPlan: Inventory_Base
     {
         scope=2;
         displayName="Interchange underground utility plan";
@@ -5052,7 +5052,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_LetterFromTheMailbox: Inventory_Base
+    class IFT_Intel_MailboxLetter: Inventory_Base
     {
         scope=2;
         displayName="Letter from the mailbox";
@@ -5082,7 +5082,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_GuideSPersonnelFile: Inventory_Base
+    class IFT_Quest_GuidePersonnelFile: Inventory_Base
     {
         scope=2;
         displayName="Guide's personnel file";
@@ -5112,7 +5112,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_AgentNetworkDeploymentReport: Inventory_Base
+    class IFT_Intel_AgentNetworkReport: Inventory_Base
     {
         scope=2;
         displayName="Agent network deployment report";
@@ -5142,7 +5142,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_BogatyrSquadPatch: Inventory_Base
+    class IFT_Quest_BogatyrSquadPatch: Inventory_Base
     {
         scope=2;
         displayName="Bogatyr squad patch";
@@ -5172,7 +5172,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_RFIDCardProgrammer: Inventory_Base
+    class IFT_Quest_RFIDCardProgrammer: Inventory_Base
     {
         scope=2;
         displayName="RFID card programmer";
@@ -5202,7 +5202,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_SignalJammer: Inventory_Base
+    class IFT_Quest_SignalJammer: Inventory_Base
     {
         scope=2;
         displayName="Signal jammer (quest)";
@@ -5232,7 +5232,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_LocalNetworkHackingDevice: Inventory_Base
+    class IFT_Gear_HackingDevice: Inventory_Base
     {
         scope=2;
         displayName="Local network hacking device";
@@ -5262,7 +5262,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_IcebreakerArchiveData: Inventory_Base
+    class IFT_Intel_IcebreakerArchiveData: Inventory_Base
     {
         scope=2;
         displayName="Icebreaker archive data";
@@ -5292,7 +5292,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_MoremanSTag: Inventory_Base
+    class IFT_Quest_MoremanTag: Inventory_Base
     {
         scope=2;
         displayName="Moreman's tag";
@@ -5322,7 +5322,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_UnknownDeviceFragment: Inventory_Base
+    class IFT_Quest_UnknownDeviceFragment: Inventory_Base
     {
         scope=2;
         displayName="Unknown device fragment";
@@ -5352,7 +5352,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_StreletsAmulet: Inventory_Base
+    class IFT_Quest_StreletsAmulet: Inventory_Base
     {
         scope=2;
         displayName="Strelets' amulet";
@@ -5382,7 +5382,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_TaranSPostcard: Inventory_Base
+    class IFT_Quest_TaranPostcard: Inventory_Base
     {
         scope=2;
         displayName="Taran's postcard";
@@ -5412,7 +5412,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_VoevodaSAudioRecorder: Inventory_Base
+    class IFT_Gear_VoevodaAudioRecorder: Inventory_Base
     {
         scope=2;
         displayName="Voevoda's audio recorder";
@@ -5442,7 +5442,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_AudioRecorder: Inventory_Base
+    class IFT_Gear_AudioRecorder: Inventory_Base
     {
         scope=2;
         displayName="Audio recorder";
@@ -5472,7 +5472,7 @@ class CfgVehicles
             };
         };
     };
-    class IFT_Info_AudioTape: Inventory_Base
+    class IFT_Quest_AudioTape: Inventory_Base
     {
         scope=2;
         displayName="Audio tape";
