@@ -121,4 +121,84 @@ class CfgVehicles
 		scope=1;
 		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\PlasticSuitcase\IFT_PlasticSuitcase.p3d";
 	};
+	class Land_IFT_Container_MilCase110x45: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\MilCase110x45\IFT_MilCase110x45.p3d";
+	};
+	class Land_IFT_Container_CardFile: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CardFile\IFT_CardFile.p3d";
+	};
+	class Land_IFT_Container_SupplyCrate: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\SupplyCrate\IFT_SupplyCrate.p3d";
+	};
+	class Land_IFT_Container_MilCase140: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\MilCase140\IFT_MilCase140.p3d";
+	};
+	class Land_IFT_Container_MilCase110: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\MilCase110\IFT_MilCase110.p3d";
+	};
+	class Land_IFT_Container_CashRegister: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CashRegister\IFT_CashRegister.p3d";
+	};
+	class Land_IFT_Container_Suitcase: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\Suitcase\IFT_Suitcase.p3d";
+	};
+	class Land_IFT_Container_Safe: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\Safe\IFT_Safe.p3d";
+	};
+	class Land_IFT_Container_WoodenBox: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\WoodenBox\IFT_WoodenBox.p3d";
+	};
+	class Land_IFT_Container_MallCheckout03: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\MallCheckout03\IFT_MallCheckout03.p3d";
+	};
+	class Land_IFT_Container_MallCheckout01Blue: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\MallCheckout01Blue\IFT_MallCheckout01Blue.p3d";
+	};
+	class Land_IFT_Container_MallCheckout01Green: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\MallCheckout01Green\IFT_MallCheckout01Green.p3d";
+	};
+	class Land_IFT_Container_AirdropChristmas: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\AirdropChristmas\IFT_AirdropChristmas.p3d";
+	};
+	class Land_IFT_Container_MallCheckout02: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\MallCheckout02\IFT_MallCheckout02.p3d";
+	};
+	class Land_IFT_Container_SupplyCrateClosed: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\SupplyCrateClosed\IFT_SupplyCrateClosed.p3d";
+	};
+	class Land_IFT_Container_MoneyCase: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\MoneyCase\IFT_MoneyCase.p3d";
+	};
 };
