@@ -5,7 +5,7 @@ class CfgPatches
 		units[]={};
 		weapons[]={};
 		requiredVersion=0.1;
-		requiredAddons[] = {"DZ_Data", "DZ_Gear_Consumables", "DZ_Gear_Tools", "DZ_Gear_Medical", "DZ_Gear_Cooking", "DZ_Gear_Crafting", "DZ_Weapons_Melee", "DZ_Vehicles_Parts", "DZ_Gear_Food", "DZ_Gear_Drinks", "DZ_Gear_Navigation", "DZ_Gear_Optics", "DZ_Gear_Containers"};
+		requiredAddons[] = {"DZ_Data", "DZ_Gear_Consumables", "DZ_Gear_Tools", "DZ_Gear_Medical", "DZ_Gear_Cooking", "DZ_Gear_Crafting", "DZ_Weapons_Melee", "DZ_Vehicles_Parts", "DZ_Gear_Food", "DZ_Gear_Drinks", "DZ_Gear_Navigation", "DZ_Gear_Optics", "DZ_Gear_Containers", "DZ_Weapons_Explosives"};
 	};
 };
 class CfgVehicles
@@ -1621,6 +1621,567 @@ class CfgVehicles
                         {0.5,{"ImportsFromTarkov\IFT_Items\Containers\DocbagCandidate\data\ift_item_info_docbag_candidate.rvmat"}},
                         {0.3,{"ImportsFromTarkov\IFT_Items\Containers\DocbagCandidate\data\ift_item_info_docbag_candidate.rvmat"}},
                         {0.0,{"ImportsFromTarkov\IFT_Items\Containers\DocbagCandidate\data\ift_item_info_docbag_candidate.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Crate_PumpkinSweets: Container_Base
+    {
+        scope=2;
+        displayName="Pumpkin with sweets";
+        descriptionShort="Looks like someone in Tarkov decided to have some fun and scattered these pumpkins all over the place. There could definitely be something inside them.";
+        model="ImportsFromTarkov\IFT_Items\Containers\PumpkinSweets\IFT_PumpkinSweets.p3d";
+        itemSize[]={2,2};
+        weight=3000;
+        itemsCargoSize[]={2,2};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\PumpkinSweets\data\ift_item_container_case_pumpkin_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\PumpkinSweets\data\ift_item_container_case_pumpkin.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\PumpkinSweets\data\ift_item_container_case_pumpkin.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\PumpkinSweets\data\ift_item_container_case_pumpkin.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\PumpkinSweets\data\ift_item_container_case_pumpkin.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\PumpkinSweets\data\ift_item_container_case_pumpkin.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\PumpkinSweets\data\ift_item_container_case_pumpkin.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Crate_SmallChristmasGift: Container_Base
+    {
+        scope=2;
+        displayName="Small Christmas gift";
+        descriptionShort="A small neatly wrapped Christmas gift. Looks like Santa is kind to you. Come on, open it up!";
+        model="ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\IFT_SmallChristmasGift.p3d";
+        itemSize[]={2,2};
+        weight=2000;
+        itemsCargoSize[]={2,2};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Crate_ChristmasGift: Container_Base
+    {
+        scope=2;
+        displayName="Christmas gift";
+        descriptionShort="A neatly wrapped Christmas gift. Looks like Santa is kind to you. Come on, open it up!";
+        model="ImportsFromTarkov\IFT_Items\Containers\ChristmasGift\IFT_ChristmasGift.p3d";
+        itemSize[]={2,3};
+        weight=3000;
+        itemsCargoSize[]={3,3};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\SmallChristmasGift\data\ift_item_container_cristmas_prize_01_02.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_Developer: Container_Base
+    {
+        scope=2;
+        displayName="DEVELOPER secure container";
+        descriptionShort="A unique secure container used only by commanders of PMCs formerly deployed in Tarkov.";
+        model="ImportsFromTarkov\IFT_Items\Containers\Developer\IFT_Developer.p3d";
+        itemSize[]={3,3};
+        weight=1000;
+        itemsCargoSize[]={10,60};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\DeveloperContainerJunkbox\data\ift_item_developer_container_junkbox_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\DeveloperContainerJunkbox\data\ift_item_developer_container_junkbox.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\DeveloperContainerJunkbox\data\ift_item_developer_container_junkbox.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\DeveloperContainerJunkbox\data\ift_item_developer_container_junkbox.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\DeveloperContainerJunkbox\data\ift_item_developer_container_junkbox.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\DeveloperContainerJunkbox\data\ift_item_developer_container_junkbox.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\DeveloperContainerJunkbox\data\ift_item_developer_container_junkbox.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_Alpha: Container_Base
+    {
+        scope=2;
+        displayName="Secure container Alpha";
+        descriptionShort="A small secure container used by PMCs formerly deployed in Tarkov.";
+        model="ImportsFromTarkov\IFT_Items\Containers\Alpha\IFT_Alpha.p3d";
+        itemSize[]={2,2};
+        weight=600;
+        itemsCargoSize[]={2,2};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\Alpha\data\ift_first_aid_box_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\Alpha\data\ift_first_aid_box.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\Alpha\data\ift_first_aid_box.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\Alpha\data\ift_first_aid_box.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\Alpha\data\ift_first_aid_box.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\Alpha\data\ift_first_aid_box.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\Alpha\data\ift_first_aid_box.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_WaistPouch: Container_Base
+    {
+        scope=2;
+        displayName="Waist pouch";
+        descriptionShort="A durable and convenient waist pouch for a variety of things you would want to keep close.";
+        model="ImportsFromTarkov\IFT_Items\Containers\WaistPouch\IFT_WaistPouch.p3d";
+        itemSize[]={2,2};
+        weight=400;
+        itemsCargoSize[]={3,2};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\WaistPouch\data\ift_belt_bag_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\WaistPouch\data\ift_belt_bag.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\WaistPouch\data\ift_belt_bag.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\WaistPouch\data\ift_belt_bag.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\WaistPouch\data\ift_belt_bag.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\WaistPouch\data\ift_belt_bag.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\WaistPouch\data\ift_belt_bag.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_Beta: Container_Base
+    {
+        scope=2;
+        displayName="Secure container Beta";
+        descriptionShort="A medium-sized secure container used by PMCs formerly deployed in Tarkov.";
+        model="ImportsFromTarkov\IFT_Items\Containers\Beta\IFT_Beta.p3d";
+        itemSize[]={3,2};
+        weight=800;
+        itemsCargoSize[]={3,2};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\Beta\data\ift_double_gun_case_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\Beta\data\ift_double_gun_case.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\Beta\data\ift_double_gun_case.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\Beta\data\ift_double_gun_case.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\Beta\data\ift_double_gun_case.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\Beta\data\ift_double_gun_case.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\Beta\data\ift_double_gun_case.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_Gamma: Container_Base
+    {
+        scope=2;
+        displayName="Secure container Gamma";
+        descriptionShort="A unique secure container used only by veteran PMCs formerly deployed in Tarkov.";
+        model="ImportsFromTarkov\IFT_Items\Containers\Gamma\IFT_Gamma.p3d";
+        itemSize[]={3,3};
+        weight=1200;
+        itemsCargoSize[]={3,3};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\Gamma\data\ift_plano_pistol_case_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\Gamma\data\ift_plano_pistol_case.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\Gamma\data\ift_plano_pistol_case.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\Gamma\data\ift_plano_pistol_case.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\Gamma\data\ift_plano_pistol_case.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\Gamma\data\ift_plano_pistol_case.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\Gamma\data\ift_plano_pistol_case.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_Epsilon: Container_Base
+    {
+        scope=2;
+        displayName="Secure container Epsilon";
+        descriptionShort="One of TerraGroup's latest inventions in secure container technology - the Epsilon secured container.";
+        model="ImportsFromTarkov\IFT_Items\Containers\Epsilon\IFT_Epsilon.p3d";
+        itemSize[]={4,2};
+        weight=1100;
+        itemsCargoSize[]={4,2};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\Epsilon\data\ift_plastic_suitcase_54_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\Epsilon\data\ift_plastic_suitcase_54_dif.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\Epsilon\data\ift_plastic_suitcase_54_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\Epsilon\data\ift_plastic_suitcase_54_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\Epsilon\data\ift_plastic_suitcase_54_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\Epsilon\data\ift_plastic_suitcase_54_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\Epsilon\data\ift_plastic_suitcase_54_dif.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_Kappa: Container_Base
+    {
+        scope=2;
+        displayName="Secure container Kappa";
+        descriptionShort="A secret TerraGroup invention - the Kappa secured container.";
+        model="ImportsFromTarkov\IFT_Items\Containers\Kappa\IFT_Kappa.p3d";
+        itemSize[]={3,3};
+        weight=2000;
+        itemsCargoSize[]={3,4};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\Kappa\data\ift_item_container_secured_kappa_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\Kappa\data\ift_item_container_secured_kappa.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\Kappa\data\ift_item_container_secured_kappa.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\Kappa\data\ift_item_container_secured_kappa.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\Kappa\data\ift_item_container_secured_kappa.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\Kappa\data\ift_item_container_secured_kappa.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\Kappa\data\ift_item_container_secured_kappa.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_Theta: Container_Base
+    {
+        scope=2;
+        displayName="Secure container Theta";
+        descriptionShort="A unique secure container available only for Tarkov Arena champions.";
+        model="ImportsFromTarkov\IFT_Items\Containers\Theta\IFT_Theta.p3d";
+        itemSize[]={3,3};
+        weight=1400;
+        itemsCargoSize[]={4,4};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\Theta\data\ift_item_container_secured_theta_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\Theta\data\ift_item_container_secured_theta.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\Theta\data\ift_item_container_secured_theta.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\Theta\data\ift_item_container_secured_theta.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\Theta\data\ift_item_container_secured_theta.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\Theta\data\ift_item_container_secured_theta.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\Theta\data\ift_item_container_secured_theta.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_GammaTUE: Container_Base
+    {
+        scope=2;
+        displayName="Secure container Gamma";
+        descriptionShort="A unique secure container used only by veteran PMCs formerly deployed in Tarkov. Has a mysterious mark on the side.";
+        model="ImportsFromTarkov\IFT_Items\Containers\GammaTUE\IFT_GammaTUE.p3d";
+        itemSize[]={3,3};
+        weight=1200;
+        itemsCargoSize[]={3,3};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\GammaTUE\data\ift_item_container_gamma_tue_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\GammaTUE\data\ift_item_container_gamma_tue.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\GammaTUE\data\ift_item_container_gamma_tue.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\GammaTUE\data\ift_item_container_gamma_tue.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\GammaTUE\data\ift_item_container_gamma_tue.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\GammaTUE\data\ift_item_container_gamma_tue.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\GammaTUE\data\ift_item_container_gamma_tue.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_KappaDesecrated: Container_Base
+    {
+        scope=2;
+        displayName="Secure container Kappa (Desecrated)";
+        descriptionShort="A secret TerraGroup invention that has fallen into the hands of the cultists.";
+        model="ImportsFromTarkov\IFT_Items\Containers\KappaDesecrated\IFT_KappaDesecrated.p3d";
+        itemSize[]={3,3};
+        weight=2000;
+        itemsCargoSize[]={3,4};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\KappaDesecrated\data\ift_item_container_cultic_kappa_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\KappaDesecrated\data\ift_item_container_cultic_kappa.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\KappaDesecrated\data\ift_item_container_cultic_kappa.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\KappaDesecrated\data\ift_item_container_cultic_kappa.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\KappaDesecrated\data\ift_item_container_cultic_kappa.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\KappaDesecrated\data\ift_item_container_cultic_kappa.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\KappaDesecrated\data\ift_item_container_cultic_kappa.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_LouiPeetonFannyPack: Container_Base
+    {
+        scope=2;
+        displayName="Fanny pack (Loui Peeton)";
+        descriptionShort="A fanny pack made in collaboration with the Loui Peeton fashion house.";
+        model="ImportsFromTarkov\IFT_Items\Containers\LouiPeetonFannyPack\IFT_LouiPeetonFannyPack.p3d";
+        itemSize[]={2,2};
+        weight=400;
+        itemsCargoSize[]={3,2};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\LouiPeetonFannyPack\data\ift_item_container_lp_beltbag_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\LouiPeetonFannyPack\data\ift_item_container_lp_beltbag.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\LouiPeetonFannyPack\data\ift_item_container_lp_beltbag.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\LouiPeetonFannyPack\data\ift_item_container_lp_beltbag.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\LouiPeetonFannyPack\data\ift_item_container_lp_beltbag.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\LouiPeetonFannyPack\data\ift_item_container_lp_beltbag.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\LouiPeetonFannyPack\data\ift_item_container_lp_beltbag.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_GammaLouiPeeton: Container_Base
+    {
+        scope=2;
+        displayName="Secure container Gamma (Loui Peeton)";
+        descriptionShort="An exclusive secure container made by TerraGroup. Rumors say this version was a planned collaboration with Loui Peeton.";
+        model="ImportsFromTarkov\IFT_Items\Containers\GammaLouiPeeton\IFT_GammaLouiPeeton.p3d";
+        itemSize[]={3,3};
+        weight=1200;
+        itemsCargoSize[]={3,3};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\GammaLouiPeeton\data\ift_item_container_gamma_louise_pitton_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\GammaLouiPeeton\data\ift_item_container_gamma_louise_pitton.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\GammaLouiPeeton\data\ift_item_container_gamma_louise_pitton.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\GammaLouiPeeton\data\ift_item_container_gamma_louise_pitton.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\GammaLouiPeeton\data\ift_item_container_gamma_louise_pitton.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\GammaLouiPeeton\data\ift_item_container_gamma_louise_pitton.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\GammaLouiPeeton\data\ift_item_container_gamma_louise_pitton.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_GammaDamaged: Container_Base
+    {
+        scope=2;
+        displayName="Secure container Gamma";
+        descriptionShort="An old secure container Gamma that ended up in Tarkov during the Contract Wars. Despite the battle-scarred appearance, you can damn be sure it will last for many years to come.";
+        model="ImportsFromTarkov\IFT_Items\Containers\GammaDamaged\IFT_GammaDamaged.p3d";
+        itemSize[]={3,3};
+        weight=1200;
+        itemsCargoSize[]={3,3};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\GammaDamaged\data\ift_item_container_gamma_damaged_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\GammaDamaged\data\ift_item_container_gamma_damaged.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\GammaDamaged\data\ift_item_container_gamma_damaged.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\GammaDamaged\data\ift_item_container_gamma_damaged.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\GammaDamaged\data\ift_item_container_gamma_damaged.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\GammaDamaged\data\ift_item_container_gamma_damaged.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\GammaDamaged\data\ift_item_container_gamma_damaged.rvmat"}}
+                    };
+                };
+            };
+        };
+    };
+    class IFT_Secure_GammaBalesaiga: Container_Base
+    {
+        scope=2;
+        displayName="Secure container Gamma (Balesaiga)";
+        descriptionShort="A limited-edition Gamma container styled after the famous fashion house Balesaiga. For those with taste. And, well, the means to afford it.";
+        model="ImportsFromTarkov\IFT_Items\Containers\GammaBalesaiga\IFT_GammaBalesaiga.p3d";
+        itemSize[]={3,3};
+        weight=1200;
+        itemsCargoSize[]={3,3};
+        allowOwnedCargoManipulation=1;
+        canBeDigged=1;
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\GammaBalesaiga\data\ift_item_container_gamma_balesaiga_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\GammaBalesaiga\data\ift_item_container_gamma_balesaiga.rvmat"};
+        class DamageSystem
+        {
+            class GlobalHealth
+            {
+                class Health
+                {
+                    hitpoints=70;
+                    healthLevels[]=
+                    {
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\GammaBalesaiga\data\ift_item_container_gamma_balesaiga.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\GammaBalesaiga\data\ift_item_container_gamma_balesaiga.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\GammaBalesaiga\data\ift_item_container_gamma_balesaiga.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\GammaBalesaiga\data\ift_item_container_gamma_balesaiga.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\GammaBalesaiga\data\ift_item_container_gamma_balesaiga.rvmat"}}
                     };
                 };
             };
