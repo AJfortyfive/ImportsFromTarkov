@@ -935,6 +935,7 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Containers\ContainerPlatesCase\IFT_ContainerPlatesCase.p3d";
         itemSize[]={4,2};
         weight=13000;
+        itemBehaviour=2;
         itemsCargoSize[]={8,12};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
