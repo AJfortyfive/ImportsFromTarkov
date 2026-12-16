@@ -201,4 +201,119 @@ class CfgVehicles
 		scope=1;
 		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\MoneyCase\IFT_MoneyCase.p3d";
 	};
+	class Land_IFT_Container_SafeSmall: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\SafeSmall\IFT_SafeSmall.p3d";
+	};
+	class Land_IFT_Container_CorpseScav01: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseScav01\IFT_CorpseScav01.p3d";
+	};
+	class Land_IFT_Container_CorpseScav03: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseScav03\IFT_CorpseScav03.p3d";
+	};
+	class Land_IFT_Container_CorpseScav04: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseScav04\IFT_CorpseScav04.p3d";
+	};
+	class Land_IFT_Container_CorpseBear03: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseBear03\IFT_CorpseBear03.p3d";
+	};
+	class Land_IFT_Container_CorpseUsec02: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseUsec02\IFT_CorpseUsec02.p3d";
+	};
+	class Land_IFT_Container_CorpseUsec01: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseUsec01\IFT_CorpseUsec01.p3d";
+	};
+	class Land_IFT_Container_CorpseUsec03: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseUsec03\IFT_CorpseUsec03.p3d";
+	};
+	class Land_IFT_Container_CorpseBear02: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseBear02\IFT_CorpseBear02.p3d";
+	};
+	class Land_IFT_Container_CorpseScav02: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseScav02\IFT_CorpseScav02.p3d";
+	};
+	class Land_IFT_Container_CorpseBear01: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseBear01\IFT_CorpseBear01.p3d";
+	};
+	class Land_IFT_Container_CorpseRUAF01: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseRUAF01\IFT_CorpseRUAF01.p3d";
+	};
+	class Land_IFT_Container_CorpseRUAF04: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseRUAF04\IFT_CorpseRUAF04.p3d";
+	};
+	class Land_IFT_Container_CorpseRUAF05: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseRUAF05\IFT_CorpseRUAF05.p3d";
+	};
+	class Land_IFT_Container_CorpseRUAF06: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseRUAF06\IFT_CorpseRUAF06.p3d";
+	};
+	class Land_IFT_Container_CorpseRUAF02: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseRUAF02\IFT_CorpseRUAF02.p3d";
+	};
+	class Land_IFT_Container_CorpseRUAF03: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseRUAF03\IFT_CorpseRUAF03.p3d";
+	};
+	class Land_IFT_Container_CorpseCivilian01: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseCivilian01\IFT_CorpseCivilian01.p3d";
+	};
+	class Land_IFT_Container_CorpseCivilian02: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseCivilian02\IFT_CorpseCivilian02.p3d";
+	};
+	class Land_IFT_Container_CorpseCivilian03: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseCivilian03\IFT_CorpseCivilian03.p3d";
+	};
+	class Land_IFT_Container_CorpseBD01: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseBD01\IFT_CorpseBD01.p3d";
+	};
+	class Land_IFT_Container_CorpseLabAssistant01: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseLabAssistant01\IFT_CorpseLabAssistant01.p3d";
+	};
+	class Land_IFT_Container_CorpseLabAssistant02: HouseNoDestruct
+	{
+		scope=1;
+		model="\ImportsFromTarkov\IFT_StaticAssets\Containers\CorpseLabAssistant02\IFT_CorpseLabAssistant02.p3d";
+	};
 };
