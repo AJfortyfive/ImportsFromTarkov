@@ -232,9 +232,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\IFT_SpecIpcamera.p3d";
         itemSize[]={1,1};
         weight=500;
-        hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif_co.paa",""};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -244,11 +244,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\SpecIpcamera\data\ift_item_spec_ipcamera_dif.rvmat"}}
                     };
                 };
             };
@@ -1852,9 +1852,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\IFT_FlyersCat01.p3d";
         itemSize[]={2,2};
         weight=100;
-        hiddenSelections[]={"camo","camo2","camo3","camo4"};
-        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        hiddenSelections[]={"camo3","camo4"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -1864,11 +1864,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersCat01\data\ift_item_barter_flyers_cat_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
                     };
                 };
             };
@@ -1882,9 +1882,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\IFT_FlyersDucks.p3d";
         itemSize[]={2,2};
         weight=100;
-        hiddenSelections[]={"camo","camo2","camo3","camo4"};
-        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        hiddenSelections[]={"camo3","camo4"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -1894,11 +1894,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersDucks\data\ift_item_barter_flyers_ducks.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
                     };
                 };
             };
@@ -1912,9 +1912,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\IFT_FlyersEventHalloween26.p3d";
         itemSize[]={2,2};
         weight=100;
-        hiddenSelections[]={"camo","camo2","camo3","camo4"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa","",""};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -1924,11 +1924,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersEventHalloween26\data\ift_item_barter_flyers_event_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
                     };
                 };
             };
@@ -2219,9 +2219,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\IFT_FlyersLocationsHalloween26.p3d";
         itemSize[]={2,2};
         weight=100;
-        hiddenSelections[]={"camo","camo2","camo3","camo4"};
-        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        hiddenSelections[]={"camo3","camo4"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -2231,11 +2231,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersLocationsHalloween26\data\ift_item_barter_flyers_locations_halloween26.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
                     };
                 };
             };
@@ -2279,9 +2279,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\IFT_FlyersPrestige06.p3d";
         itemSize[]={2,2};
         weight=100;
-        hiddenSelections[]={"camo","camo2","camo3","camo4"};
-        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        hiddenSelections[]={"camo3","camo4"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -2291,11 +2291,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige06\data\ift_item_barter_flyers_prestige_06.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
                     };
                 };
             };
@@ -2369,9 +2369,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\IFT_FlyersPrestigepve03.p3d";
         itemSize[]={2,2};
         weight=100;
-        hiddenSelections[]={"camo","camo2","camo3","camo4"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa","",""};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -2381,11 +2381,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersPrestigepve03\data\ift_item_barter_flyers_prestigepve_01.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
                     };
                 };
             };
@@ -2519,9 +2519,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\FlyersReferralMenInTarkov\IFT_FlyersReferralMenInTarkov.p3d";
         itemSize[]={2,2};
         weight=50;
-        hiddenSelections[]={"camo","camo2","camo3","camo4"};
-        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        hiddenSelections[]={"camo3","camo4"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -2531,11 +2531,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
                     };
                 };
             };
@@ -2549,9 +2549,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\FlyersReferralPulpMission\IFT_FlyersReferralPulpMission.p3d";
         itemSize[]={2,2};
         weight=50;
-        hiddenSelections[]={"camo","camo2","camo3","camo4"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa","",""};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -2561,11 +2561,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersReferralKillaTagilla\data\ift_item_barter_flyers_referral.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
                     };
                 };
             };
@@ -2699,9 +2699,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\IFT_FlyersStreetsOfTarkov.p3d";
         itemSize[]={2,2};
         weight=100;
-        hiddenSelections[]={"camo","camo2","camo3","camo4"};
-        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        hiddenSelections[]={"camo3","camo4"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -2711,11 +2711,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
                     };
                 };
             };
@@ -2729,9 +2729,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\FlyersTbattlepassS1Beware\IFT_FlyersTbattlepassS1Beware.p3d";
         itemSize[]={2,2};
         weight=100;
-        hiddenSelections[]={"camo","camo2","camo3","camo4"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa","",""};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -2741,11 +2741,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
                     };
                 };
             };
@@ -2789,9 +2789,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Misc\FlyersTbattlepassS1Dark\IFT_FlyersTbattlepassS1Dark.p3d";
         itemSize[]={2,2};
         weight=100;
-        hiddenSelections[]={"camo","camo2","camo3","camo4"};
-        hiddenSelectionsTextures[]={"","","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
+        hiddenSelections[]={"camo3","camo4"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1_cd6d6d6_co.paa","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -2801,11 +2801,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Misc\FlyersStreetsOfTarkov\data\ift_item_barter_flyers_tbattlepass_s1.rvmat","ImportsFromTarkov\IFT_Items\Misc\FlyersPrestige01\data\ift_item_barter_flyers_white_paper.rvmat"}}
                     };
                 };
             };

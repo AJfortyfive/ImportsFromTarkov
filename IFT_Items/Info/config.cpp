@@ -1071,7 +1071,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_clock01_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1101,7 +1101,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock02\data\ift_clock02_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1131,7 +1131,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock03\data\ift_clock03_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1161,7 +1161,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock04\data\ift_clock04_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1191,7 +1191,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock05\data\ift_clock05_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1221,7 +1221,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock06\data\ift_clock06_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1251,7 +1251,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock07\data\ift_clock07_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1281,7 +1281,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock08\data\ift_clock08_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1311,7 +1311,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock09\data\ift_clock09_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1341,7 +1341,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock10\data\ift_clock10_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1371,7 +1371,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock11\data\ift_clock11_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {
@@ -1401,7 +1401,7 @@ class CfgVehicles
         itemSize[]={2,2};
         weight=300;
         hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa",""};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock_cdbdbdb_co.paa","ImportsFromTarkov\IFT_Items\Info\Clock12\data\ift_clock12_city_plastic_scratched_black_co.paa"};
         hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_item_quest_clock.rvmat","ImportsFromTarkov\IFT_Items\Info\Clock01\data\ift_city_plastic_scratched_black.rvmat"};
         class DamageSystem
         {

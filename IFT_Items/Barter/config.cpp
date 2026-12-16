@@ -3730,9 +3730,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Barter\Bloodset\IFT_Bloodset.p3d";
         itemSize[]={1,1};
         weight=200;
-        hiddenSelections[]={"camo","camo2","camo3"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif_co.paa","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif_co.paa",""};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        hiddenSelections[]={"camo","camo2"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif_co.paa","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -3742,11 +3742,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_bottom_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_item_barter_medical_bloodset_top_dif.rvmat"}}
                     };
                 };
             };
@@ -6350,8 +6350,8 @@ class CfgVehicles
         itemSize[]={1,2};
         weight=300;
         hiddenSelections[]={"camo","camo2","camo3"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_cc8c8c8_co.paa","",""};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_cc8c8c8_co.paa","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_dome_ca.paa","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head_ca.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_dome.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -6361,11 +6361,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_dome.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_dome.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_dome.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_dome.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_dome.rvmat","ImportsFromTarkov\IFT_Items\Barter\MrKerman\data\ift_item_barter_mr_kerman_head.rvmat"}}
                     };
                 };
             };
@@ -8456,9 +8456,9 @@ class CfgVehicles
         model="ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\IFT_IcebreakerStatue.p3d";
         itemSize[]={3,2};
         weight=900;
-        hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue_ceeeeee_co.paa",""};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue_ceeeeee_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -8468,11 +8468,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Barter\IcebreakerStatue\data\ift_item_barter_icebreaker_statue.rvmat"}}
                     };
                 };
             };

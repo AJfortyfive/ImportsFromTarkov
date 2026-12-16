@@ -388,9 +388,9 @@ class CfgVehicles
         itemsCargoSize[]={7,7};
         allowOwnedCargoManipulation=1;
         canBeDigged=1;
-        hiddenSelections[]={"camo","camo2"};
-        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif_co.paa",""};
-        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"};
+        hiddenSelections[]={"camo"};
+        hiddenSelectionsTextures[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif_co.paa"};
+        hiddenSelectionsMaterials[]={"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat"};
         class DamageSystem
         {
             class GlobalHealth
@@ -400,11 +400,11 @@ class CfgVehicles
                     hitpoints=70;
                     healthLevels[]=
                     {
-                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}},
-                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat","ImportsFromTarkov\IFT_Items\Barter\Bloodset\data\ift_none.rvmat"}}
+                        {1.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat"}},
+                        {0.7,{"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat"}},
+                        {0.5,{"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat"}},
+                        {0.3,{"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat"}},
+                        {0.0,{"ImportsFromTarkov\IFT_Items\Containers\ContainerAmmo\data\ift_item_container_ammo_dif.rvmat"}}
                     };
                 };
             };
