@@ -1,0 +1,53 @@
+class CfgPatches
+{
+	class EFZ_Zombie_ScavRaincoat
+	{
+		units[]={};
+		weapons[]={};
+		requiredVersion=0.1;
+		requiredAddons[]=
+		{
+			"DZ_Characters",
+			"DZ_Characters_Zombies",
+			"EFZ_Characters"
+		};
+	};
+};
+class CfgVehicles
+{
+	class EFZ_ZmbM_Base;
+	class EFZ_ZmbM_ScavRaincoat_Base: EFZ_ZmbM_Base
+	{
+		scope=0;
+		displayName="Infected Scav";
+		model="\ImportsFromTarkov\IFT_Zombies\ScavRaincoat\EFZ_ZMB_M_ScavRaincoat.p3d";
+		hiddenSelections[]=
+		{
+			"camo_head",
+			"camo_pants",
+			"camo_shirt"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"ImportsFromTarkov\IFT_Zombies\data\Heads\zombie_wild_head_1.rvmat",
+			"ImportsFromTarkov\IFT_Zombies\data\Pants\pants_wild_feldparka.rvmat",
+			"ImportsFromTarkov\IFT_Zombies\data\Shirts\zombie_top_wild_raincoat.rvmat"
+		};
+	};
+	class EFZ_ZmbM_ScavRaincoat: EFZ_ZmbM_ScavRaincoat_Base
+	{
+		scope=2;
+		hiddenSelectionsTextures[]=
+		{
+			"ImportsFromTarkov\IFT_Zombies\data\Heads\zombie_wild_head_1_co.paa",
+			"ImportsFromTarkov\IFT_Zombies\data\Pants\pants_wild_feldparka_co.paa",
+			"ImportsFromTarkov\IFT_Zombies\data\Shirts\zombie_top_wild_raincoat_co.paa"
+		};
+		hiddenSelectionsMaterials[]=
+		{
+			"ImportsFromTarkov\IFT_Zombies\data\Heads\zombie_wild_head_1.rvmat",
+			"ImportsFromTarkov\IFT_Zombies\data\Pants\pants_wild_feldparka.rvmat",
+			"ImportsFromTarkov\IFT_Zombies\data\Shirts\zombie_top_wild_raincoat.rvmat"
+		};
+	};
+};
