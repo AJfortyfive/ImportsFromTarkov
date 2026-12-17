@@ -16,8 +16,8 @@ class CfgPatches
 };
 class CfgVehicles
 {
-	class DayZInfected;
-	class ZombieBase : DayZInfected
+	class ZmbM_usSoldier_normal_Base;
+	class EFZ_ZmbM_Base : ZmbM_usSoldier_normal_Base
 	{
 		attachments[]=
 		{
@@ -45,6 +45,4 @@ class CfgVehicles
 			};
         };
 	};
-	class ZmbM_usSoldier_normal_Base;
-	class EFZ_ZmbM_Base : ZmbM_usSoldier_normal_Base {};
 };
